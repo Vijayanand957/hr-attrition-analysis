@@ -1,0 +1,32 @@
+============================================================
+HR ATTRITION - KPI SUMMARY
+============================================================
+Total employees:            1470
+Employees who left:         290
+Overall attrition rate:     19.7%
+Avg tenure (years):         4.12
+Avg monthly income:         $6,533
+
+Attrition rate by OVERTIME status:
+     No: 16.8%
+    Yes: 26.7%
+
+Attrition rate by DEPARTMENT:
+  IT        : 22.3%
+  HR        : 20.3%
+  Sales     : 19.6%
+  Finance   : 19.5%
+  R&D       : 18.5%
+
+Attrition rate by WORK-LIFE BALANCE score (1=worst, 4=best):
+  Score 1: 23.5%
+  Score 2: 19.4%
+  Score 3: 19.2%
+  Score 4: 16.4%
+
+Attrition rate by TENURE bucket:
+  0-1 yrs   : 23.8%
+  2-3 yrs   : 18.8%
+  4-7 yrs   : 17.0%
+  8-15 yrs  : 16.0%
+  16+ yrs   : 18.9%

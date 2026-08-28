@@ -1,0 +1,15 @@
+department,job_role,headcount,attrition_rate,avg_income,avg_tenure
+IT,Software Engineer,68,0.265,6560.0,4.6
+Finance,Finance Manager,62,0.242,6928.0,3.9
+IT,IT Support,68,0.235,6963.0,4.2
+Sales,Sales Manager,156,0.231,6416.0,4.0
+R&D,Laboratory Technician,151,0.219,6610.0,3.6
+Finance,Financial Analyst,56,0.214,6890.0,5.1
+HR,HR Specialist,62,0.21,6131.0,4.2
+HR,HR Manager,56,0.196,6355.0,4.5
+R&D,Manufacturing Director,135,0.193,6779.0,3.9
+Sales,Sales Representative,174,0.184,6322.0,3.8
+IT,Data Analyst,88,0.182,5930.0,4.9
+Sales,Sales Executive,180,0.178,6722.0,4.4
+R&D,Research Scientist,147,0.143,6583.0,4.0
+Finance,Accountant,67,0.134,6265.0,3.8

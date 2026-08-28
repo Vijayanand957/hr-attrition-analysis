@@ -1,0 +1,1471 @@
+employee_id,age,department,job_role,education_field,marital_status,years_at_company,years_in_current_role,monthly_income,percent_salary_hike,job_satisfaction,environment_satisfaction,work_life_balance,performance_rating,overtime,business_travel,distance_from_home,num_companies_worked,training_times_last_year,stock_option_level,gender,attrition
+1,52,Sales,Sales Executive,Business,Single,19,1,4636,17,4,1,1,3,No,Non-Travel,19,8,1,1,Female,No
+2,29,Sales,Sales Manager,Human Resources,Married,1,1,6508,19,1,2,1,3,No,Travel_Rarely,8,2,2,0,Male,No
+3,46,Sales,Sales Manager,Technical Degree,Married,2,0,8901,23,2,3,1,3,No,Non-Travel,2,7,5,0,Female,No
+4,41,Sales,Sales Executive,Technical Degree,Married,1,1,5454,13,2,1,3,3,No,Travel_Frequently,24,1,0,2,Female,Yes
+5,41,Sales,Sales Manager,Life Sciences,Single,1,1,6995,15,1,3,3,3,No,Travel_Rarely,19,1,6,1,Female,No
+6,51,R&D,Manufacturing Director,Technical Degree,Single,5,1,7117,23,4,3,4,3,No,Travel_Rarely,15,1,3,0,Female,No
+7,36,IT,Data Analyst,Medical,Married,2,1,1500,16,1,2,4,3,No,Travel_Rarely,5,8,2,1,Male,No
+8,46,Sales,Sales Executive,Human Resources,Married,7,0,4834,20,2,2,1,3,No,Travel_Rarely,9,2,3,1,Male,No
+9,22,R&D,Manufacturing Director,Life Sciences,Married,3,1,8641,12,4,4,4,3,No,Travel_Rarely,13,1,1,0,Male,Yes
+10,26,R&D,Laboratory Technician,Technical Degree,Single,3,3,12347,24,1,1,2,4,No,Non-Travel,9,5,3,1,Female,No
+11,44,Sales,Sales Executive,Marketing,Single,0,0,5780,19,1,3,3,3,No,Travel_Rarely,17,8,2,2,Male,No
+12,21,HR,HR Manager,Technical Degree,Divorced,3,1,1500,23,3,2,3,3,No,Travel_Rarely,25,3,4,2,Male,No
+13,39,Sales,Sales Representative,Marketing,Divorced,3,2,4401,22,3,1,1,3,No,Travel_Rarely,7,5,3,3,Male,No
+14,37,Sales,Sales Executive,Human Resources,Divorced,0,0,7510,16,4,2,3,3,Yes,Travel_Rarely,29,0,3,2,Male,Yes
+15,24,IT,IT Support,Medical,Married,6,6,8506,12,2,4,2,3,No,Travel_Rarely,3,6,3,1,Male,Yes
+16,36,Sales,Sales Representative,Medical,Married,9,0,11272,13,2,4,3,3,Yes,Travel_Rarely,1,1,4,1,Male,No
+17,33,Sales,Sales Representative,Business,Married,6,1,1500,24,2,3,3,4,No,Travel_Frequently,2,5,3,2,Male,No
+18,33,R&D,Manufacturing Director,Business,Married,1,0,2940,19,1,4,2,3,No,Travel_Rarely,5,7,4,0,Female,No
+19,34,Finance,Financial Analyst,Business,Divorced,2,2,1780,12,1,2,2,3,Yes,Travel_Rarely,17,0,6,1,Male,No
+20,37,HR,HR Manager,Technical Degree,Single,3,3,12252,18,4,2,3,3,No,Travel_Frequently,7,2,3,0,Male,No
+21,39,Sales,Sales Representative,Medical,Divorced,8,6,9440,13,1,2,3,3,Yes,Travel_Frequently,15,1,3,3,Female,No
+22,35,IT,Data Analyst,Marketing,Married,7,3,1500,11,3,4,2,3,No,Non-Travel,12,8,3,0,Male,No
+23,40,Sales,Sales Executive,Technical Degree,Married,0,0,2805,25,1,1,3,3,Yes,Travel_Frequently,6,2,6,1,Male,No
+24,34,R&D,Manufacturing Director,Business,Divorced,4,3,11687,21,4,3,1,3,Yes,Travel_Rarely,6,1,2,0,Male,No
+25,41,Sales,Sales Executive,Marketing,Married,0,0,9206,14,4,1,3,3,No,Travel_Rarely,30,2,0,3,Male,No
+26,30,Sales,Sales Representative,Medical,Single,3,2,6276,11,3,2,3,3,No,Travel_Rarely,9,0,2,1,Female,No
+27,33,Sales,Sales Representative,Medical,Married,5,0,4612,24,1,4,4,3,No,Travel_Frequently,17,3,1,2,Female,No
+28,40,IT,Software Engineer,Business,Divorced,0,0,1500,24,2,1,1,3,No,Travel_Frequently,14,1,5,1,Male,No
+29,49,HR,HR Specialist,Life Sciences,Single,18,0,7127,25,4,2,2,4,Yes,Non-Travel,12,8,2,0,Female,No
+30,52,R&D,Laboratory Technician,Medical,Married,9,0,4667,17,3,2,2,3,No,Non-Travel,9,2,3,0,Male,No
+31,46,R&D,Manufacturing Director,Human Resources,Divorced,3,0,8763,22,2,4,3,3,No,Travel_Rarely,10,2,0,2,Male,No
+32,37,IT,IT Support,Human Resources,Married,5,1,4783,11,1,2,1,4,Yes,Non-Travel,12,6,6,1,Male,No
+33,33,R&D,Research Scientist,Human Resources,Single,4,4,3116,22,4,1,1,3,No,Non-Travel,24,1,6,2,Female,No
+34,36,R&D,Laboratory Technician,Medical,Single,7,5,9625,22,1,4,3,3,No,Travel_Rarely,21,2,2,1,Male,No
+35,45,R&D,Laboratory Technician,Life Sciences,Married,0,0,7634,25,3,1,2,3,No,Travel_Rarely,17,7,3,1,Female,No
+36,31,Sales,Sales Representative,Human Resources,Married,12,0,5050,15,1,4,3,3,No,Travel_Frequently,30,1,1,3,Female,Yes
+37,32,IT,IT Support,Technical Degree,Married,2,1,7338,15,3,2,4,3,No,Travel_Rarely,1,7,5,1,Female,No
+38,37,Sales,Sales Representative,Business,Single,3,0,1500,16,1,3,3,3,No,Non-Travel,30,0,5,0,Male,No
+39,30,R&D,Laboratory Technician,Marketing,Divorced,1,1,8484,17,3,1,3,3,Yes,Travel_Frequently,10,2,1,1,Female,Yes
+40,25,IT,IT Support,Medical,Divorced,7,4,4440,18,4,2,1,3,Yes,Travel_Rarely,15,2,5,0,Male,No
+41,34,R&D,Laboratory Technician,Medical,Married,1,1,3206,21,3,3,3,3,No,Travel_Frequently,9,3,2,0,Male,Yes
+42,37,Sales,Sales Representative,Marketing,Single,12,1,1500,19,2,4,3,3,No,Travel_Rarely,5,3,0,0,Male,No
+43,46,IT,IT Support,Human Resources,Single,6,0,13357,16,4,4,4,3,No,Travel_Rarely,9,0,3,0,Male,No
+44,22,Sales,Sales Executive,Business,Single,4,3,9534,22,4,4,4,4,No,Travel_Rarely,27,0,1,2,Female,No
+45,28,Sales,Sales Representative,Life Sciences,Married,10,7,8147,21,4,4,2,3,No,Travel_Rarely,5,1,6,2,Male,No
+46,53,Sales,Sales Executive,Marketing,Single,0,0,1500,19,2,1,3,3,No,Travel_Rarely,17,1,0,3,Male,Yes
+47,41,Finance,Financial Analyst,Human Resources,Single,7,0,10949,14,1,3,4,4,Yes,Travel_Rarely,27,7,4,0,Female,No
+48,27,Sales,Sales Executive,Medical,Married,4,0,3251,22,4,4,1,3,Yes,Travel_Rarely,30,7,0,1,Male,No
+49,36,Finance,Finance Manager,Technical Degree,Single,2,0,10316,25,1,2,4,3,No,Travel_Rarely,27,7,1,0,Male,No
+50,45,IT,Data Analyst,Human Resources,Single,4,0,8743,11,4,1,2,4,No,Non-Travel,1,2,3,0,Female,No
+51,32,Finance,Financial Analyst,Medical,Married,8,2,8041,24,2,3,2,3,Yes,Travel_Frequently,24,4,5,0,Male,No
+52,38,Sales,Sales Representative,Human Resources,Divorced,4,0,1500,24,1,3,4,3,No,Non-Travel,25,5,6,2,Female,Yes
+53,34,Sales,Sales Manager,Life Sciences,Married,11,4,11051,17,4,2,3,3,No,Travel_Frequently,1,3,6,0,Male,Yes
+54,39,Sales,Sales Manager,Human Resources,Single,1,1,3503,22,1,3,3,3,Yes,Travel_Frequently,20,5,2,2,Male,No
+55,18,Sales,Sales Executive,Marketing,Divorced,0,0,14755,13,1,4,4,4,No,Travel_Rarely,9,7,1,0,Male,No
+56,19,R&D,Laboratory Technician,Marketing,Married,0,0,9045,21,3,4,3,3,No,Travel_Rarely,17,2,1,0,Male,No
+57,45,IT,Software Engineer,Human Resources,Single,4,1,7088,18,1,3,1,4,Yes,Travel_Rarely,23,2,1,1,Male,No
+58,24,Finance,Accountant,Marketing,Single,6,0,1500,15,3,3,3,3,No,Travel_Rarely,7,2,1,2,Male,No
+59,39,R&D,Research Scientist,Life Sciences,Married,1,0,9743,16,2,1,4,4,No,Non-Travel,16,3,6,0,Male,No
+60,26,Sales,Sales Manager,Marketing,Married,1,1,5232,22,2,1,3,3,No,Non-Travel,20,0,0,1,Female,No
+61,41,Sales,Sales Executive,Technical Degree,Single,0,0,4206,14,3,1,2,3,No,Travel_Frequently,14,2,4,0,Male,No
+62,31,R&D,Laboratory Technician,Life Sciences,Single,13,1,6656,20,2,1,2,3,No,Travel_Rarely,10,6,0,2,Female,No
+63,38,R&D,Laboratory Technician,Life Sciences,Divorced,0,0,13461,18,4,2,1,3,No,Non-Travel,4,6,4,2,Male,Yes
+64,35,R&D,Laboratory Technician,Medical,Married,0,0,5590,23,1,3,2,3,Yes,Travel_Rarely,17,1,0,2,Female,No
+65,27,Sales,Sales Executive,Medical,Divorced,1,1,6591,14,4,3,1,4,No,Travel_Rarely,3,2,5,1,Female,No
+66,36,Sales,Sales Executive,Marketing,Divorced,0,0,9374,24,1,4,2,4,No,Non-Travel,8,3,0,2,Male,Yes
+67,35,R&D,Laboratory Technician,Medical,Single,3,3,4423,11,3,4,3,3,No,Travel_Rarely,22,8,3,1,Female,No
+68,40,Finance,Accountant,Human Resources,Married,2,2,11185,11,2,4,4,3,Yes,Non-Travel,14,7,4,0,Female,Yes
+69,32,Finance,Finance Manager,Medical,Single,1,1,7637,25,1,1,4,4,No,Travel_Rarely,1,1,1,1,Male,No
+70,48,Sales,Sales Representative,Business,Divorced,1,1,6577,18,3,2,3,3,No,Travel_Rarely,27,4,4,0,Male,No
+71,48,Sales,Sales Executive,Human Resources,Divorced,1,1,4146,15,2,2,4,3,Yes,Travel_Frequently,22,6,1,0,Female,No
+72,35,IT,Data Analyst,Human Resources,Married,13,0,5580,12,1,3,4,4,No,Travel_Rarely,13,2,2,1,Male,No
+73,37,Sales,Sales Manager,Business,Married,0,0,10403,25,3,3,3,3,No,Travel_Rarely,8,6,3,0,Male,No
+74,32,Sales,Sales Executive,Medical,Married,14,1,2515,24,3,3,1,3,No,Travel_Rarely,14,2,1,1,Male,Yes
+75,48,R&D,Research Scientist,Human Resources,Married,0,0,9755,20,2,3,4,3,No,Travel_Frequently,2,8,2,1,Female,No
+76,21,Sales,Sales Executive,Medical,Married,3,0,8008,21,1,1,1,4,No,Travel_Rarely,2,1,0,3,Female,Yes
+77,50,Finance,Financial Analyst,Human Resources,Married,6,0,6750,17,3,1,3,3,No,Travel_Frequently,24,8,0,1,Female,No
+78,32,Sales,Sales Executive,Business,Single,8,1,9056,21,3,2,1,3,Yes,Travel_Frequently,30,4,5,1,Female,No
+79,41,Sales,Sales Executive,Medical,Divorced,8,3,3604,14,1,1,2,3,Yes,Travel_Rarely,24,2,5,2,Female,No
+80,31,IT,IT Support,Medical,Single,3,1,4796,20,4,4,1,3,No,Travel_Rarely,24,4,6,1,Male,No
+81,31,Sales,Sales Executive,Marketing,Single,1,0,1500,11,1,2,3,3,No,Travel_Rarely,1,0,5,0,Male,No
+82,21,Finance,Finance Manager,Life Sciences,Married,2,2,5608,21,1,4,1,3,Yes,Travel_Rarely,2,1,6,0,Male,Yes
+83,41,Sales,Sales Representative,Business,Married,5,0,2094,20,4,3,1,3,No,Travel_Frequently,2,5,2,1,Male,No
+84,41,Finance,Financial Analyst,Marketing,Divorced,2,2,6377,13,4,1,3,3,No,Non-Travel,19,1,4,1,Male,No
+85,33,Sales,Sales Representative,Human Resources,Divorced,15,2,10605,22,1,4,2,3,No,Travel_Rarely,27,2,2,0,Male,No
+86,53,R&D,Manufacturing Director,Technical Degree,Divorced,2,2,6533,11,1,3,3,4,Yes,Travel_Frequently,29,1,3,0,Male,No
+87,39,R&D,Manufacturing Director,Human Resources,Married,3,0,5804,19,2,4,2,3,No,Travel_Rarely,25,0,2,0,Female,No
+88,45,Sales,Sales Representative,Human Resources,Single,8,1,5906,22,3,2,2,3,No,Travel_Rarely,23,3,2,2,Male,No
+89,25,IT,IT Support,Medical,Divorced,7,0,1500,12,3,3,2,4,Yes,Travel_Frequently,9,1,1,0,Female,Yes
+90,31,Finance,Accountant,Business,Single,4,4,1713,24,3,2,1,4,No,Non-Travel,7,7,0,2,Female,No
+91,29,R&D,Research Scientist,Human Resources,Single,3,2,4042,22,3,4,1,3,No,Travel_Frequently,14,6,6,1,Male,No
+92,30,HR,HR Specialist,Technical Degree,Married,5,5,7717,13,4,4,3,3,Yes,Travel_Rarely,29,6,5,0,Male,No
+93,28,R&D,Laboratory Technician,Marketing,Single,3,3,1863,23,2,3,1,3,No,Travel_Rarely,4,8,1,3,Male,Yes
+94,22,Finance,Accountant,Life Sciences,Divorced,2,2,11184,13,2,4,1,3,No,Travel_Frequently,17,7,1,0,Female,No
+95,34,R&D,Laboratory Technician,Business,Single,1,1,7425,14,3,4,4,3,Yes,Non-Travel,30,5,4,0,Male,No
+96,39,IT,Data Analyst,Marketing,Married,1,1,1500,22,4,2,2,3,Yes,Travel_Rarely,26,3,3,0,Female,No
+97,36,R&D,Laboratory Technician,Marketing,Married,2,2,5957,18,2,4,3,3,No,Travel_Rarely,23,4,3,0,Female,No
+98,24,Sales,Sales Representative,Marketing,Divorced,2,0,3915,11,3,4,4,4,No,Travel_Rarely,22,2,2,0,Male,No
+99,40,R&D,Laboratory Technician,Medical,Single,2,2,9587,23,1,1,2,3,No,Travel_Rarely,9,2,6,1,Female,No
+100,60,Finance,Financial Analyst,Medical,Divorced,2,1,14428,19,1,3,2,3,No,Travel_Rarely,3,7,5,0,Female,No
+101,36,R&D,Research Scientist,Marketing,Divorced,3,1,6790,18,4,4,2,3,No,Travel_Rarely,6,0,1,1,Female,No
+102,35,R&D,Laboratory Technician,Medical,Divorced,0,0,3357,19,1,2,3,3,No,Non-Travel,20,5,6,1,Male,No
+103,42,Sales,Sales Representative,Business,Divorced,5,0,10521,15,2,3,1,3,No,Travel_Rarely,16,8,6,1,Male,No
+104,31,Finance,Accountant,Marketing,Married,13,2,3353,12,3,4,4,3,No,Travel_Frequently,28,3,5,0,Male,No
+105,31,R&D,Manufacturing Director,Business,Single,1,1,1500,11,1,1,4,3,No,Travel_Frequently,18,6,2,0,Male,No
+106,38,Finance,Finance Manager,Human Resources,Married,8,0,13616,24,4,2,1,3,Yes,Travel_Rarely,15,2,0,0,Male,No
+107,36,R&D,Research Scientist,Technical Degree,Married,4,1,1740,11,3,3,3,3,Yes,Non-Travel,1,0,3,2,Female,No
+108,36,R&D,Research Scientist,Life Sciences,Married,3,3,8658,17,4,2,4,3,No,Travel_Rarely,3,3,1,0,Male,No
+109,34,Sales,Sales Executive,Human Resources,Married,3,1,2710,22,2,4,1,3,Yes,Travel_Rarely,15,2,0,1,Male,No
+110,36,Sales,Sales Manager,Human Resources,Married,2,2,5798,20,4,4,3,3,No,Non-Travel,2,0,5,0,Male,No
+111,38,IT,Data Analyst,Technical Degree,Single,13,4,9651,21,1,3,3,3,No,Travel_Rarely,16,2,6,0,Female,No
+112,29,Finance,Accountant,Marketing,Married,4,0,5351,11,3,3,3,3,Yes,Travel_Rarely,21,5,6,2,Female,No
+113,37,IT,Software Engineer,Life Sciences,Single,4,2,8459,17,4,4,4,3,No,Travel_Frequently,26,0,2,0,Female,No
+114,36,Finance,Finance Manager,Business,Divorced,4,0,9650,22,2,3,4,3,No,Non-Travel,18,6,1,3,Male,No
+115,38,HR,HR Manager,Business,Single,1,0,1500,17,2,3,1,3,No,Travel_Rarely,3,5,6,1,Female,No
+116,49,R&D,Manufacturing Director,Technical Degree,Married,1,1,3683,24,2,2,2,3,Yes,Non-Travel,23,5,3,0,Female,Yes
+117,45,IT,Data Analyst,Business,Single,11,0,11749,24,4,1,2,3,No,Non-Travel,9,0,0,2,Male,No
+118,29,Sales,Sales Representative,Life Sciences,Single,11,1,1500,13,4,1,4,3,No,Travel_Frequently,5,0,2,0,Female,Yes
+119,33,IT,Data Analyst,Technical Degree,Single,0,0,4045,25,4,1,4,3,No,Travel_Rarely,3,3,5,1,Male,No
+120,41,R&D,Research Scientist,Human Resources,Divorced,1,1,1500,15,2,2,1,4,No,Travel_Frequently,2,0,6,2,Female,No
+121,39,Sales,Sales Executive,Technical Degree,Married,2,0,3555,15,3,1,2,3,No,Travel_Rarely,19,1,3,0,Male,No
+122,23,R&D,Research Scientist,Technical Degree,Single,1,0,6447,18,1,4,2,3,No,Non-Travel,27,5,5,3,Male,No
+123,30,R&D,Laboratory Technician,Medical,Married,12,1,10149,19,3,3,2,3,No,Travel_Rarely,5,0,1,2,Female,No
+124,41,R&D,Research Scientist,Business,Single,6,5,3275,25,2,1,3,3,No,Travel_Rarely,26,7,0,1,Male,Yes
+125,39,R&D,Manufacturing Director,Medical,Divorced,9,0,4905,12,2,4,3,3,Yes,Travel_Rarely,12,4,1,0,Male,No
+126,56,Finance,Accountant,Marketing,Single,1,1,3179,17,2,1,4,3,No,Travel_Rarely,5,8,2,0,Male,No
+127,44,Sales,Sales Executive,Human Resources,Single,2,1,8253,14,2,2,2,3,No,Travel_Frequently,29,7,6,0,Male,No
+128,31,R&D,Research Scientist,Technical Degree,Divorced,6,6,2547,24,1,1,4,3,No,Travel_Frequently,17,5,2,3,Female,Yes
+129,36,Sales,Sales Manager,Business,Married,7,0,3604,11,3,2,2,3,No,Travel_Frequently,2,5,4,0,Male,No
+130,54,Sales,Sales Manager,Medical,Married,9,0,1500,19,2,3,4,4,No,Travel_Frequently,10,7,3,2,Male,Yes
+131,37,Sales,Sales Executive,Medical,Single,2,0,5119,20,2,1,3,3,Yes,Travel_Frequently,1,3,2,1,Female,No
+132,43,Sales,Sales Executive,Medical,Single,0,0,10803,25,2,1,3,3,Yes,Travel_Rarely,17,1,0,0,Male,No
+133,37,HR,HR Manager,Medical,Married,4,4,5539,11,4,2,1,3,No,Travel_Rarely,14,8,0,2,Female,No
+134,31,HR,HR Manager,Marketing,Married,5,0,7262,16,4,1,3,3,No,Travel_Frequently,30,6,5,0,Female,No
+135,47,Sales,Sales Manager,Business,Divorced,0,0,1785,25,1,2,2,3,No,Travel_Rarely,30,0,6,0,Female,No
+136,46,IT,IT Support,Business,Single,10,1,10116,16,3,1,1,3,Yes,Travel_Rarely,14,0,2,1,Female,Yes
+137,33,Sales,Sales Manager,Technical Degree,Single,2,0,3927,12,2,4,1,3,No,Travel_Frequently,30,4,2,1,Male,No
+138,34,HR,HR Specialist,Life Sciences,Single,0,0,7117,19,3,4,3,3,No,Travel_Rarely,10,5,1,0,Female,No
+139,31,Sales,Sales Executive,Life Sciences,Married,2,2,9558,20,3,3,4,3,Yes,Travel_Frequently,7,0,1,2,Female,No
+140,24,Finance,Accountant,Technical Degree,Divorced,2,2,9395,12,1,2,2,3,No,Travel_Rarely,5,4,6,1,Female,No
+141,25,Finance,Finance Manager,Business,Single,7,0,7567,24,2,4,1,3,Yes,Travel_Rarely,19,6,4,2,Male,No
+142,50,R&D,Laboratory Technician,Marketing,Divorced,1,1,1500,24,4,3,3,3,Yes,Travel_Rarely,18,5,0,3,Male,No
+143,29,R&D,Research Scientist,Life Sciences,Single,0,0,8492,17,4,4,2,4,Yes,Travel_Frequently,11,3,2,2,Male,No
+144,25,Sales,Sales Representative,Human Resources,Single,3,3,7687,21,3,3,4,3,No,Travel_Rarely,22,7,2,0,Male,No
+145,29,R&D,Research Scientist,Marketing,Married,2,1,1500,23,4,3,4,4,No,Travel_Frequently,5,6,3,1,Male,No
+146,51,Sales,Sales Representative,Medical,Divorced,1,1,5502,19,3,1,3,3,No,Non-Travel,29,5,6,2,Female,No
+147,27,Finance,Financial Analyst,Business,Married,4,1,5156,23,2,4,2,3,Yes,Travel_Rarely,4,0,5,0,Male,No
+148,30,IT,Data Analyst,Medical,Divorced,7,2,3369,20,1,1,1,3,Yes,Travel_Rarely,18,8,4,0,Male,No
+149,48,R&D,Manufacturing Director,Marketing,Divorced,6,6,4548,21,1,1,1,3,Yes,Travel_Frequently,16,6,6,0,Male,No
+150,41,HR,HR Manager,Technical Degree,Single,1,1,7522,20,3,2,1,4,Yes,Non-Travel,29,1,2,0,Male,Yes
+151,38,R&D,Manufacturing Director,Technical Degree,Divorced,3,3,1765,15,2,2,2,3,Yes,Travel_Frequently,28,0,6,1,Male,Yes
+152,27,Sales,Sales Representative,Marketing,Single,2,0,5213,16,2,4,3,3,No,Travel_Rarely,1,3,0,0,Female,Yes
+153,45,R&D,Research Scientist,Technical Degree,Single,0,0,1500,14,3,4,3,3,No,Non-Travel,4,5,4,1,Male,No
+154,20,Sales,Sales Executive,Marketing,Married,2,0,7852,24,3,2,2,3,No,Non-Travel,9,2,4,2,Female,No
+155,41,Sales,Sales Representative,Marketing,Divorced,1,1,5775,20,4,2,3,4,No,Travel_Rarely,8,2,5,2,Male,No
+156,37,R&D,Manufacturing Director,Human Resources,Married,5,0,3176,20,2,2,1,3,No,Non-Travel,28,6,0,0,Male,Yes
+157,42,HR,HR Specialist,Human Resources,Single,4,0,1500,15,3,2,1,3,Yes,Travel_Frequently,26,4,1,0,Female,Yes
+158,46,Sales,Sales Representative,Technical Degree,Single,1,1,3836,22,4,2,3,3,Yes,Travel_Rarely,26,5,3,1,Female,No
+159,59,IT,Software Engineer,Medical,Single,6,3,8400,13,2,3,1,3,Yes,Travel_Rarely,8,0,3,1,Female,No
+160,45,Finance,Finance Manager,Life Sciences,Single,10,0,8932,23,3,2,2,4,No,Travel_Rarely,9,5,0,2,Male,No
+161,37,IT,IT Support,Business,Married,1,0,11686,22,1,1,3,4,Yes,Travel_Frequently,24,6,5,1,Male,Yes
+162,42,Sales,Sales Representative,Human Resources,Divorced,0,0,11618,13,4,3,4,3,No,Travel_Rarely,7,8,6,1,Female,No
+163,35,Sales,Sales Executive,Technical Degree,Single,4,2,4507,13,2,3,2,3,No,Non-Travel,12,3,5,1,Male,No
+164,48,HR,HR Specialist,Medical,Married,7,1,7706,12,4,2,3,3,No,Non-Travel,23,3,2,1,Male,No
+165,51,R&D,Laboratory Technician,Life Sciences,Single,10,1,8827,12,4,2,1,3,No,Non-Travel,16,0,2,1,Male,No
+166,33,Sales,Sales Representative,Life Sciences,Married,1,0,9558,16,3,3,2,4,No,Non-Travel,15,7,0,3,Female,No
+167,42,IT,Data Analyst,Technical Degree,Single,3,2,7851,13,2,3,1,3,No,Non-Travel,10,4,5,1,Male,Yes
+168,37,Sales,Sales Executive,Marketing,Single,2,1,1940,13,2,1,3,3,No,Travel_Rarely,6,5,2,1,Male,No
+169,41,Sales,Sales Executive,Technical Degree,Married,5,2,1793,13,4,1,2,4,No,Travel_Rarely,6,1,1,0,Male,No
+170,34,IT,Data Analyst,Technical Degree,Single,9,2,13133,12,4,2,2,3,No,Non-Travel,27,8,3,1,Female,No
+171,34,Sales,Sales Executive,Business,Single,6,0,10336,16,2,2,4,3,Yes,Travel_Rarely,19,3,3,1,Male,No
+172,32,IT,IT Support,Human Resources,Married,4,4,5977,13,1,1,3,3,No,Travel_Rarely,19,5,3,0,Male,No
+173,36,Finance,Financial Analyst,Medical,Single,1,0,9411,18,4,1,2,4,No,Travel_Rarely,19,5,4,0,Male,Yes
+174,44,R&D,Research Scientist,Business,Single,12,0,1500,20,2,3,1,3,Yes,Travel_Rarely,23,8,3,1,Male,No
+175,42,IT,IT Support,Human Resources,Divorced,5,0,9184,22,1,4,2,3,No,Travel_Rarely,23,1,5,1,Female,No
+176,25,R&D,Research Scientist,Life Sciences,Single,2,0,12257,20,4,1,2,3,No,Travel_Rarely,13,5,0,3,Male,No
+177,47,R&D,Research Scientist,Marketing,Single,1,1,5929,14,2,1,3,3,Yes,Travel_Rarely,11,0,6,0,Female,No
+178,31,Sales,Sales Manager,Business,Married,10,1,1500,22,3,1,3,3,No,Travel_Frequently,4,3,2,1,Female,No
+179,39,Sales,Sales Executive,Marketing,Single,1,0,10037,25,4,1,1,4,No,Non-Travel,18,6,6,0,Female,No
+180,32,Sales,Sales Representative,Medical,Married,3,3,8790,13,2,4,4,3,No,Travel_Frequently,2,6,6,1,Male,No
+181,42,R&D,Manufacturing Director,Marketing,Married,8,1,5894,17,2,3,2,3,No,Non-Travel,6,7,2,3,Female,No
+182,31,Sales,Sales Executive,Business,Married,3,3,7230,15,2,4,1,3,No,Travel_Rarely,5,4,0,0,Male,No
+183,43,IT,Software Engineer,Marketing,Divorced,3,1,4073,13,1,2,4,3,No,Travel_Rarely,12,3,6,1,Female,No
+184,26,R&D,Manufacturing Director,Medical,Married,4,3,2284,14,2,3,4,3,No,Travel_Rarely,22,7,4,2,Male,No
+185,34,Sales,Sales Manager,Human Resources,Single,5,5,1500,15,4,4,4,3,No,Travel_Rarely,30,1,1,0,Female,No
+186,30,Sales,Sales Executive,Medical,Divorced,4,0,1500,12,1,2,3,4,No,Travel_Frequently,12,6,5,2,Female,No
+187,39,IT,IT Support,Human Resources,Single,1,1,6792,19,1,2,3,3,Yes,Non-Travel,2,3,4,1,Male,Yes
+188,37,IT,IT Support,Life Sciences,Single,17,1,2369,21,1,1,1,3,No,Travel_Frequently,11,0,1,2,Male,No
+189,30,Sales,Sales Manager,Business,Single,4,4,2407,21,1,4,4,3,No,Travel_Frequently,6,6,6,1,Female,No
+190,31,Sales,Sales Representative,Life Sciences,Single,8,0,1500,13,1,1,3,3,No,Travel_Frequently,2,5,1,0,Female,No
+191,36,Finance,Accountant,Technical Degree,Married,2,2,9016,21,3,2,3,3,Yes,Travel_Rarely,27,0,6,2,Female,No
+192,31,R&D,Manufacturing Director,Life Sciences,Divorced,1,1,4728,14,3,2,3,3,Yes,Travel_Rarely,21,5,1,1,Male,No
+193,35,Sales,Sales Manager,Technical Degree,Single,1,1,2797,23,2,2,3,4,No,Travel_Rarely,5,2,4,1,Male,No
+194,40,R&D,Laboratory Technician,Life Sciences,Divorced,12,0,4513,25,4,4,2,3,No,Travel_Frequently,4,0,0,1,Male,No
+195,47,R&D,Laboratory Technician,Technical Degree,Married,6,0,1500,17,4,2,1,3,Yes,Travel_Rarely,14,5,1,1,Male,No
+196,46,IT,Software Engineer,Business,Single,7,1,8732,20,4,3,2,3,No,Travel_Rarely,11,3,1,1,Male,No
+197,38,IT,Software Engineer,Medical,Single,1,0,11673,25,3,1,4,3,Yes,Travel_Frequently,30,0,6,0,Female,No
+198,48,Sales,Sales Executive,Life Sciences,Married,8,3,15157,14,4,4,1,3,No,Travel_Rarely,22,5,0,2,Male,No
+199,32,R&D,Research Scientist,Human Resources,Divorced,7,1,1500,19,4,1,1,4,Yes,Travel_Frequently,3,1,3,1,Male,Yes
+200,20,R&D,Manufacturing Director,Life Sciences,Single,2,0,4518,22,1,3,4,4,No,Non-Travel,7,3,5,0,Male,No
+201,44,Sales,Sales Executive,Human Resources,Married,7,1,1529,17,4,3,3,3,Yes,Travel_Rarely,21,4,4,3,Female,No
+202,36,R&D,Laboratory Technician,Human Resources,Married,2,1,1543,25,4,4,2,3,No,Travel_Rarely,14,0,1,3,Female,No
+203,43,IT,Software Engineer,Human Resources,Married,1,0,3515,18,1,1,1,3,No,Non-Travel,23,7,4,3,Female,Yes
+204,46,R&D,Manufacturing Director,Marketing,Married,1,0,9968,19,4,2,4,3,No,Non-Travel,17,5,0,1,Female,No
+205,44,IT,Data Analyst,Medical,Married,1,1,7097,24,3,4,2,3,No,Non-Travel,25,8,1,0,Female,No
+206,45,Sales,Sales Manager,Business,Single,3,1,2998,12,1,3,4,3,No,Travel_Frequently,14,2,5,0,Female,No
+207,40,R&D,Research Scientist,Business,Married,1,1,14888,11,3,4,3,3,No,Travel_Rarely,15,2,6,1,Male,No
+208,56,R&D,Manufacturing Director,Marketing,Married,0,0,7140,15,3,4,3,3,Yes,Travel_Rarely,19,2,2,2,Female,No
+209,27,Sales,Sales Manager,Marketing,Married,0,0,12414,17,4,1,2,3,Yes,Travel_Frequently,10,5,0,0,Female,No
+210,32,R&D,Manufacturing Director,Technical Degree,Married,8,0,12771,16,3,3,2,3,No,Travel_Rarely,30,5,0,2,Female,Yes
+211,39,R&D,Laboratory Technician,Technical Degree,Divorced,6,0,7457,13,4,1,1,3,No,Travel_Rarely,15,6,3,2,Male,No
+212,51,R&D,Research Scientist,Life Sciences,Married,1,1,6291,12,2,2,4,3,No,Travel_Frequently,10,6,6,0,Male,Yes
+213,38,R&D,Research Scientist,Medical,Married,4,0,5412,17,4,1,2,3,No,Travel_Rarely,2,6,6,2,Female,No
+214,23,Sales,Sales Manager,Marketing,Married,2,2,9625,25,1,2,3,3,No,Non-Travel,13,4,4,1,Male,Yes
+215,39,IT,Data Analyst,Marketing,Married,4,0,10204,20,3,3,2,3,Yes,Travel_Rarely,21,7,5,0,Male,No
+216,37,R&D,Manufacturing Director,Business,Single,2,2,3099,18,1,3,1,3,No,Travel_Rarely,19,0,2,0,Female,No
+217,30,R&D,Manufacturing Director,Human Resources,Divorced,0,0,1500,24,4,2,2,3,Yes,Travel_Rarely,21,2,6,1,Male,Yes
+218,32,R&D,Manufacturing Director,Human Resources,Single,10,1,8297,12,3,2,2,3,Yes,Travel_Frequently,7,7,0,3,Female,No
+219,39,HR,HR Manager,Human Resources,Single,10,0,4884,20,4,2,1,3,No,Non-Travel,6,4,6,2,Male,No
+220,34,Sales,Sales Representative,Human Resources,Married,3,3,4470,21,3,2,2,3,No,Travel_Rarely,8,0,2,0,Male,No
+221,33,Sales,Sales Executive,Life Sciences,Divorced,0,0,9879,19,2,4,3,3,No,Non-Travel,27,3,5,0,Female,No
+222,23,IT,Software Engineer,Medical,Married,4,4,8249,23,2,4,3,3,No,Travel_Rarely,18,3,1,2,Female,No
+223,33,Sales,Sales Manager,Life Sciences,Married,9,0,3166,14,1,1,3,3,Yes,Non-Travel,10,5,2,0,Female,No
+224,35,Finance,Finance Manager,Business,Married,7,0,5921,17,4,1,1,3,No,Travel_Rarely,15,0,4,1,Female,No
+225,39,Sales,Sales Manager,Medical,Single,7,3,3490,12,2,3,2,3,No,Non-Travel,1,7,2,0,Female,No
+226,44,Sales,Sales Manager,Medical,Single,0,0,5977,19,1,3,4,3,Yes,Travel_Rarely,2,5,1,0,Male,Yes
+227,43,IT,Software Engineer,Technical Degree,Married,1,0,1500,13,1,1,4,3,No,Travel_Rarely,7,3,0,2,Female,No
+228,44,R&D,Research Scientist,Life Sciences,Divorced,1,1,6497,24,3,1,1,3,No,Travel_Rarely,8,8,5,0,Male,No
+229,30,Sales,Sales Manager,Medical,Divorced,0,0,6926,17,2,3,3,4,Yes,Travel_Rarely,19,0,2,2,Male,Yes
+230,30,Finance,Finance Manager,Technical Degree,Divorced,1,1,5659,11,2,2,3,3,No,Travel_Rarely,30,5,5,2,Female,No
+231,37,IT,IT Support,Medical,Single,1,1,12974,18,1,2,1,3,No,Travel_Rarely,3,5,4,1,Female,No
+232,42,Finance,Accountant,Life Sciences,Married,0,0,3491,20,1,4,2,4,No,Travel_Frequently,26,8,2,1,Male,No
+233,37,IT,Data Analyst,Marketing,Married,2,2,12716,17,2,2,2,3,No,Travel_Rarely,29,0,3,2,Female,No
+234,43,R&D,Research Scientist,Marketing,Married,5,0,14294,17,2,3,4,3,No,Non-Travel,16,1,6,1,Male,No
+235,50,Sales,Sales Representative,Human Resources,Married,2,2,4529,23,4,1,3,3,No,Travel_Frequently,6,7,3,0,Male,No
+236,19,R&D,Research Scientist,Medical,Married,1,1,7884,25,4,3,3,3,No,Travel_Rarely,8,6,2,1,Male,No
+237,55,R&D,Research Scientist,Human Resources,Single,9,0,9235,19,1,2,1,3,No,Travel_Rarely,26,5,5,1,Female,No
+238,38,Sales,Sales Representative,Marketing,Divorced,2,1,10591,11,4,1,3,3,No,Travel_Frequently,12,6,4,2,Male,No
+239,18,Sales,Sales Manager,Marketing,Divorced,0,0,8928,18,1,4,4,3,No,Travel_Rarely,5,7,0,0,Male,No
+240,36,Sales,Sales Manager,Human Resources,Married,4,0,3939,11,1,4,2,3,No,Travel_Rarely,9,3,2,1,Male,No
+241,30,Finance,Finance Manager,Business,Single,0,0,4211,19,4,4,3,3,No,Travel_Rarely,6,7,6,0,Male,No
+242,28,Sales,Sales Manager,Technical Degree,Single,7,1,5214,18,2,3,1,4,No,Travel_Frequently,25,2,2,0,Female,No
+243,39,Sales,Sales Representative,Life Sciences,Divorced,7,1,3225,21,3,4,3,3,No,Travel_Frequently,9,7,4,0,Male,No
+244,41,Sales,Sales Manager,Business,Married,6,2,7680,15,4,4,1,3,Yes,Travel_Rarely,30,4,6,1,Female,Yes
+245,26,R&D,Laboratory Technician,Medical,Divorced,0,0,3517,12,3,2,1,3,No,Non-Travel,20,6,6,3,Male,Yes
+246,21,Finance,Accountant,Medical,Married,0,0,8479,17,3,4,4,3,No,Travel_Rarely,28,2,4,1,Male,No
+247,30,Sales,Sales Executive,Medical,Married,0,0,9265,23,4,1,1,3,No,Travel_Rarely,19,3,4,2,Male,No
+248,48,Sales,Sales Executive,Marketing,Married,4,1,2315,25,1,3,1,3,No,Travel_Frequently,21,4,1,1,Male,No
+249,33,Finance,Finance Manager,Marketing,Single,2,0,4326,19,3,2,2,4,No,Travel_Rarely,19,1,2,0,Male,No
+250,44,Sales,Sales Manager,Human Resources,Married,1,1,9513,18,2,4,3,3,No,Travel_Frequently,19,0,0,0,Female,Yes
+251,23,IT,IT Support,Marketing,Married,4,2,7631,11,2,2,2,3,Yes,Travel_Frequently,19,0,1,2,Male,Yes
+252,35,IT,Data Analyst,Life Sciences,Married,2,0,9710,19,1,1,4,3,No,Travel_Frequently,14,0,6,0,Female,No
+253,25,R&D,Laboratory Technician,Human Resources,Married,0,0,5238,19,4,4,2,3,No,Non-Travel,13,3,0,0,Male,No
+254,43,Finance,Financial Analyst,Marketing,Married,2,2,14034,21,3,1,1,3,Yes,Travel_Rarely,1,8,2,0,Female,No
+255,30,Sales,Sales Manager,Life Sciences,Divorced,3,0,3889,16,2,3,4,3,No,Travel_Frequently,15,5,0,2,Female,No
+256,40,Finance,Accountant,Human Resources,Single,8,5,7232,24,2,1,3,3,No,Travel_Rarely,9,3,5,3,Female,No
+257,35,Sales,Sales Representative,Medical,Divorced,11,4,3530,23,2,2,1,3,Yes,Travel_Rarely,18,0,6,0,Male,No
+258,52,IT,Data Analyst,Business,Married,1,0,10690,13,4,4,2,3,Yes,Travel_Rarely,12,1,0,3,Female,No
+259,31,Finance,Finance Manager,Business,Divorced,5,3,6632,20,1,4,2,4,No,Travel_Rarely,23,7,5,0,Female,No
+260,46,Sales,Sales Executive,Life Sciences,Single,5,3,10851,14,2,1,4,3,No,Travel_Rarely,8,0,1,2,Female,Yes
+261,41,Sales,Sales Executive,Business,Divorced,3,0,6023,22,1,4,3,3,Yes,Travel_Rarely,16,1,6,0,Male,Yes
+262,53,R&D,Laboratory Technician,Human Resources,Married,8,0,4340,20,1,4,1,3,Yes,Non-Travel,21,8,4,2,Male,No
+263,37,HR,HR Manager,Life Sciences,Single,4,3,4579,21,4,4,1,3,No,Travel_Rarely,6,7,1,1,Male,No
+264,43,R&D,Laboratory Technician,Marketing,Single,7,4,4241,15,1,1,2,3,No,Travel_Frequently,4,4,2,0,Male,No
+265,43,Sales,Sales Executive,Life Sciences,Married,4,4,11096,23,1,1,2,4,No,Travel_Rarely,14,3,6,0,Male,Yes
+266,43,HR,HR Specialist,Medical,Single,7,3,1919,16,4,1,2,3,No,Travel_Rarely,9,4,6,0,Female,No
+267,33,Sales,Sales Manager,Medical,Divorced,13,3,3405,25,4,3,3,3,No,Non-Travel,18,3,4,2,Female,Yes
+268,36,Finance,Finance Manager,Human Resources,Single,8,4,1646,18,2,1,1,3,No,Travel_Rarely,21,1,4,0,Male,No
+269,28,IT,Data Analyst,Medical,Single,1,0,6690,13,1,2,2,3,Yes,Travel_Frequently,1,6,5,1,Female,No
+270,46,Finance,Financial Analyst,Life Sciences,Single,2,2,10750,12,3,3,1,3,Yes,Travel_Frequently,21,2,5,1,Male,No
+271,33,R&D,Research Scientist,Technical Degree,Married,4,1,4936,25,3,1,2,4,No,Travel_Rarely,21,4,6,0,Male,No
+272,49,R&D,Manufacturing Director,Business,Divorced,2,2,12843,23,1,4,3,3,No,Travel_Rarely,13,3,0,0,Male,No
+273,35,Finance,Financial Analyst,Life Sciences,Single,5,2,4769,12,1,2,3,3,No,Non-Travel,5,0,3,1,Female,No
+274,31,Sales,Sales Executive,Marketing,Married,1,1,6654,24,3,3,2,3,Yes,Travel_Rarely,9,2,4,0,Female,No
+275,42,IT,Software Engineer,Marketing,Divorced,1,0,4546,11,2,2,2,3,No,Travel_Frequently,8,7,2,0,Male,No
+276,44,Sales,Sales Representative,Life Sciences,Married,3,3,2863,13,4,4,1,3,Yes,Travel_Rarely,16,1,3,2,Male,No
+277,43,Sales,Sales Representative,Technical Degree,Married,1,0,12680,20,3,4,4,3,Yes,Travel_Rarely,2,3,3,1,Male,No
+278,40,Sales,Sales Representative,Technical Degree,Divorced,0,0,2373,18,1,2,2,3,No,Travel_Rarely,4,4,3,2,Female,Yes
+279,30,Sales,Sales Representative,Human Resources,Married,0,0,6046,19,3,1,1,3,No,Travel_Rarely,9,0,5,2,Male,No
+280,33,R&D,Research Scientist,Technical Degree,Divorced,2,2,8829,13,4,2,3,3,Yes,Travel_Frequently,11,5,5,1,Male,Yes
+281,48,R&D,Research Scientist,Medical,Single,1,1,10019,13,3,4,2,3,No,Travel_Rarely,11,1,3,0,Male,No
+282,40,R&D,Manufacturing Director,Marketing,Single,11,2,4826,23,4,2,2,4,Yes,Travel_Rarely,10,7,2,0,Female,No
+283,33,HR,HR Specialist,Business,Married,9,2,7147,22,3,2,2,3,No,Non-Travel,20,7,3,0,Male,No
+284,52,Sales,Sales Representative,Business,Single,0,0,13277,24,2,2,2,3,No,Travel_Frequently,2,6,1,1,Male,No
+285,58,IT,IT Support,Business,Single,0,0,9051,13,3,4,1,4,Yes,Travel_Frequently,4,4,0,2,Female,No
+286,43,Finance,Finance Manager,Technical Degree,Single,0,0,3407,12,1,4,2,3,No,Travel_Rarely,22,8,4,1,Male,Yes
+287,32,IT,Data Analyst,Life Sciences,Married,10,0,1500,14,2,4,3,3,No,Travel_Rarely,27,0,4,1,Female,No
+288,32,R&D,Manufacturing Director,Human Resources,Married,2,0,6748,13,2,4,3,3,No,Travel_Rarely,14,3,4,2,Female,No
+289,36,R&D,Laboratory Technician,Marketing,Married,2,0,1500,21,3,2,2,3,No,Travel_Frequently,4,2,3,0,Female,No
+290,24,Sales,Sales Representative,Medical,Divorced,6,0,8946,23,3,2,4,3,No,Travel_Rarely,25,5,0,0,Male,No
+291,28,HR,HR Specialist,Marketing,Divorced,1,1,9563,20,3,3,3,3,Yes,Non-Travel,15,0,1,1,Male,No
+292,37,Sales,Sales Executive,Medical,Single,2,0,4594,12,2,1,2,4,Yes,Travel_Rarely,9,3,0,3,Female,No
+293,34,Sales,Sales Manager,Marketing,Single,1,1,9332,12,3,3,3,3,No,Travel_Rarely,9,1,2,0,Male,Yes
+294,33,Finance,Finance Manager,Marketing,Married,0,0,8614,17,3,3,4,3,Yes,Travel_Rarely,18,2,6,0,Male,Yes
+295,47,Finance,Financial Analyst,Life Sciences,Single,3,3,1500,21,1,2,2,3,No,Travel_Rarely,15,3,4,1,Male,No
+296,50,IT,Software Engineer,Human Resources,Single,3,0,4810,11,1,4,2,3,No,Travel_Rarely,17,0,0,0,Female,No
+297,47,R&D,Research Scientist,Marketing,Single,3,1,6622,22,2,3,3,3,Yes,Non-Travel,15,4,3,0,Male,No
+298,22,Sales,Sales Representative,Human Resources,Divorced,2,1,2594,22,2,2,2,3,No,Travel_Frequently,15,5,0,1,Female,No
+299,25,R&D,Research Scientist,Human Resources,Single,3,0,2556,18,1,1,4,3,No,Non-Travel,26,3,3,3,Female,No
+300,33,R&D,Manufacturing Director,Human Resources,Divorced,10,1,1500,25,3,1,1,3,No,Non-Travel,30,0,6,1,Male,Yes
+301,45,Sales,Sales Executive,Human Resources,Single,8,3,7038,23,3,4,1,4,Yes,Travel_Rarely,23,0,0,1,Male,No
+302,49,Sales,Sales Manager,Marketing,Divorced,1,0,13285,18,4,2,2,3,Yes,Travel_Rarely,14,5,0,3,Female,Yes
+303,50,R&D,Research Scientist,Marketing,Divorced,0,0,12744,19,3,4,4,3,No,Travel_Rarely,5,7,0,0,Female,No
+304,50,Finance,Finance Manager,Marketing,Divorced,0,0,1500,24,2,3,3,3,Yes,Travel_Rarely,11,6,0,0,Male,No
+305,35,IT,Data Analyst,Human Resources,Single,3,3,1500,14,2,3,3,3,No,Travel_Rarely,20,6,2,0,Male,No
+306,37,Finance,Finance Manager,Life Sciences,Single,2,2,5949,14,1,2,2,3,No,Travel_Rarely,21,6,6,1,Female,No
+307,46,IT,Software Engineer,Marketing,Married,9,3,8714,22,3,2,1,4,No,Travel_Frequently,15,7,6,2,Female,No
+308,37,Sales,Sales Executive,Marketing,Married,7,3,2125,14,1,3,1,3,No,Non-Travel,12,1,3,2,Female,No
+309,35,IT,Data Analyst,Technical Degree,Married,0,0,9422,24,4,3,3,3,No,Travel_Rarely,28,1,4,2,Female,Yes
+310,45,Sales,Sales Manager,Life Sciences,Divorced,0,0,1500,11,2,2,2,3,No,Travel_Rarely,22,1,5,1,Male,No
+311,28,R&D,Research Scientist,Human Resources,Divorced,1,0,7789,22,2,3,3,3,Yes,Travel_Rarely,20,3,2,1,Male,No
+312,39,IT,Software Engineer,Business,Married,5,1,7899,13,3,3,3,3,No,Travel_Frequently,16,8,0,1,Male,No
+313,32,Sales,Sales Manager,Human Resources,Married,4,0,7500,13,1,3,1,4,No,Travel_Rarely,1,3,4,1,Female,No
+314,47,Finance,Accountant,Medical,Single,5,5,11355,16,2,3,3,3,Yes,Travel_Rarely,21,1,6,2,Female,Yes
+315,31,Sales,Sales Executive,Life Sciences,Divorced,12,0,5382,17,2,2,2,3,No,Travel_Rarely,4,3,2,2,Female,Yes
+316,48,IT,Software Engineer,Marketing,Single,1,1,6126,24,4,2,3,3,No,Travel_Rarely,18,3,1,1,Female,No
+317,49,Sales,Sales Executive,Marketing,Divorced,0,0,10608,23,4,1,2,3,Yes,Travel_Rarely,17,6,3,3,Female,No
+318,35,R&D,Laboratory Technician,Human Resources,Married,16,7,7105,16,2,2,2,3,Yes,Travel_Rarely,3,5,5,1,Male,No
+319,39,R&D,Manufacturing Director,Life Sciences,Single,13,0,6080,19,1,1,4,3,No,Travel_Rarely,30,6,4,1,Male,No
+320,35,R&D,Manufacturing Director,Business,Single,2,2,7269,25,4,3,2,3,No,Travel_Frequently,18,2,2,2,Female,No
+321,24,Finance,Accountant,Business,Divorced,0,0,1500,12,4,3,3,3,No,Non-Travel,18,5,5,0,Female,No
+322,30,Sales,Sales Representative,Medical,Single,4,4,1500,14,1,3,1,3,Yes,Travel_Rarely,27,6,0,0,Female,No
+323,34,Sales,Sales Executive,Medical,Married,10,4,3773,12,4,3,1,3,No,Travel_Rarely,30,2,4,2,Male,No
+324,39,Finance,Finance Manager,Human Resources,Single,0,0,3583,13,4,4,1,3,No,Travel_Rarely,6,4,0,0,Male,Yes
+325,42,Sales,Sales Executive,Life Sciences,Married,3,1,1500,15,1,2,2,3,No,Travel_Rarely,7,6,2,1,Male,No
+326,31,Sales,Sales Executive,Business,Divorced,1,1,1690,11,3,1,4,3,No,Travel_Rarely,2,8,6,1,Female,No
+327,53,HR,HR Specialist,Marketing,Divorced,3,2,1500,22,1,2,4,3,Yes,Travel_Rarely,23,8,6,1,Female,Yes
+328,37,HR,HR Specialist,Human Resources,Divorced,3,2,8243,14,4,4,3,4,No,Travel_Frequently,30,2,2,0,Male,No
+329,18,IT,IT Support,Life Sciences,Divorced,0,0,11276,12,3,3,3,4,No,Travel_Rarely,19,7,2,1,Male,No
+330,43,R&D,Research Scientist,Human Resources,Single,10,4,1655,12,4,3,4,3,No,Non-Travel,19,1,3,1,Female,No
+331,31,Sales,Sales Representative,Business,Divorced,0,0,9090,14,3,1,1,3,No,Travel_Rarely,7,4,2,2,Female,No
+332,27,Finance,Finance Manager,Business,Divorced,0,0,7264,23,3,4,3,4,No,Travel_Frequently,16,0,5,1,Male,Yes
+333,32,R&D,Laboratory Technician,Marketing,Married,3,2,5769,18,2,3,1,4,No,Non-Travel,3,0,1,2,Female,Yes
+334,27,Finance,Finance Manager,Life Sciences,Married,3,0,6031,23,2,2,1,3,No,Travel_Frequently,9,2,1,0,Male,No
+335,38,Sales,Sales Manager,Human Resources,Divorced,0,0,6839,21,3,1,4,3,No,Travel_Frequently,15,6,3,0,Female,No
+336,41,R&D,Manufacturing Director,Marketing,Divorced,0,0,10729,18,2,3,2,3,No,Non-Travel,11,2,1,1,Male,No
+337,31,R&D,Manufacturing Director,Marketing,Married,9,1,6266,16,3,2,3,4,No,Travel_Rarely,4,2,3,0,Male,No
+338,46,Sales,Sales Representative,Medical,Single,1,1,3579,24,1,3,4,3,No,Travel_Rarely,22,7,5,1,Male,No
+339,28,Sales,Sales Manager,Life Sciences,Divorced,8,2,6560,21,2,1,4,3,Yes,Travel_Rarely,7,1,6,0,Male,No
+340,34,HR,HR Specialist,Medical,Married,1,1,1500,25,3,1,4,3,Yes,Travel_Rarely,29,0,4,1,Male,No
+341,40,R&D,Research Scientist,Business,Divorced,7,3,7140,17,2,1,2,3,No,Travel_Rarely,29,5,5,3,Female,Yes
+342,44,Sales,Sales Manager,Business,Married,2,2,4663,17,3,2,4,4,No,Travel_Rarely,1,6,4,0,Male,No
+343,37,R&D,Laboratory Technician,Technical Degree,Single,0,0,13942,20,3,2,2,3,Yes,Non-Travel,19,1,1,1,Female,No
+344,50,R&D,Research Scientist,Marketing,Married,0,0,10500,24,1,2,4,3,Yes,Travel_Frequently,1,5,1,1,Female,No
+345,47,Finance,Financial Analyst,Technical Degree,Married,1,1,7288,23,1,4,2,3,No,Travel_Rarely,6,4,0,0,Female,No
+346,30,Sales,Sales Representative,Human Resources,Divorced,0,0,12619,20,2,2,2,3,No,Travel_Rarely,30,8,3,0,Male,Yes
+347,33,Finance,Financial Analyst,Technical Degree,Single,2,2,13949,21,3,1,3,3,Yes,Travel_Rarely,24,8,3,0,Male,No
+348,36,Sales,Sales Representative,Technical Degree,Single,1,1,8541,21,1,2,4,3,Yes,Travel_Rarely,18,5,2,1,Female,Yes
+349,45,HR,HR Manager,Technical Degree,Married,1,0,5627,18,1,2,1,4,Yes,Travel_Rarely,9,1,3,0,Female,Yes
+350,44,Sales,Sales Manager,Life Sciences,Divorced,14,2,13533,22,4,2,2,3,Yes,Travel_Rarely,22,2,4,0,Male,No
+351,29,Finance,Financial Analyst,Business,Divorced,1,1,8465,18,1,2,3,3,No,Travel_Rarely,12,4,1,0,Female,Yes
+352,32,IT,IT Support,Marketing,Divorced,3,0,9663,12,2,3,1,3,Yes,Travel_Rarely,22,2,0,2,Female,No
+353,42,IT,IT Support,Business,Divorced,12,9,1500,20,2,3,2,3,No,Travel_Rarely,12,8,4,0,Male,No
+354,33,R&D,Manufacturing Director,Technical Degree,Married,1,1,6719,22,2,1,3,3,Yes,Travel_Rarely,23,5,4,2,Female,No
+355,46,Sales,Sales Manager,Human Resources,Single,5,2,7722,16,1,3,4,3,No,Travel_Rarely,24,5,5,0,Male,No
+356,40,Finance,Accountant,Medical,Married,2,1,8442,21,3,3,1,3,Yes,Non-Travel,12,6,4,2,Female,No
+357,27,Sales,Sales Executive,Medical,Divorced,2,2,5107,24,2,4,1,3,No,Travel_Rarely,16,2,2,3,Female,No
+358,34,Sales,Sales Manager,Marketing,Single,4,1,1500,11,2,2,3,3,Yes,Travel_Frequently,28,0,6,1,Male,Yes
+359,37,Sales,Sales Representative,Life Sciences,Married,1,1,13040,23,4,4,3,3,No,Travel_Rarely,6,0,5,0,Male,No
+360,20,Sales,Sales Manager,Marketing,Married,0,0,14780,25,2,3,1,3,Yes,Travel_Frequently,30,7,4,0,Male,Yes
+361,33,R&D,Research Scientist,Medical,Married,4,4,1921,17,2,2,4,3,No,Travel_Rarely,12,3,0,0,Female,No
+362,30,R&D,Laboratory Technician,Business,Married,6,6,5116,14,1,3,3,4,No,Travel_Rarely,15,0,5,1,Female,No
+363,43,R&D,Laboratory Technician,Medical,Single,0,0,5086,11,2,1,3,3,No,Travel_Rarely,29,7,6,0,Female,No
+364,33,Sales,Sales Representative,Technical Degree,Single,9,2,8902,15,4,3,3,3,No,Travel_Frequently,6,8,3,2,Female,No
+365,34,Finance,Finance Manager,Medical,Married,5,1,6106,16,3,3,1,3,No,Travel_Rarely,27,8,5,1,Female,No
+366,24,Sales,Sales Representative,Marketing,Single,0,0,7308,13,2,4,1,3,Yes,Travel_Rarely,22,5,3,2,Male,No
+367,28,Sales,Sales Executive,Medical,Single,1,1,7849,13,3,4,1,3,No,Travel_Rarely,7,1,5,0,Male,No
+368,35,HR,HR Manager,Medical,Divorced,2,2,1500,23,3,2,4,3,No,Non-Travel,9,3,4,2,Female,No
+369,22,Finance,Accountant,Business,Married,4,0,3692,11,2,3,4,3,No,Travel_Frequently,27,1,0,1,Male,No
+370,48,Sales,Sales Executive,Marketing,Single,2,2,12450,13,2,1,1,3,No,Travel_Rarely,3,7,4,0,Male,No
+371,35,Sales,Sales Representative,Technical Degree,Divorced,1,0,13039,25,1,1,1,3,No,Non-Travel,6,4,2,0,Female,Yes
+372,28,R&D,Research Scientist,Medical,Married,5,3,1843,18,1,3,2,3,No,Travel_Frequently,22,2,3,0,Male,No
+373,41,Sales,Sales Manager,Human Resources,Married,5,2,8818,19,2,2,3,3,No,Travel_Rarely,7,5,3,1,Female,No
+374,36,R&D,Research Scientist,Business,Single,6,0,5136,14,3,4,4,4,Yes,Travel_Rarely,14,7,4,1,Male,No
+375,32,Sales,Sales Representative,Business,Divorced,3,0,1500,15,1,4,3,3,No,Travel_Rarely,7,0,6,2,Male,Yes
+376,44,HR,HR Specialist,Medical,Divorced,1,0,10514,13,3,1,4,3,No,Travel_Rarely,22,6,1,1,Female,No
+377,34,Sales,Sales Representative,Life Sciences,Married,16,1,1654,18,4,3,2,3,Yes,Travel_Rarely,27,7,4,1,Male,No
+378,37,IT,Software Engineer,Life Sciences,Single,0,0,1500,16,4,1,1,4,No,Travel_Rarely,25,3,4,0,Male,No
+379,26,HR,HR Specialist,Marketing,Single,5,0,11643,24,3,1,1,3,No,Travel_Frequently,2,3,0,0,Male,No
+380,42,Sales,Sales Representative,Life Sciences,Married,4,0,5211,12,2,3,2,3,No,Travel_Rarely,4,0,0,1,Male,No
+381,29,Sales,Sales Executive,Business,Divorced,0,0,5796,19,3,4,4,3,No,Travel_Rarely,8,1,4,1,Female,No
+382,34,Sales,Sales Representative,Technical Degree,Divorced,0,0,5266,12,4,2,1,4,No,Travel_Rarely,19,8,4,1,Male,No
+383,25,Sales,Sales Manager,Technical Degree,Married,1,1,5737,21,4,2,2,3,No,Non-Travel,10,3,1,0,Female,No
+384,33,HR,HR Specialist,Human Resources,Married,0,0,5368,23,3,1,2,3,Yes,Non-Travel,2,4,6,0,Male,Yes
+385,31,IT,Data Analyst,Life Sciences,Married,6,3,1500,15,1,3,2,3,No,Travel_Rarely,24,1,0,1,Female,No
+386,42,IT,Data Analyst,Medical,Divorced,3,0,7799,20,2,3,4,3,No,Travel_Frequently,13,8,2,0,Male,No
+387,28,R&D,Manufacturing Director,Human Resources,Married,8,0,15250,17,3,3,2,4,No,Non-Travel,5,3,0,0,Female,No
+388,23,IT,Data Analyst,Business,Single,0,0,1781,18,1,1,1,3,No,Travel_Rarely,27,6,2,0,Male,Yes
+389,32,R&D,Research Scientist,Business,Divorced,6,5,9310,11,2,1,2,3,Yes,Travel_Frequently,15,3,2,1,Female,No
+390,20,Sales,Sales Executive,Technical Degree,Married,2,1,11025,13,1,1,4,3,Yes,Travel_Rarely,19,4,5,1,Female,Yes
+391,53,Sales,Sales Representative,Business,Married,1,1,9804,16,1,1,4,3,No,Travel_Rarely,11,8,2,0,Female,No
+392,60,R&D,Manufacturing Director,Marketing,Married,1,1,7371,23,2,4,4,3,Yes,Travel_Frequently,20,2,4,2,Male,Yes
+393,36,R&D,Manufacturing Director,Medical,Married,3,0,1752,21,2,4,4,3,Yes,Travel_Rarely,10,1,1,1,Female,No
+394,39,R&D,Laboratory Technician,Life Sciences,Divorced,0,0,12083,23,2,3,3,3,No,Travel_Rarely,17,6,1,0,Male,No
+395,41,Sales,Sales Manager,Business,Married,5,1,7474,23,1,2,3,3,No,Travel_Rarely,26,5,2,2,Male,No
+396,31,Sales,Sales Executive,Medical,Divorced,2,1,11252,24,2,4,3,3,No,Travel_Rarely,5,3,6,0,Female,Yes
+397,40,IT,Data Analyst,Human Resources,Married,3,1,5855,14,2,4,4,3,Yes,Travel_Frequently,13,1,1,0,Female,Yes
+398,23,R&D,Manufacturing Director,Business,Single,1,1,2216,24,1,2,4,3,Yes,Travel_Frequently,12,0,6,1,Female,No
+399,35,R&D,Laboratory Technician,Marketing,Married,4,4,13461,14,2,4,3,3,No,Non-Travel,3,5,4,2,Male,No
+400,24,IT,Data Analyst,Business,Married,3,1,3123,18,1,1,3,3,Yes,Travel_Rarely,21,4,3,1,Female,No
+401,40,IT,IT Support,Human Resources,Married,3,0,9668,16,2,1,2,3,No,Travel_Rarely,23,2,1,0,Female,No
+402,51,R&D,Research Scientist,Life Sciences,Married,11,0,7169,12,2,1,2,3,No,Non-Travel,1,7,5,1,Female,No
+403,41,Sales,Sales Representative,Technical Degree,Single,1,0,6842,11,4,4,4,3,Yes,Travel_Frequently,1,6,1,0,Female,No
+404,37,HR,HR Manager,Human Resources,Married,5,3,4323,17,1,4,3,3,Yes,Travel_Rarely,9,1,3,0,Male,Yes
+405,46,R&D,Laboratory Technician,Medical,Married,4,2,14631,21,1,1,4,3,No,Travel_Frequently,25,6,5,2,Female,No
+406,40,R&D,Laboratory Technician,Business,Divorced,3,2,5748,21,1,3,1,3,No,Travel_Rarely,30,6,4,0,Male,No
+407,31,R&D,Laboratory Technician,Marketing,Divorced,12,3,3040,11,3,1,3,3,No,Non-Travel,11,0,6,2,Male,No
+408,46,Finance,Financial Analyst,Marketing,Married,9,8,5616,24,3,2,1,4,Yes,Travel_Rarely,13,2,6,1,Male,No
+409,21,R&D,Laboratory Technician,Business,Married,3,3,7790,13,1,1,2,3,No,Non-Travel,27,1,2,0,Male,No
+410,35,R&D,Research Scientist,Marketing,Single,3,3,8766,25,4,2,4,4,No,Travel_Frequently,7,2,6,0,Male,No
+411,24,IT,Software Engineer,Business,Married,1,1,4258,18,4,3,2,3,No,Travel_Rarely,22,2,6,0,Male,No
+412,43,Sales,Sales Representative,Technical Degree,Married,5,5,3443,22,2,2,1,3,No,Non-Travel,25,0,2,0,Male,No
+413,34,R&D,Research Scientist,Technical Degree,Single,1,0,13022,18,3,4,2,3,Yes,Non-Travel,25,6,0,1,Female,No
+414,39,Sales,Sales Representative,Technical Degree,Married,0,0,9864,13,3,2,2,3,No,Travel_Rarely,12,8,2,2,Female,Yes
+415,43,Sales,Sales Executive,Life Sciences,Married,9,6,8920,25,2,4,3,3,No,Non-Travel,29,7,2,0,Female,No
+416,55,IT,Data Analyst,Marketing,Single,0,0,5621,11,4,3,4,3,Yes,Travel_Rarely,25,8,3,1,Female,No
+417,23,R&D,Manufacturing Director,Business,Divorced,1,1,6803,25,1,4,2,3,No,Travel_Rarely,10,7,2,2,Male,No
+418,30,Sales,Sales Representative,Human Resources,Married,2,2,1800,18,1,4,1,3,Yes,Travel_Rarely,16,3,3,3,Male,No
+419,42,Sales,Sales Executive,Business,Married,0,0,3042,17,3,4,2,3,No,Travel_Rarely,29,7,5,0,Male,Yes
+420,18,R&D,Laboratory Technician,Technical Degree,Married,0,0,6811,17,4,3,4,3,No,Travel_Rarely,21,8,3,0,Male,No
+421,35,IT,IT Support,Life Sciences,Divorced,2,0,4769,18,2,1,2,4,Yes,Travel_Rarely,3,3,3,2,Male,No
+422,19,Finance,Financial Analyst,Life Sciences,Married,0,0,7502,21,2,1,4,3,Yes,Travel_Rarely,24,1,1,1,Female,Yes
+423,47,Sales,Sales Manager,Medical,Married,8,1,1500,22,4,3,3,3,No,Travel_Rarely,6,2,6,2,Female,No
+424,38,Finance,Financial Analyst,Technical Degree,Married,11,0,4425,20,2,3,3,3,No,Travel_Rarely,21,8,2,2,Female,Yes
+425,28,Finance,Finance Manager,Technical Degree,Married,10,1,7211,20,3,3,4,3,Yes,Travel_Rarely,10,5,4,0,Male,No
+426,23,IT,Software Engineer,Technical Degree,Divorced,2,0,10808,18,1,4,3,3,No,Travel_Rarely,21,3,3,2,Male,No
+427,33,HR,HR Manager,Human Resources,Married,1,1,9070,11,2,4,2,3,Yes,Travel_Rarely,6,3,2,0,Male,No
+428,31,R&D,Research Scientist,Human Resources,Single,1,1,2682,25,4,3,1,3,No,Travel_Rarely,4,8,3,1,Female,No
+429,33,Sales,Sales Manager,Marketing,Married,9,0,9091,21,1,2,3,3,Yes,Travel_Rarely,26,5,0,0,Male,Yes
+430,46,Sales,Sales Executive,Life Sciences,Single,1,0,7314,19,3,3,1,3,No,Travel_Rarely,3,7,3,1,Female,No
+431,42,R&D,Manufacturing Director,Business,Divorced,18,0,11045,25,3,2,4,4,No,Travel_Frequently,8,1,1,0,Male,No
+432,34,Sales,Sales Manager,Life Sciences,Divorced,4,0,5997,14,4,3,4,3,No,Non-Travel,22,6,4,0,Female,No
+433,45,Sales,Sales Representative,Technical Degree,Married,0,0,1500,18,2,2,1,3,No,Non-Travel,13,3,4,0,Male,No
+434,18,IT,Data Analyst,Medical,Divorced,0,0,7754,14,1,4,4,3,Yes,Travel_Rarely,4,7,6,1,Male,Yes
+435,36,Sales,Sales Manager,Business,Divorced,1,0,7977,18,3,3,1,3,No,Travel_Rarely,2,6,6,0,Male,No
+436,24,Sales,Sales Executive,Business,Married,0,0,15048,22,1,2,3,4,No,Travel_Rarely,24,1,4,0,Female,Yes
+437,37,R&D,Manufacturing Director,Life Sciences,Divorced,4,3,5127,22,3,3,1,3,No,Travel_Rarely,17,2,3,2,Female,No
+438,44,Sales,Sales Representative,Business,Married,4,1,11152,18,3,1,4,3,No,Non-Travel,4,0,3,2,Female,No
+439,33,Finance,Financial Analyst,Medical,Married,1,1,7641,19,4,3,3,3,Yes,Non-Travel,30,1,6,0,Male,No
+440,39,Sales,Sales Executive,Technical Degree,Divorced,0,0,9551,22,3,2,1,4,Yes,Non-Travel,3,7,6,2,Female,Yes
+441,36,Finance,Finance Manager,Life Sciences,Married,2,1,8478,25,2,2,4,3,No,Non-Travel,12,3,6,0,Male,No
+442,26,HR,HR Manager,Business,Married,0,0,7984,21,2,1,3,3,No,Travel_Rarely,25,0,1,1,Female,No
+443,60,R&D,Research Scientist,Medical,Married,1,0,7551,13,4,3,3,3,Yes,Travel_Rarely,15,1,3,1,Male,No
+444,45,Sales,Sales Executive,Technical Degree,Single,15,9,9355,22,3,4,3,3,No,Travel_Frequently,8,3,3,2,Female,No
+445,26,Sales,Sales Executive,Human Resources,Married,8,1,10568,14,3,1,3,3,No,Travel_Frequently,23,2,0,0,Female,No
+446,19,Finance,Finance Manager,Life Sciences,Single,1,1,1500,16,2,1,1,3,No,Travel_Rarely,30,1,4,0,Female,No
+447,40,R&D,Research Scientist,Business,Married,14,2,7852,24,3,1,3,3,No,Non-Travel,9,2,5,0,Male,No
+448,39,Sales,Sales Representative,Business,Single,3,0,8289,18,2,3,3,3,No,Travel_Rarely,15,2,2,0,Male,No
+449,60,R&D,Research Scientist,Human Resources,Married,6,5,11047,25,3,2,4,3,No,Travel_Rarely,28,6,1,0,Female,No
+450,30,Sales,Sales Manager,Medical,Divorced,0,0,7407,19,3,2,4,4,No,Travel_Frequently,5,5,5,1,Female,No
+451,34,IT,IT Support,Marketing,Married,0,0,10284,20,3,1,4,3,Yes,Travel_Frequently,3,4,4,0,Female,Yes
+452,28,HR,HR Specialist,Life Sciences,Single,8,0,1500,19,1,1,1,3,Yes,Travel_Rarely,17,6,1,2,Female,No
+453,59,Sales,Sales Executive,Life Sciences,Single,2,0,10601,20,4,3,3,4,No,Travel_Rarely,26,5,2,0,Male,No
+454,28,R&D,Laboratory Technician,Medical,Single,1,1,5752,20,2,4,3,4,No,Travel_Rarely,6,8,4,2,Male,Yes
+455,41,Sales,Sales Manager,Medical,Married,13,0,7282,24,4,2,4,3,No,Travel_Rarely,2,1,0,0,Male,No
+456,55,Sales,Sales Manager,Medical,Single,10,1,6968,17,1,2,4,3,No,Travel_Rarely,10,2,3,0,Female,No
+457,22,R&D,Laboratory Technician,Business,Divorced,1,0,9514,20,3,1,3,4,No,Travel_Rarely,24,8,4,2,Male,No
+458,30,Sales,Sales Representative,Marketing,Divorced,6,1,3233,15,3,4,1,4,No,Non-Travel,23,6,6,0,Male,Yes
+459,30,R&D,Laboratory Technician,Business,Married,1,1,10309,25,2,4,4,3,No,Non-Travel,10,8,0,0,Female,No
+460,45,HR,HR Manager,Business,Single,2,0,3195,17,3,4,3,3,Yes,Non-Travel,28,1,5,0,Female,No
+461,30,R&D,Manufacturing Director,Life Sciences,Married,6,1,8868,24,2,4,1,3,Yes,Travel_Rarely,22,7,5,1,Male,No
+462,38,Sales,Sales Executive,Human Resources,Divorced,4,0,3625,11,2,4,2,3,Yes,Travel_Rarely,29,6,3,3,Female,No
+463,18,Sales,Sales Manager,Human Resources,Divorced,0,0,1500,11,4,1,3,3,No,Non-Travel,20,8,2,1,Female,No
+464,38,R&D,Manufacturing Director,Business,Married,0,0,6586,25,2,1,3,3,No,Travel_Frequently,13,0,5,0,Female,Yes
+465,35,Sales,Sales Representative,Human Resources,Married,1,1,1500,16,4,1,4,4,No,Travel_Frequently,18,4,4,1,Male,No
+466,44,Finance,Financial Analyst,Marketing,Single,10,6,6465,14,4,1,3,4,No,Travel_Rarely,30,3,1,0,Male,No
+467,36,Sales,Sales Representative,Business,Married,7,5,8095,15,3,4,3,3,No,Travel_Rarely,21,7,3,1,Female,No
+468,40,Sales,Sales Manager,Life Sciences,Single,4,0,4143,16,1,4,2,4,Yes,Travel_Rarely,20,1,2,2,Female,No
+469,50,Sales,Sales Manager,Business,Married,5,0,10545,22,3,3,2,3,Yes,Travel_Frequently,19,1,3,0,Male,Yes
+470,35,Sales,Sales Executive,Technical Degree,Married,8,0,8948,20,4,3,3,3,Yes,Non-Travel,18,8,5,1,Female,No
+471,31,IT,Software Engineer,Marketing,Married,4,2,7061,19,3,4,1,3,No,Travel_Rarely,12,0,1,1,Male,No
+472,50,R&D,Laboratory Technician,Marketing,Divorced,3,0,3406,13,3,1,2,3,No,Travel_Rarely,26,7,3,2,Female,No
+473,42,IT,IT Support,Technical Degree,Married,1,1,5665,20,4,3,4,3,No,Travel_Rarely,27,0,4,0,Female,No
+474,49,Sales,Sales Representative,Medical,Married,5,0,10373,20,3,4,2,3,Yes,Non-Travel,23,2,2,2,Male,No
+475,34,IT,Software Engineer,Medical,Divorced,13,0,10575,21,3,3,1,3,Yes,Travel_Rarely,8,7,1,1,Male,Yes
+476,32,R&D,Research Scientist,Human Resources,Married,2,1,7744,18,3,4,3,3,No,Travel_Frequently,26,2,2,0,Male,No
+477,20,R&D,Laboratory Technician,Technical Degree,Divorced,2,1,7011,17,1,1,2,3,No,Travel_Rarely,5,6,3,1,Female,No
+478,39,Sales,Sales Representative,Technical Degree,Married,0,0,1500,24,3,1,2,3,No,Travel_Rarely,21,3,1,3,Female,No
+479,34,R&D,Research Scientist,Technical Degree,Married,1,1,4463,21,2,2,3,3,No,Travel_Rarely,3,7,1,3,Male,No
+480,26,R&D,Manufacturing Director,Business,Married,2,2,1500,14,1,4,2,3,Yes,Travel_Rarely,21,5,3,0,Female,No
+481,29,Sales,Sales Executive,Human Resources,Married,1,0,1880,17,2,3,1,3,Yes,Travel_Rarely,20,1,0,3,Female,No
+482,42,R&D,Research Scientist,Marketing,Single,11,8,7203,25,4,2,1,3,Yes,Travel_Frequently,23,5,4,2,Female,No
+483,39,IT,Software Engineer,Life Sciences,Divorced,0,0,4135,12,1,1,4,4,No,Non-Travel,14,7,6,2,Female,Yes
+484,36,Sales,Sales Manager,Business,Married,18,1,11370,23,2,4,2,3,Yes,Travel_Rarely,1,8,3,1,Male,Yes
+485,18,Sales,Sales Executive,Business,Single,0,0,8565,24,2,2,3,3,No,Travel_Rarely,28,6,5,1,Male,No
+486,18,Finance,Accountant,Life Sciences,Married,0,0,6587,14,4,2,4,3,No,Travel_Frequently,10,5,5,1,Male,No
+487,31,Sales,Sales Representative,Business,Married,1,0,7292,24,1,4,1,3,No,Non-Travel,23,3,0,2,Female,No
+488,43,R&D,Laboratory Technician,Marketing,Single,1,0,6621,15,3,2,3,3,No,Travel_Frequently,6,8,3,0,Female,No
+489,33,R&D,Manufacturing Director,Medical,Married,2,1,6589,11,2,1,1,3,No,Travel_Rarely,21,0,1,1,Female,No
+490,49,Sales,Sales Representative,Medical,Single,0,0,1500,20,2,3,2,3,No,Travel_Rarely,11,8,6,1,Male,Yes
+491,35,IT,Data Analyst,Business,Single,0,0,1500,19,2,4,2,4,Yes,Travel_Rarely,18,0,2,1,Female,No
+492,34,R&D,Manufacturing Director,Marketing,Married,0,0,2535,24,1,2,3,3,Yes,Travel_Rarely,6,1,1,3,Male,No
+493,25,Sales,Sales Manager,Medical,Single,7,0,7618,15,1,4,2,3,Yes,Travel_Rarely,14,2,1,0,Male,No
+494,48,R&D,Research Scientist,Life Sciences,Married,4,0,7759,14,2,2,2,3,Yes,Non-Travel,12,5,5,0,Male,No
+495,37,HR,HR Specialist,Medical,Married,16,1,2156,19,1,3,2,3,No,Travel_Rarely,11,6,4,3,Male,No
+496,30,IT,Software Engineer,Technical Degree,Divorced,12,1,9951,17,2,2,4,3,No,Travel_Rarely,26,1,3,1,Female,No
+497,32,HR,HR Manager,Technical Degree,Single,0,0,4382,18,1,4,4,3,No,Non-Travel,16,4,2,0,Female,No
+498,38,IT,Data Analyst,Technical Degree,Single,0,0,7875,23,3,3,4,3,No,Travel_Rarely,21,5,2,0,Male,No
+499,30,Sales,Sales Executive,Human Resources,Married,12,0,6238,20,3,2,4,3,No,Non-Travel,19,8,0,2,Male,No
+500,19,HR,HR Specialist,Medical,Single,1,1,10495,25,1,3,3,4,No,Travel_Rarely,13,5,1,0,Female,No
+501,30,Finance,Finance Manager,Medical,Single,6,1,9589,23,1,2,4,3,No,Non-Travel,14,4,6,2,Female,No
+502,40,Sales,Sales Representative,Technical Degree,Married,1,1,1500,20,3,3,2,3,No,Non-Travel,27,3,4,0,Male,No
+503,31,Sales,Sales Representative,Technical Degree,Married,9,0,5328,20,2,3,1,3,No,Travel_Rarely,2,2,1,1,Male,No
+504,43,R&D,Research Scientist,Human Resources,Single,6,6,8104,15,2,3,3,4,Yes,Travel_Frequently,2,7,0,1,Male,No
+505,29,Sales,Sales Manager,Life Sciences,Single,5,0,1500,17,2,4,2,3,Yes,Travel_Rarely,17,2,1,0,Male,No
+506,44,Finance,Accountant,Medical,Married,3,0,13474,22,2,2,1,3,Yes,Non-Travel,3,6,4,1,Male,No
+507,34,R&D,Manufacturing Director,Marketing,Single,0,0,4661,20,4,3,1,3,No,Travel_Rarely,4,5,0,1,Female,No
+508,34,Sales,Sales Representative,Life Sciences,Single,9,2,3678,13,2,4,1,3,Yes,Travel_Rarely,1,0,0,0,Male,No
+509,51,Finance,Financial Analyst,Marketing,Single,2,0,4161,11,1,2,2,3,No,Travel_Rarely,17,1,1,0,Female,Yes
+510,28,R&D,Laboratory Technician,Business,Married,3,0,10381,20,4,1,2,3,Yes,Travel_Rarely,2,6,3,1,Female,Yes
+511,24,R&D,Research Scientist,Medical,Single,6,1,4864,13,2,1,3,4,No,Travel_Rarely,27,1,2,1,Female,No
+512,30,Finance,Accountant,Human Resources,Single,2,1,7740,20,2,3,3,3,Yes,Travel_Frequently,29,5,1,1,Female,Yes
+513,29,Sales,Sales Representative,Human Resources,Single,10,3,4262,15,3,3,2,3,No,Travel_Rarely,3,1,0,2,Female,No
+514,21,IT,IT Support,Life Sciences,Single,3,1,8372,16,4,4,1,3,No,Travel_Rarely,15,7,3,3,Female,Yes
+515,39,R&D,Research Scientist,Medical,Single,8,0,6859,18,2,1,4,3,Yes,Travel_Rarely,20,8,0,1,Male,Yes
+516,34,Sales,Sales Manager,Medical,Married,0,0,6114,23,1,2,2,4,No,Travel_Frequently,28,1,2,1,Female,No
+517,43,Sales,Sales Executive,Life Sciences,Divorced,8,0,7324,14,4,1,3,4,Yes,Travel_Rarely,5,0,5,2,Female,No
+518,43,IT,Data Analyst,Business,Married,1,1,6000,21,1,3,2,4,No,Travel_Frequently,24,7,4,0,Female,Yes
+519,60,IT,Data Analyst,Life Sciences,Divorced,8,0,3403,15,2,2,2,3,Yes,Travel_Rarely,13,4,3,2,Male,No
+520,47,Sales,Sales Executive,Business,Married,0,0,3061,21,3,1,4,3,No,Travel_Rarely,17,1,5,0,Female,No
+521,21,R&D,Laboratory Technician,Human Resources,Married,1,0,1500,14,1,3,4,3,Yes,Travel_Frequently,30,5,1,0,Male,No
+522,34,R&D,Manufacturing Director,Marketing,Married,1,1,10360,19,3,3,2,3,Yes,Travel_Rarely,12,4,3,2,Male,Yes
+523,41,HR,HR Specialist,Life Sciences,Married,16,0,9766,14,4,3,2,4,No,Non-Travel,1,5,2,0,Male,No
+524,49,IT,Software Engineer,Marketing,Divorced,18,0,5600,15,3,3,1,3,No,Travel_Rarely,8,3,3,1,Female,No
+525,29,Sales,Sales Manager,Human Resources,Married,2,2,9232,14,1,4,1,3,Yes,Travel_Rarely,17,0,1,0,Male,No
+526,53,Sales,Sales Representative,Medical,Divorced,1,1,13108,12,2,3,2,4,No,Travel_Frequently,26,8,1,0,Female,No
+527,31,R&D,Manufacturing Director,Technical Degree,Married,1,1,4824,12,1,1,1,4,No,Travel_Rarely,19,5,3,1,Female,No
+528,58,Finance,Finance Manager,Human Resources,Single,2,1,15592,25,3,4,2,3,Yes,Travel_Rarely,3,6,0,2,Male,No
+529,34,IT,IT Support,Human Resources,Married,5,3,7923,15,2,3,4,3,Yes,Travel_Rarely,23,6,6,0,Male,No
+530,34,Finance,Accountant,Human Resources,Single,9,3,1500,19,2,3,1,4,No,Travel_Frequently,6,4,3,1,Female,No
+531,33,R&D,Manufacturing Director,Business,Single,0,0,7318,12,3,3,2,3,No,Travel_Rarely,23,6,3,1,Male,No
+532,25,IT,Data Analyst,Human Resources,Divorced,0,0,7584,21,2,2,2,3,No,Travel_Rarely,23,4,0,1,Female,No
+533,23,Finance,Accountant,Medical,Married,5,0,11821,19,4,3,1,3,No,Non-Travel,25,5,2,3,Male,Yes
+534,29,HR,HR Specialist,Technical Degree,Single,11,0,7727,15,3,4,2,3,No,Non-Travel,5,5,6,1,Male,No
+535,29,HR,HR Manager,Human Resources,Married,0,0,1500,15,3,2,1,4,Yes,Travel_Rarely,19,4,6,0,Male,Yes
+536,22,R&D,Laboratory Technician,Human Resources,Married,3,0,3443,14,1,1,2,3,No,Travel_Rarely,27,6,1,2,Male,Yes
+537,32,Sales,Sales Executive,Business,Married,3,2,6260,19,4,3,1,3,No,Travel_Rarely,13,0,3,0,Female,No
+538,39,Sales,Sales Executive,Business,Married,0,0,8710,24,4,1,2,3,No,Non-Travel,28,8,0,0,Male,No
+539,44,IT,IT Support,Life Sciences,Divorced,0,0,10317,18,4,2,1,4,No,Travel_Rarely,28,0,1,0,Female,Yes
+540,18,Sales,Sales Manager,Business,Married,0,0,5550,17,4,2,4,3,No,Travel_Rarely,23,4,3,0,Male,No
+541,47,Sales,Sales Executive,Medical,Single,1,1,4056,17,1,2,3,3,No,Non-Travel,16,7,3,1,Male,No
+542,32,IT,Software Engineer,Business,Married,9,0,9105,25,4,1,2,3,Yes,Travel_Frequently,8,5,6,1,Female,No
+543,29,IT,IT Support,Business,Married,1,0,5542,19,1,4,4,3,Yes,Non-Travel,23,7,5,1,Male,No
+544,42,R&D,Manufacturing Director,Technical Degree,Married,2,1,8526,22,2,3,4,3,No,Travel_Rarely,28,3,2,0,Female,No
+545,59,Sales,Sales Representative,Medical,Divorced,5,0,3614,15,2,4,4,3,No,Travel_Rarely,22,0,1,2,Male,No
+546,29,IT,Software Engineer,Technical Degree,Married,7,3,4721,21,2,3,2,3,No,Non-Travel,5,4,4,0,Male,No
+547,34,Finance,Financial Analyst,Human Resources,Married,0,0,11546,13,1,1,1,3,No,Travel_Rarely,18,2,6,1,Male,Yes
+548,34,Sales,Sales Representative,Business,Single,0,0,5220,23,1,3,4,3,No,Travel_Rarely,29,8,2,0,Male,No
+549,41,Sales,Sales Executive,Marketing,Single,3,0,7309,23,1,3,3,4,No,Travel_Rarely,26,3,0,0,Male,No
+550,31,HR,HR Specialist,Life Sciences,Divorced,10,1,3869,24,3,3,1,3,No,Non-Travel,15,7,6,0,Male,No
+551,38,R&D,Manufacturing Director,Life Sciences,Single,3,3,11250,16,2,2,2,3,No,Travel_Rarely,7,0,2,1,Female,No
+552,30,Finance,Finance Manager,Marketing,Married,12,2,3030,11,3,2,4,3,No,Travel_Frequently,9,4,6,0,Male,No
+553,50,Sales,Sales Representative,Human Resources,Married,6,3,1500,20,4,1,2,3,Yes,Travel_Rarely,9,2,1,0,Female,No
+554,58,Sales,Sales Executive,Human Resources,Single,1,1,6938,18,1,4,4,3,No,Travel_Rarely,30,7,0,2,Male,No
+555,29,IT,Software Engineer,Technical Degree,Single,1,0,1783,19,1,3,2,3,Yes,Travel_Rarely,7,5,4,1,Male,No
+556,22,IT,Data Analyst,Technical Degree,Divorced,4,0,5836,15,2,3,3,3,No,Travel_Rarely,19,8,0,3,Male,No
+557,39,Sales,Sales Representative,Business,Divorced,10,1,9256,16,4,2,1,4,Yes,Travel_Rarely,14,4,4,1,Female,No
+558,45,HR,HR Specialist,Human Resources,Married,1,1,1500,16,1,1,3,3,No,Non-Travel,26,3,6,2,Male,No
+559,27,Finance,Finance Manager,Life Sciences,Single,8,1,6964,25,2,3,2,3,Yes,Travel_Rarely,24,2,1,1,Male,Yes
+560,54,R&D,Research Scientist,Marketing,Married,11,0,7916,19,3,2,3,3,No,Travel_Rarely,11,0,4,3,Female,No
+561,34,IT,IT Support,Marketing,Married,16,1,5658,15,1,2,1,3,Yes,Travel_Rarely,24,1,0,1,Female,No
+562,29,Sales,Sales Manager,Business,Single,11,0,8584,16,4,3,3,3,Yes,Non-Travel,4,0,1,0,Female,No
+563,34,IT,Data Analyst,Life Sciences,Married,4,2,10486,13,4,1,2,3,Yes,Travel_Frequently,20,7,4,2,Male,No
+564,35,Sales,Sales Executive,Human Resources,Single,0,0,1500,16,1,4,2,3,No,Travel_Rarely,27,7,0,0,Male,No
+565,21,R&D,Laboratory Technician,Business,Married,2,1,5099,20,2,3,4,3,Yes,Travel_Rarely,7,2,0,2,Female,No
+566,33,Finance,Finance Manager,Technical Degree,Married,5,2,2336,22,3,3,2,3,No,Travel_Rarely,1,2,1,1,Female,No
+567,34,IT,IT Support,Marketing,Divorced,3,0,7541,18,1,1,4,3,Yes,Travel_Rarely,11,3,3,3,Female,No
+568,30,Sales,Sales Manager,Technical Degree,Married,4,1,1902,18,3,4,1,3,No,Travel_Rarely,5,6,3,2,Female,No
+569,22,Sales,Sales Representative,Human Resources,Married,4,1,1500,21,2,1,1,3,Yes,Travel_Rarely,6,7,1,1,Male,Yes
+570,39,Sales,Sales Executive,Human Resources,Single,21,4,6749,12,2,3,3,4,Yes,Travel_Rarely,1,0,4,0,Male,No
+571,28,R&D,Manufacturing Director,Life Sciences,Single,1,0,9391,13,1,2,2,3,Yes,Travel_Rarely,2,1,1,0,Female,No
+572,38,Sales,Sales Executive,Life Sciences,Single,2,2,1500,25,2,2,1,3,No,Travel_Frequently,4,0,4,0,Male,Yes
+573,45,R&D,Research Scientist,Human Resources,Married,2,0,1500,15,4,3,2,3,No,Travel_Rarely,4,0,4,0,Male,No
+574,30,Sales,Sales Executive,Technical Degree,Married,3,0,10393,25,4,3,4,3,Yes,Travel_Frequently,29,8,1,3,Female,No
+575,27,IT,Software Engineer,Medical,Married,0,0,8416,24,4,4,2,4,No,Travel_Rarely,8,3,5,1,Male,Yes
+576,56,Finance,Accountant,Business,Divorced,0,0,6174,15,4,2,4,3,No,Travel_Rarely,4,2,3,1,Male,No
+577,46,Finance,Financial Analyst,Life Sciences,Divorced,24,3,1500,15,2,2,1,3,Yes,Travel_Rarely,25,4,3,1,Female,No
+578,35,Finance,Financial Analyst,Business,Divorced,0,0,6717,12,3,1,3,3,No,Travel_Rarely,28,8,4,1,Female,No
+579,29,R&D,Research Scientist,Life Sciences,Married,1,0,1500,23,2,2,4,3,Yes,Travel_Rarely,18,6,3,0,Male,No
+580,34,Sales,Sales Executive,Life Sciences,Single,16,0,9813,20,1,3,3,3,No,Non-Travel,4,3,3,1,Male,No
+581,56,Sales,Sales Manager,Technical Degree,Married,5,4,8511,22,1,4,1,4,Yes,Travel_Rarely,30,0,4,1,Male,No
+582,43,R&D,Research Scientist,Business,Single,0,0,8758,11,4,2,1,3,No,Travel_Rarely,25,6,5,1,Male,No
+583,34,Sales,Sales Executive,Business,Divorced,6,1,5106,20,2,3,3,4,No,Non-Travel,29,1,0,3,Female,Yes
+584,43,Finance,Financial Analyst,Medical,Married,4,0,12866,17,1,2,3,3,No,Non-Travel,3,6,4,0,Female,No
+585,40,Sales,Sales Representative,Human Resources,Married,7,6,8528,25,4,4,4,3,No,Travel_Rarely,19,2,3,1,Female,No
+586,24,R&D,Research Scientist,Medical,Divorced,3,1,1500,19,3,2,1,3,No,Travel_Frequently,9,8,1,0,Female,No
+587,58,Sales,Sales Representative,Technical Degree,Single,4,0,7329,25,3,4,3,3,No,Travel_Rarely,5,0,0,0,Female,No
+588,34,Sales,Sales Manager,Business,Married,1,1,7151,16,3,2,2,3,Yes,Travel_Rarely,26,1,3,0,Female,No
+589,32,Sales,Sales Representative,Business,Divorced,8,2,9335,21,2,2,3,4,No,Travel_Rarely,27,6,1,1,Female,No
+590,27,R&D,Research Scientist,Marketing,Divorced,9,2,10695,13,1,3,2,3,No,Travel_Frequently,14,7,2,2,Female,No
+591,48,R&D,Laboratory Technician,Life Sciences,Divorced,6,6,6010,23,1,2,1,3,No,Travel_Frequently,4,3,6,1,Female,Yes
+592,39,Sales,Sales Manager,Marketing,Divorced,7,0,9107,14,2,1,3,3,Yes,Travel_Rarely,25,0,1,1,Female,No
+593,42,R&D,Manufacturing Director,Life Sciences,Single,14,3,9819,22,2,1,3,3,No,Travel_Frequently,1,7,0,0,Female,Yes
+594,48,IT,IT Support,Business,Married,4,1,8699,19,4,3,3,3,Yes,Travel_Frequently,3,0,5,1,Female,No
+595,36,Sales,Sales Executive,Marketing,Married,0,0,8122,22,3,4,4,3,Yes,Travel_Rarely,9,5,2,2,Female,No
+596,30,HR,HR Specialist,Life Sciences,Single,4,0,1500,15,3,3,1,3,No,Travel_Rarely,23,3,0,2,Female,No
+597,42,R&D,Manufacturing Director,Human Resources,Married,6,3,6748,12,2,4,2,3,No,Travel_Rarely,13,2,4,0,Male,No
+598,46,R&D,Laboratory Technician,Life Sciences,Married,0,0,6662,18,1,2,2,3,No,Travel_Rarely,9,3,4,0,Female,No
+599,29,HR,HR Manager,Business,Divorced,3,0,12359,22,2,2,4,3,Yes,Travel_Frequently,11,6,6,2,Male,No
+600,39,Finance,Financial Analyst,Marketing,Single,2,2,1500,21,3,1,3,3,No,Travel_Rarely,11,0,2,1,Female,No
+601,39,R&D,Manufacturing Director,Medical,Married,3,0,5338,20,4,2,3,3,No,Travel_Rarely,24,0,2,2,Female,No
+602,38,Sales,Sales Executive,Life Sciences,Single,0,0,10654,13,2,3,2,4,Yes,Travel_Rarely,9,5,5,2,Female,No
+603,41,HR,HR Manager,Marketing,Divorced,5,3,1500,18,3,4,3,3,No,Non-Travel,16,0,3,1,Male,No
+604,44,Sales,Sales Manager,Technical Degree,Married,7,0,8612,16,2,3,1,3,Yes,Travel_Rarely,20,4,0,1,Male,Yes
+605,34,R&D,Laboratory Technician,Marketing,Married,0,0,18197,18,2,4,3,3,No,Travel_Rarely,3,0,0,0,Female,No
+606,34,HR,HR Specialist,Human Resources,Divorced,2,1,12432,22,4,2,4,3,No,Travel_Frequently,29,2,1,0,Female,No
+607,50,Sales,Sales Manager,Medical,Married,9,0,7982,23,3,3,3,3,Yes,Travel_Rarely,23,5,4,2,Male,No
+608,29,IT,Data Analyst,Marketing,Single,10,5,1980,22,4,4,3,3,No,Non-Travel,27,1,3,2,Male,No
+609,45,IT,IT Support,Life Sciences,Married,3,3,4610,15,4,2,1,3,No,Travel_Rarely,25,0,2,0,Female,No
+610,44,R&D,Research Scientist,Technical Degree,Married,4,1,7107,14,2,4,2,3,No,Travel_Rarely,16,7,2,0,Male,No
+611,33,IT,IT Support,Medical,Divorced,7,1,10203,12,1,4,3,3,No,Travel_Frequently,19,8,2,2,Female,No
+612,34,HR,HR Specialist,Technical Degree,Married,11,0,1500,19,4,4,1,3,Yes,Travel_Rarely,5,3,4,3,Female,No
+613,34,IT,IT Support,Technical Degree,Married,3,3,4797,14,2,2,2,3,No,Travel_Rarely,20,5,2,0,Male,No
+614,46,Sales,Sales Executive,Technical Degree,Married,2,0,7260,22,3,1,1,3,No,Travel_Frequently,29,7,3,3,Female,No
+615,34,R&D,Laboratory Technician,Technical Degree,Married,1,1,7894,15,2,4,2,3,No,Non-Travel,3,8,4,3,Female,Yes
+616,28,Finance,Accountant,Marketing,Married,1,0,4571,16,1,4,2,3,No,Travel_Rarely,23,2,0,1,Male,No
+617,54,Finance,Accountant,Medical,Married,3,0,7776,17,2,1,1,3,No,Travel_Rarely,22,6,0,1,Female,No
+618,51,R&D,Research Scientist,Human Resources,Single,0,0,9243,15,2,4,2,3,No,Travel_Rarely,7,0,6,0,Male,No
+619,22,R&D,Research Scientist,Human Resources,Married,0,0,5283,12,3,1,3,3,No,Travel_Rarely,5,6,4,0,Female,Yes
+620,36,Sales,Sales Executive,Human Resources,Divorced,3,0,1500,18,1,2,4,4,No,Non-Travel,3,0,6,1,Female,No
+621,18,IT,Data Analyst,Business,Married,0,0,1500,21,4,3,3,3,No,Travel_Frequently,29,5,6,1,Male,No
+622,36,Sales,Sales Representative,Technical Degree,Divorced,9,2,8884,22,2,2,2,3,No,Travel_Rarely,30,4,3,0,Male,No
+623,51,Finance,Finance Manager,Life Sciences,Divorced,5,1,10232,18,2,3,4,3,No,Non-Travel,21,7,5,0,Male,No
+624,52,R&D,Laboratory Technician,Business,Divorced,6,0,10413,12,1,1,1,3,No,Travel_Frequently,16,7,3,2,Male,No
+625,18,R&D,Manufacturing Director,Business,Single,0,0,5334,24,1,3,4,4,No,Travel_Rarely,19,3,6,0,Male,No
+626,46,Finance,Finance Manager,Marketing,Single,0,0,6750,13,1,1,3,3,No,Travel_Rarely,13,0,0,3,Female,No
+627,51,R&D,Manufacturing Director,Marketing,Divorced,0,0,6680,12,3,3,1,3,No,Non-Travel,28,2,3,1,Male,No
+628,42,IT,Software Engineer,Life Sciences,Married,5,2,6561,24,2,4,2,4,No,Travel_Rarely,4,6,0,0,Male,Yes
+629,40,Sales,Sales Manager,Medical,Single,7,2,2210,16,2,2,3,3,Yes,Travel_Rarely,8,6,4,0,Female,No
+630,43,IT,IT Support,Life Sciences,Married,5,2,7891,12,3,1,3,3,Yes,Travel_Rarely,20,5,6,3,Female,No
+631,18,R&D,Research Scientist,Human Resources,Divorced,0,0,12808,16,4,1,4,3,No,Non-Travel,4,4,4,2,Female,No
+632,32,Sales,Sales Representative,Human Resources,Divorced,1,1,7638,15,3,3,1,3,Yes,Travel_Rarely,22,2,5,0,Male,No
+633,44,Sales,Sales Manager,Marketing,Divorced,20,5,7020,22,1,3,3,4,No,Travel_Rarely,15,4,6,1,Male,No
+634,50,Finance,Finance Manager,Technical Degree,Single,9,0,9446,17,1,2,1,4,No,Non-Travel,21,2,3,2,Male,No
+635,43,IT,IT Support,Marketing,Single,0,0,7330,21,1,1,1,3,No,Travel_Rarely,25,1,1,1,Female,No
+636,42,HR,HR Manager,Technical Degree,Married,2,0,3888,12,1,3,4,3,No,Travel_Rarely,6,2,4,0,Male,Yes
+637,24,Sales,Sales Manager,Business,Married,1,1,3631,25,2,2,4,3,No,Non-Travel,16,3,6,2,Female,No
+638,26,IT,Software Engineer,Marketing,Married,3,0,9682,23,4,3,4,4,No,Non-Travel,3,6,6,0,Female,No
+639,26,R&D,Manufacturing Director,Business,Single,6,1,2561,15,2,3,1,3,No,Travel_Rarely,16,0,4,1,Female,No
+640,41,Sales,Sales Representative,Human Resources,Divorced,8,2,1500,13,1,3,4,3,No,Travel_Rarely,23,7,6,0,Male,No
+641,43,R&D,Manufacturing Director,Business,Divorced,13,0,1843,23,4,1,1,3,No,Travel_Rarely,14,7,3,2,Male,No
+642,36,Finance,Financial Analyst,Marketing,Divorced,5,0,15235,23,2,2,3,4,No,Travel_Rarely,22,1,5,1,Female,No
+643,30,Finance,Accountant,Human Resources,Divorced,9,1,1655,24,2,2,2,3,No,Travel_Frequently,6,0,0,1,Male,No
+644,47,R&D,Research Scientist,Technical Degree,Divorced,0,0,3216,17,2,3,2,3,Yes,Non-Travel,12,1,4,0,Female,No
+645,18,Finance,Finance Manager,Business,Married,0,0,9168,22,3,1,3,3,No,Travel_Rarely,19,6,4,1,Male,Yes
+646,33,IT,Data Analyst,Medical,Single,0,0,12061,11,3,2,2,3,No,Travel_Rarely,8,3,3,0,Female,No
+647,47,R&D,Research Scientist,Business,Married,1,1,5405,19,4,2,3,3,No,Travel_Rarely,23,6,2,0,Male,No
+648,37,Sales,Sales Representative,Medical,Divorced,6,1,5285,19,4,1,3,3,Yes,Travel_Rarely,5,3,0,0,Female,No
+649,29,Finance,Accountant,Human Resources,Single,4,4,1994,16,2,1,3,3,No,Travel_Rarely,23,3,2,1,Female,No
+650,20,R&D,Laboratory Technician,Life Sciences,Married,2,2,2730,18,1,3,4,3,No,Travel_Rarely,6,8,5,2,Female,No
+651,30,Finance,Accountant,Business,Single,11,0,4349,23,4,4,4,3,No,Non-Travel,8,6,3,2,Male,No
+652,40,Sales,Sales Manager,Human Resources,Married,15,0,10768,24,4,1,1,4,No,Non-Travel,19,8,3,0,Male,No
+653,30,Sales,Sales Representative,Marketing,Single,3,3,10881,12,1,2,1,4,Yes,Travel_Rarely,16,5,0,1,Male,Yes
+654,31,R&D,Manufacturing Director,Human Resources,Married,1,1,15093,11,1,4,3,3,Yes,Travel_Rarely,27,6,5,2,Male,Yes
+655,22,Sales,Sales Manager,Marketing,Single,2,2,5635,20,3,3,1,3,No,Travel_Rarely,18,5,2,1,Male,No
+656,35,R&D,Laboratory Technician,Human Resources,Married,6,2,4848,16,3,2,4,3,No,Travel_Rarely,30,8,1,0,Male,Yes
+657,26,Finance,Finance Manager,Business,Married,0,0,5671,19,4,2,2,3,Yes,Travel_Rarely,21,4,3,1,Male,No
+658,26,Finance,Finance Manager,Human Resources,Single,8,2,10114,25,1,4,3,3,No,Travel_Frequently,22,8,2,0,Female,No
+659,51,R&D,Research Scientist,Technical Degree,Single,1,1,5375,13,1,4,4,3,No,Travel_Rarely,20,6,3,0,Female,No
+660,36,Sales,Sales Executive,Marketing,Married,11,0,8174,21,1,4,1,3,No,Travel_Rarely,2,3,5,0,Male,No
+661,36,R&D,Research Scientist,Business,Married,11,0,1500,24,2,1,3,3,Yes,Travel_Rarely,27,0,5,1,Female,No
+662,51,Sales,Sales Executive,Technical Degree,Married,2,1,7451,11,1,3,3,4,No,Travel_Rarely,6,1,6,0,Male,No
+663,37,Finance,Accountant,Human Resources,Single,5,2,9466,21,4,3,2,4,Yes,Travel_Rarely,6,0,4,0,Female,No
+664,34,IT,Software Engineer,Human Resources,Married,3,0,9436,13,4,2,1,3,No,Travel_Rarely,26,7,0,1,Male,No
+665,46,Sales,Sales Executive,Human Resources,Single,16,0,4410,12,4,2,2,3,No,Travel_Rarely,24,1,1,1,Female,Yes
+666,39,R&D,Research Scientist,Human Resources,Married,5,1,12820,25,4,2,3,3,No,Travel_Rarely,25,8,0,3,Female,Yes
+667,26,IT,Data Analyst,Human Resources,Single,3,0,4183,17,2,4,2,3,No,Travel_Rarely,26,6,1,2,Female,No
+668,33,R&D,Laboratory Technician,Business,Married,5,1,8790,19,4,2,3,3,No,Travel_Frequently,30,7,0,1,Male,No
+669,41,HR,HR Manager,Marketing,Married,9,3,5845,21,4,2,1,3,No,Travel_Rarely,12,2,4,3,Male,No
+670,36,Sales,Sales Manager,Marketing,Married,5,0,2399,16,4,4,2,3,Yes,Travel_Rarely,4,8,0,0,Female,No
+671,45,HR,HR Manager,Medical,Divorced,14,1,8787,14,2,2,3,3,No,Travel_Rarely,1,7,4,1,Male,Yes
+672,33,Finance,Accountant,Business,Married,4,2,7899,19,4,3,2,3,No,Travel_Rarely,14,3,3,3,Female,No
+673,50,Finance,Accountant,Medical,Married,0,0,5374,21,2,4,4,3,No,Travel_Frequently,19,8,0,2,Female,No
+674,46,HR,HR Manager,Human Resources,Married,2,0,5152,13,3,1,1,3,No,Travel_Rarely,8,8,1,1,Female,No
+675,40,R&D,Laboratory Technician,Human Resources,Single,0,0,1500,19,3,2,2,3,No,Travel_Rarely,10,3,1,1,Female,No
+676,25,Sales,Sales Manager,Medical,Single,4,4,10797,14,2,4,1,3,No,Travel_Rarely,22,5,3,3,Male,No
+677,23,Sales,Sales Representative,Life Sciences,Married,5,3,13186,17,2,3,2,3,Yes,Travel_Rarely,14,6,5,1,Male,Yes
+678,27,IT,Data Analyst,Medical,Married,0,0,9155,25,3,4,3,3,No,Travel_Rarely,3,4,6,0,Female,Yes
+679,48,HR,HR Manager,Technical Degree,Married,0,0,5530,13,2,1,2,3,No,Travel_Rarely,2,2,1,2,Male,No
+680,35,Sales,Sales Executive,Medical,Married,2,2,4944,17,3,4,3,3,Yes,Non-Travel,28,2,0,1,Female,Yes
+681,34,Sales,Sales Executive,Medical,Married,1,1,1500,12,4,2,1,3,Yes,Travel_Rarely,18,6,5,0,Female,No
+682,22,Sales,Sales Executive,Human Resources,Married,4,2,10584,12,2,4,2,3,No,Travel_Rarely,8,8,4,0,Female,No
+683,50,Sales,Sales Representative,Life Sciences,Single,18,1,4669,14,3,4,2,3,No,Travel_Rarely,23,8,3,1,Female,No
+684,36,R&D,Manufacturing Director,Human Resources,Married,2,0,13504,13,2,4,1,3,No,Travel_Rarely,18,1,3,1,Female,No
+685,34,IT,IT Support,Human Resources,Single,2,2,3987,23,4,1,1,3,No,Travel_Frequently,19,4,4,0,Female,No
+686,47,IT,IT Support,Medical,Single,7,2,10436,22,3,3,1,3,No,Travel_Rarely,14,3,4,1,Female,No
+687,58,Sales,Sales Manager,Human Resources,Single,6,4,7557,11,2,4,1,3,No,Travel_Rarely,25,2,6,0,Female,No
+688,42,R&D,Laboratory Technician,Life Sciences,Married,1,0,4822,22,3,3,3,3,No,Travel_Rarely,16,3,3,0,Female,No
+689,31,Finance,Financial Analyst,Technical Degree,Married,9,1,9288,24,1,1,1,3,No,Travel_Rarely,17,3,5,0,Male,No
+690,44,IT,Software Engineer,Business,Married,7,0,5086,14,1,4,3,3,No,Travel_Frequently,29,2,6,3,Female,No
+691,41,IT,Data Analyst,Business,Divorced,9,1,7191,20,3,4,3,3,Yes,Travel_Rarely,28,2,6,1,Male,No
+692,38,R&D,Laboratory Technician,Medical,Married,1,1,7824,15,3,1,3,3,No,Travel_Frequently,17,4,6,0,Male,Yes
+693,20,Sales,Sales Executive,Medical,Married,2,0,9285,11,4,3,2,3,No,Travel_Frequently,18,0,4,0,Female,No
+694,52,Sales,Sales Executive,Medical,Single,0,0,14035,14,4,2,4,3,No,Travel_Frequently,27,7,2,1,Male,No
+695,41,Sales,Sales Manager,Technical Degree,Married,1,1,5316,24,2,3,3,3,Yes,Travel_Rarely,29,8,1,0,Male,No
+696,47,IT,IT Support,Business,Married,2,0,13101,16,4,3,3,3,No,Travel_Rarely,22,1,5,0,Male,No
+697,31,Sales,Sales Representative,Human Resources,Married,3,0,9846,19,3,3,1,3,No,Travel_Rarely,16,8,4,1,Female,No
+698,35,Sales,Sales Manager,Marketing,Married,17,1,3755,18,2,2,1,3,Yes,Non-Travel,18,1,1,0,Male,Yes
+699,44,IT,Data Analyst,Marketing,Single,2,0,1500,25,2,4,3,4,No,Travel_Rarely,22,1,6,0,Female,No
+700,44,Sales,Sales Manager,Marketing,Married,0,0,5536,25,2,4,3,3,No,Travel_Rarely,11,4,4,0,Female,No
+701,30,R&D,Research Scientist,Human Resources,Single,0,0,8849,17,2,1,2,3,No,Travel_Rarely,26,0,2,1,Female,No
+702,35,R&D,Laboratory Technician,Marketing,Divorced,11,0,8294,24,1,3,4,3,No,Travel_Rarely,3,5,3,1,Female,No
+703,60,R&D,Research Scientist,Human Resources,Married,2,2,2597,20,3,3,2,3,No,Travel_Frequently,6,4,6,0,Male,No
+704,35,Finance,Financial Analyst,Business,Single,6,3,13035,19,1,2,4,3,Yes,Travel_Rarely,1,0,1,1,Female,No
+705,34,HR,HR Manager,Medical,Single,1,1,3600,15,2,4,3,3,Yes,Travel_Rarely,23,0,3,0,Female,Yes
+706,32,IT,IT Support,Human Resources,Married,14,0,9681,15,2,1,4,3,Yes,Travel_Rarely,16,0,1,0,Male,Yes
+707,27,Sales,Sales Executive,Human Resources,Married,3,3,4103,13,4,2,3,3,Yes,Travel_Frequently,22,4,3,0,Male,Yes
+708,44,IT,Data Analyst,Marketing,Married,1,1,3614,19,2,3,4,4,No,Travel_Frequently,29,8,3,2,Female,No
+709,50,R&D,Manufacturing Director,Technical Degree,Single,6,2,10199,13,2,2,3,4,No,Non-Travel,21,8,6,1,Female,No
+710,41,R&D,Research Scientist,Business,Divorced,4,3,4529,23,3,2,3,3,Yes,Travel_Frequently,10,3,3,0,Male,Yes
+711,49,Sales,Sales Executive,Life Sciences,Single,2,2,7678,13,1,2,4,3,No,Travel_Frequently,17,8,3,1,Male,No
+712,26,Finance,Accountant,Life Sciences,Married,2,2,1500,22,4,2,4,3,No,Travel_Frequently,29,7,6,0,Female,No
+713,22,Sales,Sales Representative,Human Resources,Single,4,0,1500,15,4,3,3,3,Yes,Travel_Rarely,6,8,4,1,Female,No
+714,40,R&D,Manufacturing Director,Life Sciences,Married,15,4,8851,23,3,2,3,4,No,Travel_Rarely,3,8,4,1,Female,No
+715,31,R&D,Laboratory Technician,Business,Single,7,2,10256,16,1,3,4,3,Yes,Non-Travel,17,0,2,2,Male,No
+716,46,Sales,Sales Manager,Medical,Single,3,3,4366,24,4,3,2,3,No,Travel_Rarely,11,6,1,2,Female,No
+717,42,IT,Data Analyst,Business,Married,11,2,7944,18,4,4,2,3,No,Travel_Rarely,6,1,4,0,Female,No
+718,38,HR,HR Manager,Marketing,Divorced,3,3,10073,12,3,4,4,3,Yes,Travel_Rarely,15,8,0,0,Female,No
+719,46,HR,HR Manager,Human Resources,Divorced,22,2,10956,25,3,4,1,3,No,Travel_Frequently,11,2,4,1,Female,No
+720,49,HR,HR Manager,Technical Degree,Married,18,3,9669,22,4,4,4,3,No,Non-Travel,16,2,0,1,Female,No
+721,36,Finance,Financial Analyst,Medical,Single,1,1,7914,17,2,1,4,3,No,Travel_Rarely,8,5,6,1,Female,No
+722,28,IT,Data Analyst,Marketing,Married,1,0,13244,11,3,3,1,3,No,Non-Travel,26,2,3,1,Male,Yes
+723,37,R&D,Manufacturing Director,Technical Degree,Married,19,2,1500,25,2,2,1,3,No,Travel_Rarely,11,5,2,0,Male,No
+724,27,Finance,Finance Manager,Life Sciences,Married,0,0,16236,19,2,4,3,3,No,Non-Travel,24,6,5,1,Male,No
+725,48,IT,Data Analyst,Business,Married,15,1,10390,11,3,1,2,3,Yes,Travel_Rarely,15,7,6,0,Female,No
+726,46,Sales,Sales Representative,Marketing,Single,7,0,9046,19,2,3,2,3,Yes,Travel_Rarely,29,7,3,0,Female,Yes
+727,39,Sales,Sales Executive,Business,Single,5,0,8300,24,2,3,1,3,Yes,Travel_Rarely,28,4,5,1,Female,No
+728,38,Sales,Sales Manager,Business,Single,1,1,8058,20,1,2,4,3,No,Non-Travel,15,3,6,3,Female,No
+729,46,R&D,Laboratory Technician,Life Sciences,Divorced,3,0,10082,14,4,1,4,3,No,Travel_Rarely,9,1,3,1,Male,Yes
+730,30,IT,Software Engineer,Human Resources,Married,1,0,5268,20,4,1,1,4,No,Travel_Rarely,11,6,4,0,Female,No
+731,47,Finance,Finance Manager,Business,Single,3,2,9177,16,2,2,4,3,Yes,Travel_Rarely,2,1,4,0,Female,No
+732,28,IT,Software Engineer,Marketing,Single,3,1,7484,25,4,1,2,4,No,Travel_Rarely,22,3,5,1,Male,No
+733,40,Finance,Financial Analyst,Marketing,Single,0,0,8765,16,4,2,2,4,Yes,Travel_Rarely,3,5,0,2,Male,No
+734,36,Finance,Finance Manager,Business,Married,9,0,3813,21,2,2,2,3,No,Travel_Rarely,5,3,1,0,Male,No
+735,27,Sales,Sales Representative,Medical,Divorced,0,0,13423,20,3,4,2,3,No,Travel_Frequently,1,0,1,0,Male,No
+736,28,R&D,Manufacturing Director,Technical Degree,Single,1,1,10164,19,1,1,3,4,No,Travel_Frequently,29,8,1,2,Female,No
+737,41,IT,Software Engineer,Life Sciences,Divorced,3,0,7449,21,2,4,1,3,No,Travel_Rarely,27,5,4,0,Female,No
+738,31,R&D,Laboratory Technician,Medical,Married,4,0,8416,23,4,2,2,4,Yes,Travel_Rarely,14,2,5,0,Female,No
+739,47,Sales,Sales Representative,Business,Married,5,0,1500,19,4,1,3,3,No,Travel_Rarely,6,8,1,0,Male,No
+740,32,Sales,Sales Manager,Medical,Married,1,1,3955,13,4,4,2,3,No,Travel_Rarely,3,0,2,0,Male,No
+741,34,Sales,Sales Executive,Technical Degree,Married,1,1,7205,25,4,2,1,3,No,Travel_Frequently,22,1,5,1,Female,Yes
+742,43,Sales,Sales Executive,Business,Married,0,0,9374,14,4,3,4,4,No,Travel_Rarely,7,7,6,0,Female,No
+743,29,IT,Software Engineer,Business,Married,9,0,14293,11,1,4,3,3,No,Travel_Rarely,21,2,0,1,Male,No
+744,52,Finance,Finance Manager,Medical,Single,19,0,8429,16,1,1,1,3,Yes,Travel_Rarely,30,3,3,2,Male,Yes
+745,28,R&D,Laboratory Technician,Business,Married,6,1,11547,17,3,1,4,3,No,Travel_Rarely,14,0,4,1,Female,No
+746,31,R&D,Research Scientist,Medical,Married,12,1,8384,20,2,1,2,3,No,Travel_Rarely,28,4,3,0,Female,No
+747,31,HR,HR Specialist,Marketing,Single,0,0,10165,19,3,2,3,4,No,Travel_Rarely,27,8,6,0,Male,No
+748,42,R&D,Research Scientist,Life Sciences,Married,3,1,7446,25,2,2,4,3,No,Non-Travel,11,5,1,0,Male,No
+749,37,HR,HR Manager,Human Resources,Married,3,2,7249,17,3,1,2,4,No,Travel_Rarely,30,0,4,1,Male,Yes
+750,36,Sales,Sales Executive,Medical,Divorced,2,0,1500,15,4,1,2,3,Yes,Travel_Frequently,5,4,1,0,Female,No
+751,35,R&D,Research Scientist,Marketing,Divorced,8,3,5716,22,2,3,1,3,Yes,Travel_Rarely,2,4,4,2,Female,No
+752,46,Sales,Sales Representative,Human Resources,Married,0,0,5847,20,4,2,4,3,No,Travel_Rarely,2,8,1,2,Male,Yes
+753,40,R&D,Laboratory Technician,Marketing,Divorced,3,1,8416,25,1,2,1,3,Yes,Travel_Frequently,18,7,0,1,Female,Yes
+754,31,Finance,Accountant,Business,Divorced,0,0,16759,22,1,3,2,3,Yes,Travel_Rarely,10,1,6,0,Male,Yes
+755,37,Sales,Sales Representative,Life Sciences,Married,1,1,10938,20,1,3,3,3,No,Travel_Rarely,15,0,1,1,Male,Yes
+756,25,HR,HR Specialist,Human Resources,Single,4,0,5307,20,1,3,2,3,No,Travel_Rarely,18,6,4,1,Female,No
+757,50,Sales,Sales Manager,Life Sciences,Married,1,0,10693,16,1,2,4,3,Yes,Travel_Rarely,7,7,0,2,Male,No
+758,24,Sales,Sales Executive,Medical,Divorced,6,3,8250,14,3,3,1,3,No,Travel_Rarely,11,4,0,2,Female,Yes
+759,39,Sales,Sales Representative,Life Sciences,Married,4,1,1647,23,3,4,3,3,No,Travel_Rarely,6,2,4,2,Female,No
+760,29,Finance,Accountant,Medical,Divorced,2,1,14038,16,3,4,4,3,No,Travel_Rarely,20,8,1,1,Male,No
+761,28,HR,HR Manager,Life Sciences,Married,1,1,7504,22,3,4,4,4,No,Non-Travel,22,6,4,3,Female,No
+762,42,Finance,Finance Manager,Medical,Married,1,1,1500,15,4,2,3,3,No,Travel_Rarely,9,5,1,0,Male,No
+763,32,HR,HR Specialist,Technical Degree,Single,1,0,1589,25,2,1,3,4,No,Travel_Rarely,21,7,0,0,Female,Yes
+764,39,IT,Software Engineer,Medical,Single,3,0,20000,16,3,3,2,3,No,Travel_Rarely,4,2,3,2,Female,No
+765,42,Sales,Sales Representative,Human Resources,Divorced,2,2,6698,25,3,3,3,3,No,Travel_Rarely,5,6,3,0,Male,No
+766,43,R&D,Manufacturing Director,Life Sciences,Divorced,4,4,3284,19,1,2,1,3,No,Travel_Rarely,15,2,3,1,Male,No
+767,39,Sales,Sales Executive,Human Resources,Divorced,2,1,4068,17,4,3,1,3,No,Travel_Rarely,14,2,0,2,Female,No
+768,43,Sales,Sales Manager,Medical,Divorced,1,1,5362,25,1,4,2,4,No,Travel_Frequently,12,7,2,0,Male,Yes
+769,42,Sales,Sales Executive,Technical Degree,Married,3,1,10440,11,3,3,4,4,No,Travel_Rarely,15,5,2,1,Female,No
+770,54,R&D,Research Scientist,Life Sciences,Single,3,3,3402,19,1,3,3,3,Yes,Travel_Rarely,22,7,6,0,Male,No
+771,44,R&D,Laboratory Technician,Life Sciences,Married,1,0,4888,20,4,3,3,3,No,Non-Travel,16,2,0,0,Male,No
+772,33,IT,IT Support,Medical,Divorced,12,4,4084,14,3,1,3,3,No,Travel_Rarely,2,8,5,0,Male,No
+773,28,IT,IT Support,Medical,Married,1,1,10848,14,2,2,2,4,No,Travel_Rarely,7,8,1,0,Female,No
+774,28,HR,HR Specialist,Business,Single,3,1,8392,15,4,3,4,3,No,Non-Travel,2,7,0,0,Female,No
+775,43,Finance,Finance Manager,Technical Degree,Single,0,0,11549,20,4,3,1,3,No,Non-Travel,17,5,3,0,Female,Yes
+776,38,HR,HR Manager,Medical,Single,3,3,7015,13,4,3,2,3,Yes,Non-Travel,12,4,2,1,Male,No
+777,33,Finance,Financial Analyst,Human Resources,Married,5,0,1500,17,2,2,2,3,No,Travel_Rarely,20,7,2,2,Female,No
+778,47,Sales,Sales Executive,Medical,Divorced,1,0,6892,15,4,1,2,3,No,Travel_Rarely,29,3,5,2,Female,No
+779,49,Finance,Accountant,Business,Married,1,0,11431,22,2,4,3,4,No,Travel_Rarely,18,7,6,1,Female,No
+780,31,Finance,Accountant,Human Resources,Married,6,0,5541,21,4,4,4,3,No,Travel_Rarely,26,6,2,2,Male,No
+781,43,R&D,Laboratory Technician,Business,Divorced,0,0,11313,14,3,2,3,3,No,Non-Travel,4,4,6,0,Male,No
+782,40,R&D,Laboratory Technician,Business,Single,0,0,2851,21,3,3,2,3,No,Travel_Rarely,13,8,1,0,Male,No
+783,47,Finance,Accountant,Medical,Divorced,6,3,1500,15,1,2,2,4,Yes,Travel_Frequently,30,2,3,0,Female,No
+784,36,HR,HR Manager,Technical Degree,Married,8,2,7846,22,3,3,1,3,No,Non-Travel,21,3,0,2,Female,No
+785,51,Sales,Sales Manager,Medical,Married,2,2,6541,23,4,4,4,3,No,Travel_Rarely,18,2,6,0,Male,No
+786,40,R&D,Research Scientist,Marketing,Divorced,1,1,8250,12,3,3,1,3,No,Travel_Frequently,4,5,1,1,Female,No
+787,25,Sales,Sales Representative,Life Sciences,Divorced,7,0,7810,14,4,3,2,3,No,Non-Travel,15,8,0,2,Male,No
+788,29,IT,IT Support,Medical,Married,3,0,1500,19,2,1,3,3,No,Travel_Rarely,6,2,6,0,Female,No
+789,39,R&D,Laboratory Technician,Human Resources,Married,1,1,7861,13,1,2,4,3,No,Travel_Rarely,19,5,0,0,Male,No
+790,30,Finance,Accountant,Life Sciences,Single,1,0,9651,19,1,1,3,4,No,Non-Travel,12,2,4,2,Male,No
+791,32,R&D,Research Scientist,Business,Divorced,5,0,5616,25,2,3,2,3,Yes,Travel_Frequently,16,3,5,0,Male,Yes
+792,45,R&D,Research Scientist,Marketing,Married,4,0,5855,20,1,2,1,3,Yes,Travel_Rarely,14,3,6,0,Male,No
+793,36,Sales,Sales Representative,Life Sciences,Married,2,2,4953,18,3,1,4,3,Yes,Travel_Rarely,23,6,3,1,Female,No
+794,42,R&D,Laboratory Technician,Medical,Married,15,3,7036,18,3,4,3,3,Yes,Travel_Frequently,5,0,4,2,Female,No
+795,60,Finance,Finance Manager,Technical Degree,Single,12,3,1500,15,3,1,1,3,No,Non-Travel,29,2,1,1,Female,Yes
+796,46,R&D,Laboratory Technician,Technical Degree,Married,7,1,4810,24,2,2,4,3,No,Travel_Rarely,30,3,2,2,Male,No
+797,33,Sales,Sales Executive,Human Resources,Married,0,0,7609,12,1,2,4,4,No,Non-Travel,30,4,2,0,Female,No
+798,36,R&D,Manufacturing Director,Marketing,Divorced,2,0,8022,18,3,1,2,3,Yes,Travel_Rarely,2,3,2,2,Female,No
+799,36,IT,Data Analyst,Human Resources,Divorced,5,4,6920,12,4,3,3,3,No,Non-Travel,21,6,4,0,Male,No
+800,42,R&D,Laboratory Technician,Marketing,Married,2,2,6264,11,1,1,1,3,No,Non-Travel,28,4,4,0,Female,Yes
+801,36,Sales,Sales Executive,Marketing,Married,5,0,1500,16,2,4,4,3,No,Travel_Rarely,3,8,5,0,Female,No
+802,36,IT,Data Analyst,Business,Single,0,0,1500,15,4,2,3,3,No,Travel_Rarely,16,6,6,0,Female,No
+803,26,IT,IT Support,Life Sciences,Divorced,8,0,7813,17,4,2,2,3,No,Non-Travel,22,5,4,2,Female,No
+804,34,R&D,Research Scientist,Technical Degree,Single,1,1,6513,23,1,4,2,3,No,Travel_Rarely,7,6,4,0,Female,No
+805,46,R&D,Research Scientist,Life Sciences,Married,8,1,5398,11,4,1,2,4,Yes,Travel_Rarely,7,7,4,3,Male,No
+806,40,Sales,Sales Manager,Technical Degree,Married,12,0,4849,22,3,1,1,3,No,Travel_Rarely,11,3,4,1,Male,No
+807,23,R&D,Laboratory Technician,Marketing,Married,0,0,9130,12,4,3,1,4,No,Non-Travel,22,4,3,1,Female,No
+808,28,Sales,Sales Manager,Life Sciences,Married,4,1,9921,15,2,3,4,3,Yes,Travel_Rarely,21,6,0,0,Female,No
+809,27,R&D,Research Scientist,Marketing,Divorced,9,9,7283,16,2,2,3,3,No,Travel_Frequently,14,3,3,0,Female,No
+810,18,Sales,Sales Manager,Human Resources,Married,0,0,6166,18,1,1,3,3,Yes,Travel_Rarely,5,5,0,0,Female,No
+811,38,Sales,Sales Executive,Business,Divorced,3,2,5095,11,2,1,1,3,No,Non-Travel,8,1,1,0,Female,No
+812,30,IT,Data Analyst,Human Resources,Married,5,5,7801,13,4,3,4,4,Yes,Non-Travel,18,3,1,0,Male,No
+813,18,Sales,Sales Manager,Human Resources,Divorced,0,0,4057,16,2,1,1,4,Yes,Travel_Frequently,30,3,2,0,Male,No
+814,38,Sales,Sales Executive,Human Resources,Married,3,3,1756,24,4,1,3,3,No,Travel_Rarely,15,2,0,0,Female,Yes
+815,36,Sales,Sales Representative,Life Sciences,Single,4,3,10083,23,2,4,3,3,No,Travel_Rarely,9,1,5,2,Male,Yes
+816,21,Sales,Sales Manager,Business,Married,0,0,7915,12,4,2,3,3,No,Travel_Frequently,17,6,5,1,Female,No
+817,22,IT,IT Support,Marketing,Married,2,0,4673,12,1,4,4,3,No,Non-Travel,8,0,5,0,Male,No
+818,29,Sales,Sales Representative,Technical Degree,Married,0,0,6908,20,1,3,3,3,No,Non-Travel,30,1,6,2,Male,No
+819,39,R&D,Manufacturing Director,Technical Degree,Single,3,0,3921,11,4,4,1,3,No,Travel_Rarely,18,6,2,1,Female,No
+820,44,Sales,Sales Manager,Human Resources,Married,12,8,17049,21,2,2,1,3,No,Travel_Rarely,21,8,3,0,Male,No
+821,18,IT,IT Support,Life Sciences,Married,0,0,4237,15,2,3,1,3,No,Non-Travel,29,0,3,1,Male,No
+822,28,R&D,Laboratory Technician,Medical,Single,1,1,6760,15,2,2,2,3,No,Travel_Rarely,5,5,6,1,Female,No
+823,35,Sales,Sales Manager,Business,Married,16,0,12732,11,1,3,1,4,No,Travel_Rarely,6,7,6,2,Male,No
+824,44,Sales,Sales Representative,Business,Single,2,2,1500,24,2,2,3,3,No,Travel_Rarely,22,4,0,1,Male,No
+825,39,Sales,Sales Manager,Marketing,Divorced,0,0,4630,20,2,4,1,3,Yes,Travel_Frequently,10,2,1,0,Female,Yes
+826,42,R&D,Research Scientist,Technical Degree,Married,0,0,3195,21,1,4,1,3,Yes,Travel_Rarely,15,2,6,0,Male,No
+827,25,R&D,Laboratory Technician,Life Sciences,Married,1,1,4020,13,3,3,1,3,Yes,Travel_Rarely,24,3,1,3,Male,Yes
+828,43,IT,Software Engineer,Human Resources,Married,7,2,3433,12,1,2,3,3,No,Travel_Rarely,26,0,4,3,Male,Yes
+829,39,Sales,Sales Representative,Human Resources,Divorced,0,0,8448,18,2,3,3,3,No,Travel_Rarely,11,1,4,0,Female,No
+830,19,R&D,Laboratory Technician,Business,Married,1,1,5543,12,2,4,1,3,No,Travel_Frequently,25,8,0,0,Female,No
+831,39,R&D,Manufacturing Director,Medical,Married,9,2,12388,24,1,1,2,3,No,Travel_Frequently,25,2,5,2,Male,Yes
+832,34,Sales,Sales Manager,Business,Married,0,0,2257,25,3,4,1,3,No,Non-Travel,9,4,3,0,Female,No
+833,26,IT,Software Engineer,Business,Married,8,0,10450,13,1,1,2,3,No,Travel_Rarely,5,7,0,1,Female,No
+834,38,IT,IT Support,Technical Degree,Single,1,1,3705,22,4,2,2,3,No,Travel_Frequently,22,6,1,0,Male,No
+835,38,Finance,Accountant,Technical Degree,Single,2,0,5735,11,2,4,2,3,No,Non-Travel,6,8,0,1,Female,No
+836,42,Sales,Sales Manager,Business,Single,1,1,12714,25,1,3,2,3,Yes,Non-Travel,28,6,3,1,Male,No
+837,49,R&D,Manufacturing Director,Medical,Divorced,1,0,15919,19,3,4,3,3,Yes,Travel_Rarely,24,3,2,0,Male,No
+838,25,HR,HR Specialist,Medical,Married,0,0,6317,14,1,2,1,3,No,Non-Travel,12,5,5,3,Male,Yes
+839,44,R&D,Laboratory Technician,Human Resources,Divorced,1,1,3089,25,2,3,3,3,No,Travel_Rarely,17,5,6,0,Female,Yes
+840,49,Finance,Finance Manager,Business,Single,2,2,10662,16,1,4,2,3,No,Non-Travel,16,3,2,1,Female,Yes
+841,48,IT,IT Support,Medical,Married,7,4,7537,21,4,1,1,3,No,Travel_Rarely,15,4,3,0,Female,No
+842,33,R&D,Laboratory Technician,Technical Degree,Single,0,0,5716,16,1,2,1,3,Yes,Non-Travel,29,2,4,3,Female,No
+843,22,Sales,Sales Manager,Technical Degree,Divorced,0,0,4205,21,4,2,1,3,No,Non-Travel,18,8,2,0,Female,Yes
+844,37,Sales,Sales Representative,Business,Single,0,0,11505,15,4,4,1,3,No,Travel_Rarely,9,0,5,1,Female,No
+845,29,Sales,Sales Representative,Life Sciences,Married,3,3,7160,24,1,4,3,4,No,Travel_Rarely,19,2,4,1,Male,No
+846,37,R&D,Research Scientist,Marketing,Single,11,3,1500,23,1,3,3,3,No,Travel_Rarely,2,1,0,1,Male,No
+847,33,R&D,Manufacturing Director,Technical Degree,Divorced,13,10,6310,22,2,2,4,3,No,Travel_Rarely,4,8,5,3,Female,No
+848,30,R&D,Manufacturing Director,Medical,Married,4,4,9351,16,1,1,2,3,No,Travel_Rarely,4,6,1,1,Female,No
+849,41,Sales,Sales Manager,Human Resources,Married,4,0,6629,21,2,2,2,4,Yes,Non-Travel,22,0,1,3,Male,Yes
+850,31,Sales,Sales Executive,Human Resources,Divorced,4,0,3338,13,1,1,1,3,Yes,Non-Travel,2,0,2,2,Female,Yes
+851,36,Sales,Sales Manager,Technical Degree,Married,6,2,10461,12,1,2,2,3,No,Travel_Rarely,15,0,6,2,Female,No
+852,43,R&D,Research Scientist,Human Resources,Divorced,1,1,5457,18,3,3,2,3,Yes,Travel_Rarely,16,1,5,1,Male,No
+853,51,HR,HR Specialist,Technical Degree,Single,6,1,4110,23,2,2,1,3,No,Travel_Rarely,19,1,5,0,Male,No
+854,27,IT,IT Support,Technical Degree,Divorced,0,0,3974,25,3,2,2,3,No,Travel_Rarely,4,7,4,0,Female,No
+855,37,R&D,Manufacturing Director,Business,Married,2,2,7422,13,4,3,1,3,Yes,Travel_Frequently,7,3,5,2,Female,Yes
+856,43,IT,Data Analyst,Life Sciences,Married,7,2,5123,20,3,1,4,3,No,Travel_Rarely,14,0,3,0,Female,No
+857,21,Sales,Sales Manager,Technical Degree,Married,1,1,5561,18,4,3,4,3,Yes,Non-Travel,24,6,4,1,Female,No
+858,18,R&D,Laboratory Technician,Medical,Married,0,0,7702,24,2,2,2,4,Yes,Travel_Rarely,26,8,3,2,Male,Yes
+859,36,R&D,Laboratory Technician,Life Sciences,Divorced,4,0,6408,23,4,3,4,3,No,Travel_Frequently,7,2,6,1,Male,No
+860,28,HR,HR Specialist,Business,Married,0,0,4414,17,4,1,4,3,No,Travel_Rarely,18,3,5,0,Male,No
+861,43,Sales,Sales Representative,Business,Married,3,3,5452,21,3,4,2,3,Yes,Travel_Rarely,7,4,6,1,Male,No
+862,33,R&D,Laboratory Technician,Life Sciences,Married,1,1,2614,24,3,2,1,3,No,Travel_Rarely,29,0,4,2,Female,No
+863,40,R&D,Manufacturing Director,Marketing,Divorced,1,0,1500,13,1,4,3,3,No,Travel_Rarely,13,7,2,1,Male,Yes
+864,39,Finance,Financial Analyst,Technical Degree,Married,7,7,7988,15,2,2,3,3,No,Travel_Rarely,4,2,0,0,Male,No
+865,31,Sales,Sales Executive,Life Sciences,Married,13,0,1500,22,1,1,3,3,No,Travel_Rarely,8,2,6,0,Male,No
+866,35,Sales,Sales Representative,Human Resources,Married,0,0,6866,22,2,3,1,4,Yes,Travel_Rarely,29,6,6,1,Male,Yes
+867,45,R&D,Manufacturing Director,Business,Divorced,9,0,6011,11,4,1,1,3,No,Travel_Rarely,16,0,5,0,Female,No
+868,36,Sales,Sales Representative,Life Sciences,Married,2,2,3679,16,3,3,2,3,No,Travel_Frequently,18,0,3,1,Male,No
+869,45,R&D,Laboratory Technician,Medical,Married,0,0,3780,20,4,4,4,3,No,Travel_Rarely,16,3,4,1,Female,No
+870,39,HR,HR Manager,Marketing,Married,8,4,11363,25,3,3,1,4,No,Travel_Rarely,3,3,6,0,Male,No
+871,40,Sales,Sales Representative,Technical Degree,Single,17,2,9863,24,3,2,4,3,No,Non-Travel,25,4,5,3,Female,No
+872,34,R&D,Research Scientist,Technical Degree,Single,16,0,14116,25,4,1,4,3,No,Travel_Rarely,5,7,1,0,Male,No
+873,29,R&D,Research Scientist,Human Resources,Divorced,5,0,9733,15,1,3,1,3,No,Non-Travel,4,7,5,0,Male,No
+874,48,Finance,Accountant,Life Sciences,Single,2,2,2135,13,3,1,3,3,Yes,Travel_Rarely,23,8,4,1,Female,No
+875,29,Sales,Sales Representative,Medical,Married,5,0,7742,19,4,1,1,3,Yes,Travel_Rarely,19,6,2,1,Male,No
+876,41,IT,Software Engineer,Human Resources,Divorced,2,0,1500,18,1,4,3,3,No,Travel_Rarely,7,1,4,3,Male,No
+877,40,Sales,Sales Representative,Human Resources,Divorced,7,0,2220,18,3,3,1,3,No,Travel_Rarely,29,5,1,2,Male,No
+878,28,R&D,Laboratory Technician,Life Sciences,Single,5,0,7616,22,2,2,4,3,Yes,Non-Travel,15,8,6,1,Male,No
+879,49,R&D,Research Scientist,Medical,Married,3,1,1903,15,2,3,4,3,No,Travel_Rarely,10,7,0,0,Female,No
+880,45,R&D,Laboratory Technician,Medical,Divorced,1,1,4163,11,3,3,1,3,No,Travel_Frequently,11,1,4,0,Male,No
+881,28,HR,HR Manager,Technical Degree,Single,2,2,5929,23,4,2,3,3,Yes,Travel_Rarely,2,7,2,2,Female,No
+882,27,R&D,Laboratory Technician,Technical Degree,Divorced,9,2,7575,15,1,1,2,3,No,Travel_Rarely,30,5,0,0,Female,No
+883,35,R&D,Laboratory Technician,Medical,Single,0,0,3929,13,4,4,4,3,No,Travel_Rarely,19,2,1,1,Male,Yes
+884,36,R&D,Manufacturing Director,Human Resources,Single,9,2,1500,20,3,4,1,3,No,Non-Travel,30,5,3,1,Female,No
+885,41,Finance,Accountant,Business,Married,4,1,2632,12,3,4,4,4,Yes,Non-Travel,11,0,5,0,Male,No
+886,32,HR,HR Specialist,Medical,Married,0,0,5555,14,4,1,1,3,No,Travel_Rarely,30,7,1,2,Female,Yes
+887,37,IT,Software Engineer,Life Sciences,Married,5,1,12308,23,4,3,4,3,No,Non-Travel,2,5,5,0,Male,No
+888,40,Sales,Sales Executive,Business,Married,20,0,7650,18,3,4,3,3,Yes,Non-Travel,22,3,4,0,Female,No
+889,45,Sales,Sales Representative,Marketing,Divorced,5,4,10029,14,2,3,3,3,No,Travel_Frequently,20,0,4,0,Male,No
+890,31,Sales,Sales Representative,Technical Degree,Married,8,6,12832,19,1,2,1,3,Yes,Travel_Rarely,27,2,2,3,Female,No
+891,35,Sales,Sales Executive,Marketing,Married,6,4,3106,11,2,1,1,3,Yes,Non-Travel,12,4,1,0,Female,No
+892,36,HR,HR Specialist,Technical Degree,Divorced,5,2,6698,13,2,4,3,3,No,Travel_Rarely,19,5,3,0,Male,No
+893,36,Sales,Sales Executive,Medical,Single,7,0,1500,15,1,2,2,3,No,Travel_Rarely,22,0,0,2,Male,No
+894,35,HR,HR Specialist,Life Sciences,Married,7,3,3781,16,3,2,3,4,No,Travel_Rarely,13,3,2,0,Male,No
+895,34,Sales,Sales Manager,Marketing,Single,1,0,7526,19,4,4,2,3,No,Travel_Rarely,16,7,4,2,Female,No
+896,33,IT,Data Analyst,Medical,Married,15,2,1500,16,2,3,2,3,Yes,Travel_Rarely,30,0,2,0,Female,Yes
+897,39,IT,Data Analyst,Business,Married,4,0,6073,13,2,4,2,4,No,Travel_Rarely,28,3,6,0,Female,No
+898,37,Finance,Accountant,Life Sciences,Married,1,0,3417,20,1,1,3,3,No,Non-Travel,1,7,3,0,Female,No
+899,48,R&D,Laboratory Technician,Marketing,Single,13,0,1500,16,4,1,2,3,No,Travel_Rarely,2,0,5,2,Male,No
+900,35,IT,IT Support,Human Resources,Divorced,1,0,9594,12,1,3,2,3,No,Travel_Rarely,8,1,0,1,Female,No
+901,27,R&D,Research Scientist,Life Sciences,Single,2,2,1500,22,3,4,2,3,Yes,Travel_Rarely,19,4,2,0,Female,No
+902,26,Finance,Accountant,Technical Degree,Married,8,3,3551,11,4,3,4,3,No,Travel_Frequently,10,8,0,1,Male,No
+903,37,R&D,Laboratory Technician,Technical Degree,Married,4,0,4699,15,1,2,4,3,Yes,Travel_Frequently,9,3,1,1,Male,No
+904,27,R&D,Research Scientist,Medical,Married,0,0,4374,16,2,3,4,3,No,Non-Travel,3,5,3,1,Male,No
+905,36,IT,Data Analyst,Technical Degree,Divorced,3,2,3365,23,4,4,3,3,No,Non-Travel,19,1,6,0,Female,No
+906,41,IT,Data Analyst,Life Sciences,Single,2,0,2483,17,3,1,1,4,No,Travel_Rarely,30,8,3,1,Female,Yes
+907,32,Sales,Sales Executive,Technical Degree,Single,12,1,4492,24,4,4,2,3,Yes,Non-Travel,23,1,1,3,Female,No
+908,52,HR,HR Specialist,Medical,Married,7,1,13786,12,3,3,3,3,No,Travel_Rarely,17,3,0,0,Male,No
+909,50,IT,Data Analyst,Medical,Single,1,0,3291,25,2,4,3,3,No,Travel_Frequently,29,3,5,2,Male,No
+910,52,R&D,Research Scientist,Human Resources,Married,8,1,5146,13,2,2,1,4,Yes,Non-Travel,17,7,3,0,Male,No
+911,33,Sales,Sales Representative,Life Sciences,Married,10,10,5060,18,4,3,2,4,No,Travel_Rarely,3,3,4,1,Male,No
+912,40,IT,Software Engineer,Technical Degree,Single,3,1,6337,18,1,1,4,3,No,Travel_Frequently,28,1,3,1,Female,No
+913,41,R&D,Manufacturing Director,Business,Married,2,2,1500,20,2,4,2,3,No,Travel_Rarely,15,3,0,1,Male,No
+914,37,HR,HR Specialist,Business,Single,2,1,6708,17,2,3,3,3,No,Non-Travel,27,8,4,2,Male,No
+915,25,Sales,Sales Representative,Business,Divorced,7,5,6536,25,1,4,1,3,Yes,Travel_Rarely,13,4,5,2,Female,No
+916,48,IT,Software Engineer,Marketing,Divorced,29,5,4702,14,3,3,4,3,No,Travel_Rarely,2,0,0,0,Male,Yes
+917,35,Sales,Sales Executive,Technical Degree,Married,1,0,1500,20,4,2,2,3,No,Travel_Rarely,24,0,6,0,Male,No
+918,33,HR,HR Specialist,Marketing,Married,2,2,7973,12,1,3,2,3,No,Travel_Rarely,7,4,3,2,Male,No
+919,38,R&D,Manufacturing Director,Human Resources,Married,1,1,1500,12,1,3,2,3,Yes,Travel_Rarely,16,2,4,2,Female,No
+920,19,HR,HR Manager,Medical,Married,1,0,6957,25,4,1,3,3,No,Travel_Rarely,7,3,0,2,Male,No
+921,39,Sales,Sales Representative,Human Resources,Married,11,0,5957,20,3,3,2,3,Yes,Travel_Rarely,30,8,4,0,Male,No
+922,50,Sales,Sales Manager,Life Sciences,Married,2,0,5003,24,3,4,2,3,No,Non-Travel,6,6,5,0,Male,No
+923,36,IT,Data Analyst,Business,Single,6,6,2288,24,1,3,2,3,Yes,Non-Travel,23,1,5,1,Female,Yes
+924,30,R&D,Laboratory Technician,Technical Degree,Married,6,2,1500,17,3,1,3,3,No,Travel_Rarely,4,3,0,0,Female,No
+925,43,R&D,Manufacturing Director,Life Sciences,Single,3,3,9714,12,2,3,2,3,Yes,Non-Travel,3,6,0,2,Male,Yes
+926,50,R&D,Laboratory Technician,Marketing,Single,3,0,5386,11,1,2,2,4,No,Travel_Rarely,27,5,1,1,Male,No
+927,33,Sales,Sales Executive,Technical Degree,Married,3,3,8026,18,3,4,4,4,No,Non-Travel,5,4,5,0,Female,No
+928,45,Sales,Sales Executive,Medical,Single,18,0,14592,13,1,4,2,3,No,Travel_Rarely,7,8,0,2,Female,No
+929,52,IT,Software Engineer,Medical,Single,19,0,6532,21,1,4,4,3,No,Travel_Rarely,5,7,4,2,Female,No
+930,30,R&D,Manufacturing Director,Marketing,Divorced,12,9,14634,18,2,1,3,4,No,Travel_Rarely,7,3,2,0,Male,No
+931,26,R&D,Laboratory Technician,Life Sciences,Single,4,1,1500,18,3,1,2,4,No,Travel_Rarely,10,1,1,3,Female,No
+932,23,IT,Software Engineer,Business,Married,5,1,5204,23,4,3,2,3,Yes,Travel_Rarely,16,8,1,1,Male,Yes
+933,24,Sales,Sales Representative,Medical,Married,0,0,6433,11,4,2,2,3,Yes,Travel_Frequently,10,2,0,2,Female,Yes
+934,39,Sales,Sales Executive,Human Resources,Single,7,0,11843,18,4,4,3,3,No,Travel_Frequently,23,7,4,1,Female,No
+935,33,R&D,Manufacturing Director,Life Sciences,Divorced,1,1,10596,14,1,2,1,3,No,Travel_Rarely,10,3,1,0,Female,No
+936,41,R&D,Research Scientist,Marketing,Single,0,0,1500,21,4,3,1,4,No,Travel_Frequently,24,5,2,0,Female,No
+937,32,Sales,Sales Executive,Medical,Married,3,2,10304,20,2,3,1,3,No,Travel_Rarely,2,6,2,0,Female,No
+938,35,IT,Data Analyst,Marketing,Divorced,2,2,4978,13,2,3,1,3,No,Travel_Rarely,14,5,4,2,Female,No
+939,45,Finance,Accountant,Human Resources,Divorced,1,1,12460,22,1,3,1,3,Yes,Travel_Rarely,16,5,6,2,Male,No
+940,43,Finance,Finance Manager,Technical Degree,Married,1,1,3581,16,1,1,3,3,Yes,Travel_Rarely,15,4,0,1,Female,Yes
+941,20,R&D,Laboratory Technician,Marketing,Divorced,2,2,10897,17,3,3,1,3,No,Travel_Rarely,23,6,6,2,Male,Yes
+942,33,R&D,Research Scientist,Life Sciences,Married,6,0,1500,19,2,3,1,3,Yes,Travel_Rarely,6,7,6,1,Female,No
+943,33,R&D,Laboratory Technician,Business,Divorced,5,0,11874,17,3,1,1,3,No,Travel_Frequently,23,7,3,2,Female,No
+944,38,Sales,Sales Manager,Business,Married,6,0,7332,20,3,4,1,3,Yes,Travel_Rarely,26,8,0,2,Female,Yes
+945,23,R&D,Research Scientist,Medical,Single,0,0,5880,19,4,1,3,4,No,Travel_Rarely,22,8,5,2,Female,Yes
+946,24,Sales,Sales Executive,Marketing,Single,4,0,4323,25,1,4,2,3,No,Travel_Rarely,29,0,6,1,Female,No
+947,45,R&D,Laboratory Technician,Technical Degree,Single,1,1,7565,22,4,3,4,3,No,Travel_Rarely,6,0,0,2,Male,No
+948,38,HR,HR Specialist,Marketing,Married,12,1,1500,14,4,4,2,3,Yes,Travel_Rarely,9,8,1,0,Female,Yes
+949,31,HR,HR Specialist,Business,Married,0,0,9007,21,3,2,2,3,Yes,Travel_Rarely,2,5,0,0,Female,Yes
+950,22,Sales,Sales Executive,Human Resources,Married,0,0,6410,18,3,2,2,3,No,Non-Travel,25,6,2,0,Male,No
+951,34,IT,Data Analyst,Business,Single,5,1,8083,12,1,4,1,3,Yes,Travel_Rarely,6,3,1,0,Male,No
+952,18,R&D,Manufacturing Director,Technical Degree,Divorced,0,0,1500,25,3,2,1,3,No,Travel_Rarely,2,4,3,2,Female,No
+953,30,R&D,Laboratory Technician,Medical,Single,2,1,3492,24,2,1,4,3,Yes,Non-Travel,14,0,3,1,Male,No
+954,28,R&D,Research Scientist,Technical Degree,Married,4,1,12287,20,1,1,1,3,Yes,Travel_Rarely,3,4,3,2,Female,Yes
+955,45,Finance,Financial Analyst,Business,Single,7,3,5038,14,3,2,3,3,No,Non-Travel,9,2,5,1,Male,No
+956,25,R&D,Laboratory Technician,Business,Single,2,2,1500,19,3,2,1,3,No,Travel_Rarely,8,3,0,0,Male,No
+957,44,IT,Data Analyst,Marketing,Married,4,0,8940,20,2,2,2,3,No,Travel_Rarely,10,5,3,1,Male,No
+958,41,IT,IT Support,Human Resources,Married,16,1,11366,22,3,2,3,3,No,Travel_Frequently,20,0,4,0,Male,No
+959,39,HR,HR Specialist,Technical Degree,Married,0,0,5269,12,1,1,4,3,No,Travel_Rarely,13,1,0,0,Female,Yes
+960,51,HR,HR Manager,Medical,Divorced,1,0,10103,16,1,3,2,3,No,Non-Travel,3,4,5,3,Female,No
+961,50,IT,Data Analyst,Business,Divorced,23,0,7645,17,3,2,3,3,Yes,Travel_Rarely,28,0,6,2,Female,Yes
+962,46,R&D,Manufacturing Director,Business,Single,7,0,2383,22,1,2,2,3,No,Travel_Rarely,10,3,6,0,Female,Yes
+963,34,Sales,Sales Manager,Marketing,Married,1,1,4619,24,2,4,1,4,Yes,Travel_Rarely,7,7,4,0,Female,No
+964,37,R&D,Manufacturing Director,Marketing,Single,0,0,8178,21,3,4,3,4,No,Travel_Rarely,8,3,1,0,Female,No
+965,33,IT,Software Engineer,Marketing,Single,3,3,1694,21,4,4,3,3,Yes,Travel_Rarely,8,4,4,1,Female,No
+966,27,HR,HR Specialist,Human Resources,Divorced,2,1,3840,16,2,4,2,3,No,Travel_Rarely,27,3,3,0,Female,No
+967,19,IT,IT Support,Business,Divorced,1,1,2851,23,4,1,3,3,No,Non-Travel,1,7,5,0,Male,Yes
+968,35,Finance,Financial Analyst,Marketing,Married,0,0,10311,18,1,3,4,3,No,Travel_Rarely,17,5,4,2,Male,No
+969,41,R&D,Research Scientist,Human Resources,Single,4,0,1587,12,2,1,3,3,No,Travel_Rarely,28,7,6,0,Female,No
+970,42,R&D,Laboratory Technician,Marketing,Divorced,2,1,10569,25,4,2,1,3,Yes,Travel_Rarely,9,3,0,0,Male,No
+971,54,R&D,Manufacturing Director,Technical Degree,Single,3,3,5103,15,3,3,4,3,No,Travel_Rarely,22,7,5,1,Female,No
+972,23,R&D,Laboratory Technician,Life Sciences,Single,5,2,11878,23,2,2,4,4,Yes,Travel_Frequently,24,1,2,2,Female,No
+973,41,HR,HR Specialist,Technical Degree,Single,11,1,2305,11,4,1,2,3,No,Travel_Rarely,22,1,3,2,Male,No
+974,30,R&D,Research Scientist,Human Resources,Single,0,0,7054,21,2,2,2,3,No,Travel_Rarely,18,7,4,1,Female,No
+975,47,Finance,Accountant,Technical Degree,Single,11,7,1500,19,2,2,4,4,Yes,Travel_Rarely,18,4,1,2,Male,No
+976,33,R&D,Manufacturing Director,Life Sciences,Single,2,2,7020,22,2,1,4,3,No,Travel_Rarely,19,5,2,2,Male,No
+977,30,R&D,Research Scientist,Human Resources,Married,6,0,8587,20,2,4,1,3,No,Travel_Frequently,4,0,2,1,Female,No
+978,39,Sales,Sales Executive,Medical,Married,6,2,5557,17,4,2,4,4,Yes,Non-Travel,21,2,0,1,Male,No
+979,24,IT,Software Engineer,Life Sciences,Divorced,0,0,8447,11,4,2,1,3,Yes,Travel_Frequently,30,5,4,0,Male,Yes
+980,37,HR,HR Manager,Marketing,Married,0,0,11098,20,3,4,1,3,No,Travel_Rarely,19,8,0,0,Male,No
+981,25,Sales,Sales Manager,Medical,Married,0,0,5724,17,4,4,2,3,No,Travel_Rarely,23,8,4,0,Male,No
+982,34,Sales,Sales Representative,Marketing,Married,2,2,8333,15,2,1,2,3,No,Non-Travel,7,5,2,2,Male,No
+983,54,R&D,Laboratory Technician,Business,Divorced,6,4,10452,22,3,3,1,3,Yes,Travel_Rarely,13,1,6,1,Male,No
+984,37,Sales,Sales Representative,Technical Degree,Married,0,0,3994,21,4,2,1,3,No,Travel_Rarely,5,8,6,0,Male,No
+985,36,IT,Software Engineer,Medical,Divorced,0,0,6776,13,1,4,3,3,No,Travel_Frequently,9,3,2,1,Female,Yes
+986,38,R&D,Research Scientist,Marketing,Married,3,2,12723,20,3,1,2,3,No,Non-Travel,9,3,6,0,Male,No
+987,46,Sales,Sales Manager,Marketing,Single,3,0,3852,25,2,3,2,3,No,Travel_Frequently,25,0,2,1,Male,No
+988,39,R&D,Manufacturing Director,Marketing,Divorced,3,2,12251,20,2,4,4,3,No,Travel_Rarely,26,4,4,0,Female,No
+989,49,Finance,Accountant,Technical Degree,Single,11,2,11119,13,3,1,2,4,Yes,Travel_Rarely,19,5,4,1,Female,No
+990,40,HR,HR Specialist,Technical Degree,Married,2,1,12908,13,2,3,3,3,No,Travel_Rarely,23,7,5,2,Female,No
+991,38,Finance,Finance Manager,Business,Married,1,0,10417,18,3,1,4,3,No,Travel_Rarely,21,2,5,2,Female,No
+992,46,R&D,Manufacturing Director,Business,Married,1,1,4458,23,2,3,2,3,No,Travel_Rarely,23,1,6,1,Female,No
+993,43,R&D,Laboratory Technician,Technical Degree,Single,6,0,3758,19,3,4,3,3,No,Travel_Frequently,3,7,6,0,Female,No
+994,26,Sales,Sales Representative,Life Sciences,Single,4,4,1500,11,1,3,4,3,No,Travel_Rarely,22,8,2,3,Female,No
+995,18,Sales,Sales Executive,Medical,Married,0,0,11478,11,3,1,2,3,Yes,Travel_Rarely,12,7,0,1,Male,No
+996,36,R&D,Laboratory Technician,Technical Degree,Married,11,1,14807,23,2,4,1,3,No,Travel_Rarely,17,4,2,1,Female,No
+997,36,Sales,Sales Executive,Marketing,Single,3,0,8800,23,4,3,1,3,No,Non-Travel,22,2,1,2,Female,No
+998,32,Finance,Accountant,Human Resources,Single,9,2,2701,15,2,4,4,4,No,Travel_Frequently,25,6,4,1,Male,Yes
+999,41,R&D,Laboratory Technician,Human Resources,Single,8,0,5496,22,1,4,3,3,Yes,Travel_Rarely,23,4,4,1,Male,Yes
+1000,44,Sales,Sales Executive,Technical Degree,Married,10,3,2323,23,3,3,2,4,No,Travel_Rarely,9,4,0,1,Female,No
+1001,36,R&D,Manufacturing Director,Medical,Married,0,0,5745,23,1,4,1,3,No,Travel_Rarely,13,3,4,2,Male,No
+1002,35,IT,Software Engineer,Medical,Married,4,1,9698,14,1,1,2,3,No,Travel_Rarely,2,6,3,0,Female,No
+1003,41,Sales,Sales Executive,Technical Degree,Married,2,0,7611,16,2,4,4,4,No,Travel_Rarely,21,4,3,1,Male,No
+1004,32,IT,Software Engineer,Human Resources,Married,7,2,9456,16,1,3,1,3,Yes,Travel_Frequently,29,1,3,1,Male,No
+1005,38,Sales,Sales Manager,Technical Degree,Single,2,0,1500,15,1,1,4,3,No,Travel_Rarely,12,5,0,2,Female,No
+1006,40,HR,HR Manager,Technical Degree,Single,7,0,1500,23,1,4,2,3,No,Non-Travel,15,6,1,0,Female,No
+1007,32,R&D,Research Scientist,Marketing,Single,3,2,5901,24,2,1,2,3,Yes,Travel_Rarely,2,0,2,1,Female,Yes
+1008,55,Finance,Finance Manager,Business,Divorced,1,1,7589,15,2,3,4,3,No,Travel_Rarely,30,6,5,1,Female,No
+1009,30,IT,Software Engineer,Human Resources,Married,3,0,8827,15,2,4,2,4,No,Travel_Frequently,17,5,4,0,Female,Yes
+1010,18,Sales,Sales Executive,Human Resources,Married,0,0,7988,19,1,1,1,3,No,Travel_Rarely,25,6,1,0,Female,No
+1011,38,R&D,Research Scientist,Technical Degree,Divorced,2,2,5064,13,4,2,3,3,No,Travel_Frequently,2,4,2,0,Male,No
+1012,27,R&D,Research Scientist,Technical Degree,Divorced,7,7,6647,23,2,1,3,3,No,Non-Travel,7,8,3,0,Female,No
+1013,33,R&D,Laboratory Technician,Technical Degree,Divorced,3,3,3464,22,3,3,2,3,Yes,Non-Travel,22,7,3,0,Male,No
+1014,45,Sales,Sales Representative,Technical Degree,Divorced,9,3,12377,18,1,1,2,3,No,Travel_Rarely,7,3,3,0,Male,No
+1015,41,R&D,Laboratory Technician,Business,Married,7,4,10339,13,1,1,3,3,Yes,Travel_Rarely,30,5,6,0,Male,No
+1016,38,Sales,Sales Manager,Marketing,Single,0,0,4600,13,1,3,1,3,No,Non-Travel,16,8,5,2,Male,Yes
+1017,38,R&D,Research Scientist,Human Resources,Married,1,0,11711,16,3,2,3,3,No,Travel_Rarely,14,8,4,0,Male,No
+1018,28,R&D,Laboratory Technician,Medical,Married,2,2,6285,14,4,2,1,4,Yes,Non-Travel,24,4,0,0,Female,Yes
+1019,39,IT,Data Analyst,Medical,Married,14,1,1500,18,1,4,4,4,Yes,Travel_Rarely,14,5,0,0,Female,No
+1020,31,R&D,Laboratory Technician,Business,Married,2,2,1500,19,4,3,3,3,No,Travel_Rarely,17,8,1,2,Female,No
+1021,53,Finance,Accountant,Marketing,Single,0,0,4201,22,4,3,3,4,No,Travel_Frequently,13,0,6,0,Male,No
+1022,37,R&D,Research Scientist,Technical Degree,Single,4,3,1500,25,4,2,4,3,Yes,Non-Travel,18,0,3,2,Female,No
+1023,34,Finance,Financial Analyst,Marketing,Divorced,7,5,5069,17,1,2,1,3,No,Travel_Rarely,27,2,5,1,Male,No
+1024,33,R&D,Research Scientist,Business,Divorced,0,0,5836,21,4,2,4,4,No,Travel_Rarely,7,0,2,1,Female,No
+1025,34,R&D,Research Scientist,Human Resources,Married,1,1,4815,25,4,2,4,3,No,Travel_Rarely,6,2,4,1,Male,No
+1026,28,HR,HR Specialist,Medical,Single,3,3,7957,16,2,2,1,3,No,Travel_Frequently,19,3,4,1,Female,Yes
+1027,18,Sales,Sales Manager,Marketing,Divorced,0,0,1500,22,4,1,4,3,No,Non-Travel,13,4,6,1,Female,Yes
+1028,47,Sales,Sales Manager,Technical Degree,Single,0,0,5690,19,3,2,1,4,No,Travel_Rarely,26,1,1,1,Male,No
+1029,52,Finance,Financial Analyst,Medical,Married,0,0,7436,17,2,4,1,3,Yes,Travel_Rarely,25,8,0,0,Male,No
+1030,28,Sales,Sales Representative,Marketing,Single,2,2,10269,19,4,1,1,3,No,Travel_Frequently,10,4,6,0,Female,Yes
+1031,31,R&D,Research Scientist,Marketing,Married,0,0,10501,20,2,2,3,3,No,Travel_Rarely,13,3,2,0,Male,No
+1032,45,Finance,Financial Analyst,Technical Degree,Single,12,1,1624,14,4,3,1,3,No,Travel_Rarely,24,2,3,2,Male,No
+1033,40,R&D,Laboratory Technician,Business,Divorced,0,0,2395,18,3,1,1,3,No,Travel_Frequently,4,1,3,2,Female,Yes
+1034,35,Sales,Sales Representative,Human Resources,Single,0,0,9164,12,2,2,2,4,No,Travel_Rarely,17,4,2,0,Male,No
+1035,57,Sales,Sales Executive,Human Resources,Divorced,2,0,7436,15,2,3,2,3,Yes,Travel_Rarely,10,8,5,1,Female,No
+1036,18,IT,Data Analyst,Human Resources,Married,0,0,3869,12,1,4,4,3,No,Travel_Rarely,14,5,2,0,Male,Yes
+1037,38,Sales,Sales Manager,Human Resources,Single,13,0,8043,16,1,2,4,4,No,Travel_Rarely,28,8,2,0,Female,Yes
+1038,43,Finance,Financial Analyst,Business,Single,7,1,7429,25,2,3,1,3,No,Travel_Frequently,18,8,2,1,Male,No
+1039,41,R&D,Laboratory Technician,Human Resources,Married,1,1,12695,21,3,1,3,3,No,Non-Travel,14,6,2,1,Female,No
+1040,33,R&D,Manufacturing Director,Business,Single,10,0,5041,23,4,3,1,3,No,Travel_Rarely,22,4,4,1,Male,Yes
+1041,35,R&D,Laboratory Technician,Human Resources,Single,4,2,3525,25,2,2,2,3,No,Travel_Rarely,4,5,1,1,Male,No
+1042,37,HR,HR Specialist,Medical,Divorced,1,0,2501,18,2,4,1,3,No,Travel_Frequently,7,1,4,1,Male,No
+1043,29,R&D,Manufacturing Director,Medical,Married,10,4,2848,14,2,4,1,3,Yes,Travel_Rarely,16,4,0,2,Male,Yes
+1044,41,Sales,Sales Manager,Medical,Married,1,0,3017,24,1,4,1,3,No,Travel_Rarely,20,6,3,0,Female,No
+1045,40,Sales,Sales Manager,Technical Degree,Single,0,0,14480,25,2,3,3,4,No,Travel_Frequently,15,8,0,0,Female,Yes
+1046,60,Sales,Sales Manager,Technical Degree,Single,8,0,7910,15,3,1,1,3,No,Travel_Rarely,2,0,3,0,Male,No
+1047,31,Sales,Sales Executive,Marketing,Single,2,2,5270,21,4,4,2,4,Yes,Travel_Rarely,27,1,1,0,Female,Yes
+1048,24,R&D,Research Scientist,Medical,Married,1,1,9461,18,3,1,1,3,No,Travel_Rarely,19,5,1,1,Male,No
+1049,34,R&D,Manufacturing Director,Technical Degree,Single,0,0,10960,25,1,4,1,3,No,Travel_Rarely,26,2,5,0,Female,No
+1050,39,Sales,Sales Representative,Life Sciences,Married,0,0,9982,13,1,2,3,3,Yes,Travel_Frequently,22,0,1,2,Female,Yes
+1051,32,Sales,Sales Manager,Human Resources,Married,2,1,5524,17,2,1,2,3,Yes,Travel_Rarely,10,8,6,0,Female,No
+1052,20,R&D,Manufacturing Director,Business,Married,1,1,6782,14,2,4,4,4,Yes,Travel_Frequently,1,4,3,3,Male,No
+1053,37,Finance,Finance Manager,Medical,Married,4,0,2556,24,1,3,3,4,Yes,Travel_Rarely,27,8,5,2,Male,No
+1054,37,Sales,Sales Representative,Medical,Married,3,0,4784,11,4,3,1,3,No,Travel_Rarely,20,6,6,0,Male,No
+1055,37,R&D,Research Scientist,Human Resources,Married,0,0,5777,19,3,2,3,3,Yes,Travel_Frequently,7,8,0,0,Female,No
+1056,42,R&D,Manufacturing Director,Medical,Married,4,2,8300,21,1,2,3,4,No,Travel_Rarely,7,8,3,0,Female,No
+1057,37,R&D,Manufacturing Director,Medical,Divorced,1,1,1931,11,3,1,1,3,No,Travel_Frequently,25,4,4,1,Male,No
+1058,50,Finance,Financial Analyst,Business,Married,7,1,1500,16,3,1,3,3,No,Non-Travel,6,7,0,1,Female,Yes
+1059,37,Sales,Sales Executive,Business,Married,1,1,9497,11,4,4,3,3,No,Non-Travel,16,8,6,0,Male,No
+1060,44,R&D,Laboratory Technician,Technical Degree,Single,5,1,3275,16,2,4,4,3,Yes,Non-Travel,8,3,5,3,Female,Yes
+1061,35,Finance,Finance Manager,Marketing,Single,5,1,8084,14,1,1,3,3,Yes,Non-Travel,8,6,5,0,Female,Yes
+1062,29,Sales,Sales Manager,Medical,Single,0,0,3751,13,4,3,1,4,No,Travel_Rarely,12,5,4,0,Female,No
+1063,32,Sales,Sales Representative,Medical,Single,14,0,2952,22,2,1,3,3,No,Travel_Rarely,20,8,1,1,Female,No
+1064,24,HR,HR Manager,Medical,Married,2,0,5480,25,3,3,1,3,No,Travel_Rarely,29,0,3,0,Male,No
+1065,28,Sales,Sales Executive,Business,Married,3,0,3086,24,4,3,3,3,No,Non-Travel,16,8,2,0,Female,No
+1066,29,Sales,Sales Executive,Medical,Divorced,10,1,6434,18,3,3,2,3,No,Travel_Rarely,15,6,3,1,Female,No
+1067,42,R&D,Laboratory Technician,Medical,Single,1,1,8510,18,3,4,2,3,Yes,Travel_Rarely,3,4,3,2,Male,No
+1068,48,Sales,Sales Executive,Life Sciences,Married,8,0,7275,19,3,3,1,4,No,Travel_Rarely,19,5,1,2,Female,No
+1069,27,Sales,Sales Executive,Human Resources,Married,0,0,13450,14,4,1,4,4,No,Non-Travel,14,7,6,1,Male,No
+1070,39,Sales,Sales Manager,Technical Degree,Married,2,0,1500,13,1,1,1,4,No,Travel_Frequently,19,8,2,1,Female,Yes
+1071,32,Finance,Finance Manager,Human Resources,Married,6,3,8305,13,2,3,3,3,No,Travel_Frequently,11,0,0,0,Female,No
+1072,41,R&D,Laboratory Technician,Medical,Married,5,2,2927,25,4,1,1,3,No,Travel_Rarely,5,7,4,2,Male,Yes
+1073,20,HR,HR Specialist,Marketing,Divorced,0,0,4340,14,3,4,2,3,Yes,Travel_Rarely,26,7,6,3,Male,No
+1074,46,R&D,Manufacturing Director,Business,Divorced,0,0,8318,15,3,1,4,4,No,Travel_Rarely,5,4,4,1,Female,No
+1075,19,R&D,Research Scientist,Life Sciences,Married,1,1,2906,12,4,4,3,3,Yes,Travel_Frequently,18,5,3,0,Female,Yes
+1076,29,R&D,Laboratory Technician,Technical Degree,Married,11,6,3016,13,2,2,3,4,No,Travel_Frequently,30,8,6,0,Male,No
+1077,18,Sales,Sales Manager,Marketing,Married,0,0,1500,12,3,1,4,4,No,Travel_Rarely,26,6,3,3,Female,No
+1078,32,R&D,Research Scientist,Life Sciences,Single,0,0,5567,24,3,3,4,3,No,Travel_Rarely,12,7,5,0,Female,No
+1079,47,Finance,Financial Analyst,Technical Degree,Single,13,0,3360,12,1,3,4,3,Yes,Travel_Rarely,30,6,3,2,Female,No
+1080,38,Finance,Financial Analyst,Human Resources,Married,5,3,1500,15,1,1,2,3,Yes,Travel_Rarely,27,7,2,1,Male,Yes
+1081,45,Sales,Sales Representative,Technical Degree,Married,0,0,6895,17,3,2,2,3,No,Travel_Rarely,13,1,0,0,Female,No
+1082,39,Sales,Sales Manager,Marketing,Married,15,3,11758,25,3,1,3,3,Yes,Travel_Rarely,10,8,6,1,Female,Yes
+1083,18,R&D,Research Scientist,Medical,Married,0,0,13282,14,1,4,2,3,No,Travel_Rarely,28,3,0,0,Female,No
+1084,29,IT,Data Analyst,Medical,Married,2,2,5880,23,3,3,3,3,No,Non-Travel,21,5,3,1,Male,No
+1085,52,R&D,Laboratory Technician,Life Sciences,Single,0,0,6637,14,2,2,1,3,No,Travel_Rarely,16,8,6,2,Female,No
+1086,42,R&D,Laboratory Technician,Human Resources,Single,1,0,4086,23,3,1,1,3,Yes,Travel_Rarely,20,1,0,1,Female,No
+1087,41,Sales,Sales Representative,Marketing,Married,0,0,12975,12,3,2,2,3,No,Travel_Rarely,19,8,5,2,Male,Yes
+1088,31,R&D,Manufacturing Director,Marketing,Single,3,3,1500,16,4,4,3,3,No,Travel_Rarely,2,2,0,1,Female,No
+1089,27,Sales,Sales Manager,Technical Degree,Single,5,4,5093,21,2,2,3,3,No,Travel_Rarely,9,0,5,1,Male,No
+1090,31,HR,HR Manager,Human Resources,Married,11,0,9433,15,2,2,1,3,Yes,Travel_Frequently,3,3,1,1,Female,No
+1091,40,IT,Data Analyst,Technical Degree,Divorced,6,1,4358,19,3,3,2,3,No,Travel_Rarely,10,2,6,0,Female,No
+1092,27,Sales,Sales Manager,Business,Divorced,9,1,10475,25,3,3,2,4,Yes,Non-Travel,8,2,3,1,Female,No
+1093,40,R&D,Laboratory Technician,Medical,Divorced,3,0,7596,14,2,4,1,3,No,Travel_Frequently,7,6,6,0,Male,Yes
+1094,42,R&D,Manufacturing Director,Technical Degree,Divorced,4,0,8289,12,1,1,4,3,Yes,Travel_Frequently,16,5,4,0,Female,Yes
+1095,48,R&D,Manufacturing Director,Technical Degree,Single,1,1,9994,16,3,3,2,3,No,Travel_Frequently,14,4,0,2,Female,No
+1096,42,R&D,Research Scientist,Human Resources,Married,2,2,9086,25,1,4,4,3,Yes,Non-Travel,16,6,5,3,Male,Yes
+1097,34,Finance,Accountant,Life Sciences,Single,1,1,4431,24,1,4,2,3,Yes,Travel_Rarely,8,3,0,0,Male,No
+1098,32,IT,Software Engineer,Human Resources,Single,7,1,4807,17,3,2,3,3,No,Travel_Frequently,14,7,1,1,Male,No
+1099,31,Sales,Sales Representative,Marketing,Married,2,2,4733,21,1,1,3,3,No,Travel_Rarely,7,7,0,1,Male,No
+1100,47,Finance,Accountant,Medical,Divorced,7,7,8217,11,2,1,4,3,No,Travel_Rarely,22,8,6,1,Female,No
+1101,31,R&D,Research Scientist,Business,Married,0,0,3694,20,1,2,2,4,No,Travel_Rarely,7,5,0,1,Female,No
+1102,37,Sales,Sales Executive,Life Sciences,Divorced,1,1,4199,17,1,4,3,3,No,Travel_Rarely,22,8,5,2,Male,No
+1103,32,IT,Data Analyst,Technical Degree,Married,13,0,5732,17,1,1,1,3,No,Travel_Rarely,6,3,4,0,Female,No
+1104,25,Sales,Sales Representative,Technical Degree,Single,1,1,5197,22,1,1,2,3,Yes,Travel_Rarely,6,3,3,1,Female,No
+1105,21,IT,IT Support,Human Resources,Single,3,3,11277,14,2,2,2,4,No,Travel_Frequently,18,2,0,0,Female,Yes
+1106,34,R&D,Research Scientist,Technical Degree,Married,6,1,5871,22,3,4,2,4,No,Travel_Frequently,24,4,1,0,Male,No
+1107,35,Finance,Finance Manager,Business,Single,0,0,1500,16,2,2,4,3,No,Travel_Frequently,29,3,5,1,Male,No
+1108,40,HR,HR Manager,Marketing,Married,4,4,5903,14,4,3,3,3,No,Non-Travel,2,1,6,0,Male,No
+1109,33,R&D,Research Scientist,Medical,Divorced,3,2,12018,19,2,3,2,3,No,Travel_Rarely,19,1,5,1,Female,Yes
+1110,46,R&D,Manufacturing Director,Marketing,Married,1,1,7937,17,3,4,1,3,Yes,Non-Travel,11,8,5,1,Female,No
+1111,28,Sales,Sales Representative,Technical Degree,Married,0,0,12042,23,3,3,2,4,No,Travel_Rarely,7,4,0,0,Male,Yes
+1112,38,IT,Data Analyst,Medical,Divorced,4,2,4397,21,1,3,3,3,Yes,Travel_Rarely,29,4,5,0,Male,No
+1113,43,IT,Software Engineer,Medical,Married,7,1,2659,17,4,2,1,3,No,Travel_Rarely,20,3,0,1,Female,No
+1114,19,IT,Software Engineer,Life Sciences,Married,1,0,1500,18,1,1,4,3,No,Travel_Rarely,7,2,3,1,Female,Yes
+1115,39,IT,IT Support,Life Sciences,Married,6,6,8365,19,4,2,3,3,No,Travel_Frequently,22,6,6,1,Male,No
+1116,47,R&D,Manufacturing Director,Technical Degree,Divorced,0,0,20000,19,4,1,3,3,Yes,Travel_Frequently,1,3,5,0,Female,No
+1117,41,R&D,Research Scientist,Medical,Single,6,1,11696,15,4,1,3,3,No,Non-Travel,19,4,6,2,Female,Yes
+1118,37,Sales,Sales Executive,Human Resources,Single,0,0,7253,24,2,4,4,3,No,Travel_Frequently,18,4,5,0,Female,No
+1119,32,HR,HR Manager,Life Sciences,Married,4,1,2696,21,2,4,2,3,No,Travel_Rarely,4,0,6,1,Female,No
+1120,41,Sales,Sales Executive,Life Sciences,Single,1,1,10462,24,2,4,2,3,No,Non-Travel,2,1,5,1,Female,No
+1121,37,Sales,Sales Manager,Technical Degree,Divorced,2,0,3029,14,4,3,4,4,No,Travel_Frequently,28,4,4,1,Female,No
+1122,38,R&D,Laboratory Technician,Marketing,Divorced,0,0,6922,14,4,1,2,3,No,Travel_Rarely,24,6,6,1,Female,No
+1123,38,IT,IT Support,Marketing,Single,9,1,5409,22,2,2,2,4,No,Travel_Rarely,19,6,1,1,Male,No
+1124,56,Finance,Accountant,Life Sciences,Married,12,0,11001,13,4,4,4,3,Yes,Travel_Rarely,12,7,3,1,Female,No
+1125,45,Finance,Accountant,Marketing,Single,5,2,10550,15,3,3,2,3,Yes,Travel_Rarely,22,6,2,0,Female,No
+1126,40,IT,Software Engineer,Business,Married,4,0,5440,15,4,2,2,3,No,Non-Travel,22,1,0,0,Male,No
+1127,42,Sales,Sales Executive,Business,Single,0,0,3136,19,1,2,1,3,Yes,Travel_Rarely,6,1,6,1,Female,Yes
+1128,33,R&D,Research Scientist,Business,Single,4,1,13475,22,2,2,4,3,No,Travel_Rarely,26,6,6,0,Female,No
+1129,35,HR,HR Specialist,Medical,Married,4,1,3666,21,4,4,3,3,Yes,Travel_Rarely,22,1,3,1,Male,No
+1130,35,Sales,Sales Executive,Marketing,Single,3,1,8555,18,2,1,2,3,Yes,Travel_Frequently,6,4,2,1,Male,No
+1131,24,Sales,Sales Representative,Technical Degree,Married,2,2,6038,24,4,4,2,3,No,Travel_Rarely,25,7,1,3,Female,No
+1132,43,Finance,Accountant,Business,Married,8,0,5604,23,1,4,4,3,No,Non-Travel,19,6,5,0,Male,Yes
+1133,46,Sales,Sales Executive,Medical,Single,13,0,6888,25,2,4,4,3,Yes,Travel_Rarely,3,6,6,0,Female,No
+1134,36,HR,HR Manager,Medical,Divorced,3,0,2674,19,3,3,3,3,Yes,Travel_Frequently,1,8,4,0,Female,No
+1135,35,R&D,Manufacturing Director,Marketing,Single,6,3,7565,21,4,3,2,3,No,Travel_Frequently,3,2,1,3,Male,No
+1136,29,Sales,Sales Manager,Marketing,Single,0,0,7506,11,3,3,3,3,No,Travel_Rarely,12,0,2,0,Female,No
+1137,18,Sales,Sales Representative,Medical,Married,0,0,3274,22,4,3,3,3,No,Travel_Rarely,9,8,3,0,Male,No
+1138,34,R&D,Manufacturing Director,Business,Single,3,3,1500,23,4,3,2,3,No,Travel_Rarely,26,1,1,0,Male,Yes
+1139,32,HR,HR Specialist,Human Resources,Married,2,2,8565,21,1,3,3,3,No,Travel_Rarely,15,6,5,0,Female,Yes
+1140,31,Sales,Sales Manager,Marketing,Single,2,2,4156,21,1,3,2,3,No,Travel_Rarely,13,7,5,1,Male,No
+1141,41,Sales,Sales Representative,Life Sciences,Divorced,1,0,1500,21,3,1,4,3,Yes,Travel_Rarely,11,1,4,1,Male,No
+1142,32,IT,Data Analyst,Marketing,Single,6,1,1500,19,1,2,3,3,Yes,Travel_Frequently,9,7,0,0,Female,No
+1143,39,IT,Software Engineer,Technical Degree,Single,1,1,4287,24,2,1,2,3,No,Non-Travel,28,5,2,0,Female,Yes
+1144,38,Finance,Accountant,Technical Degree,Divorced,9,0,3251,13,4,3,2,3,No,Travel_Rarely,11,4,1,1,Male,No
+1145,45,R&D,Manufacturing Director,Marketing,Divorced,2,0,8842,25,4,2,4,3,No,Travel_Rarely,21,0,6,1,Female,No
+1146,47,IT,Data Analyst,Technical Degree,Single,3,3,1628,14,2,4,4,3,No,Non-Travel,29,5,5,0,Female,Yes
+1147,45,IT,IT Support,Business,Married,12,4,4689,22,1,1,4,3,No,Travel_Rarely,13,8,2,1,Male,No
+1148,26,IT,Software Engineer,Human Resources,Divorced,2,2,2291,14,2,1,1,3,Yes,Non-Travel,24,7,6,2,Male,Yes
+1149,25,Sales,Sales Executive,Human Resources,Divorced,3,0,9604,16,3,1,4,3,No,Travel_Rarely,7,0,1,0,Female,No
+1150,39,R&D,Manufacturing Director,Business,Divorced,2,2,7509,11,4,3,3,4,No,Travel_Rarely,21,2,3,0,Female,No
+1151,18,IT,IT Support,Human Resources,Divorced,0,0,7311,12,3,2,4,3,No,Travel_Rarely,22,7,0,1,Female,No
+1152,41,HR,HR Manager,Medical,Divorced,13,0,9396,18,3,1,4,3,Yes,Travel_Rarely,16,7,3,3,Male,No
+1153,38,R&D,Research Scientist,Life Sciences,Divorced,14,3,12325,22,3,2,2,4,No,Non-Travel,1,7,6,1,Female,No
+1154,56,R&D,Manufacturing Director,Business,Married,16,0,7470,17,4,2,4,3,Yes,Travel_Rarely,19,0,6,1,Male,No
+1155,33,Sales,Sales Manager,Life Sciences,Married,1,1,1500,12,3,4,1,4,Yes,Travel_Rarely,5,8,3,1,Male,No
+1156,51,HR,HR Specialist,Marketing,Married,0,0,10235,15,2,3,1,3,No,Non-Travel,20,1,0,1,Male,Yes
+1157,31,Finance,Financial Analyst,Human Resources,Married,1,0,9047,12,3,1,4,3,No,Non-Travel,23,3,5,1,Male,No
+1158,43,Sales,Sales Representative,Medical,Divorced,0,0,2250,13,4,3,1,3,No,Non-Travel,16,8,4,0,Female,No
+1159,50,IT,Software Engineer,Life Sciences,Divorced,12,6,7575,25,2,3,1,3,Yes,Non-Travel,13,3,5,1,Male,Yes
+1160,50,R&D,Laboratory Technician,Business,Married,1,1,9783,13,4,1,4,3,No,Travel_Rarely,21,1,2,1,Female,Yes
+1161,18,Sales,Sales Manager,Technical Degree,Single,0,0,6446,24,2,4,2,4,No,Travel_Rarely,3,7,4,1,Male,Yes
+1162,18,R&D,Research Scientist,Business,Single,0,0,3812,24,3,3,2,3,Yes,Travel_Rarely,11,8,6,1,Male,No
+1163,31,Finance,Accountant,Life Sciences,Married,1,1,4461,17,3,4,1,3,No,Travel_Rarely,9,7,4,0,Male,No
+1164,37,R&D,Manufacturing Director,Medical,Single,1,0,5867,12,3,1,1,3,No,Non-Travel,2,8,0,3,Male,No
+1165,47,Finance,Accountant,Business,Single,0,0,9164,13,1,1,4,3,No,Non-Travel,17,8,6,0,Female,No
+1166,33,R&D,Laboratory Technician,Technical Degree,Divorced,2,0,1500,22,2,3,4,3,No,Travel_Rarely,11,6,6,2,Female,No
+1167,31,IT,Software Engineer,Medical,Married,0,0,1500,22,1,3,3,3,No,Non-Travel,21,4,5,1,Female,No
+1168,25,Finance,Finance Manager,Technical Degree,Married,1,1,7706,18,2,1,4,3,No,Travel_Rarely,4,7,1,0,Female,No
+1169,54,IT,IT Support,Business,Married,0,0,1500,17,4,3,4,3,Yes,Travel_Rarely,29,8,5,1,Female,No
+1170,42,R&D,Research Scientist,Business,Single,2,2,6500,14,3,4,2,4,Yes,Travel_Frequently,25,0,5,0,Female,No
+1171,29,Sales,Sales Manager,Marketing,Divorced,0,0,11986,22,4,2,3,4,No,Travel_Rarely,20,8,5,1,Male,No
+1172,34,IT,Software Engineer,Life Sciences,Married,7,1,3299,23,3,4,1,3,No,Travel_Rarely,17,8,5,1,Female,No
+1173,49,Sales,Sales Executive,Human Resources,Married,8,3,7400,21,1,2,4,4,No,Travel_Frequently,15,3,5,0,Female,No
+1174,30,Sales,Sales Manager,Business,Married,1,1,12169,16,3,1,4,3,No,Travel_Rarely,15,8,1,1,Male,No
+1175,41,R&D,Laboratory Technician,Medical,Married,12,2,2550,17,1,3,3,3,No,Travel_Rarely,26,5,3,0,Female,No
+1176,33,IT,Software Engineer,Life Sciences,Married,2,2,7301,20,4,2,1,3,No,Non-Travel,22,8,5,2,Female,Yes
+1177,19,R&D,Manufacturing Director,Medical,Single,1,0,5708,20,2,2,4,3,Yes,Non-Travel,25,1,0,0,Female,No
+1178,34,R&D,Research Scientist,Human Resources,Divorced,16,0,14497,15,1,2,4,4,No,Travel_Rarely,19,7,6,2,Female,No
+1179,45,R&D,Research Scientist,Marketing,Single,7,0,8290,16,2,1,1,3,Yes,Non-Travel,29,8,4,1,Female,No
+1180,35,HR,HR Specialist,Business,Married,2,0,1500,15,3,3,4,3,No,Travel_Rarely,2,4,6,2,Female,No
+1181,37,Sales,Sales Representative,Technical Degree,Married,15,1,4451,16,1,4,1,3,Yes,Non-Travel,8,4,2,1,Female,No
+1182,29,Finance,Financial Analyst,Technical Degree,Married,11,5,4441,18,1,3,3,4,No,Travel_Rarely,17,7,6,1,Male,No
+1183,27,Sales,Sales Representative,Technical Degree,Married,3,1,10969,23,1,1,3,3,Yes,Travel_Rarely,2,7,2,2,Female,No
+1184,43,Sales,Sales Representative,Life Sciences,Single,8,0,1500,20,4,2,2,4,Yes,Travel_Rarely,30,2,1,2,Female,No
+1185,27,R&D,Research Scientist,Medical,Married,9,1,3792,13,2,4,4,3,No,Travel_Rarely,30,3,3,2,Male,No
+1186,41,Finance,Accountant,Business,Divorced,2,1,3352,18,3,1,2,3,No,Travel_Rarely,6,1,5,0,Male,Yes
+1187,39,R&D,Laboratory Technician,Business,Single,6,0,1500,15,3,3,3,3,Yes,Travel_Rarely,5,2,4,0,Male,No
+1188,25,Sales,Sales Manager,Technical Degree,Married,0,0,4760,17,1,2,3,3,No,Travel_Frequently,1,5,6,0,Male,No
+1189,34,Sales,Sales Representative,Business,Married,3,0,9059,18,4,1,4,3,No,Non-Travel,14,7,1,0,Female,No
+1190,35,Sales,Sales Representative,Technical Degree,Divorced,4,0,6453,15,3,4,2,3,Yes,Travel_Rarely,19,2,1,2,Female,No
+1191,28,R&D,Manufacturing Director,Technical Degree,Single,6,0,5582,16,2,4,4,3,No,Travel_Rarely,25,3,4,0,Female,Yes
+1192,28,Finance,Finance Manager,Business,Single,5,1,13799,25,3,2,3,3,No,Travel_Rarely,2,1,4,2,Female,No
+1193,30,Sales,Sales Representative,Marketing,Divorced,2,2,4940,13,4,4,2,3,No,Travel_Rarely,14,2,5,3,Male,No
+1194,39,Sales,Sales Representative,Life Sciences,Single,0,0,10673,24,4,4,2,3,Yes,Travel_Rarely,28,4,1,0,Male,No
+1195,33,Sales,Sales Executive,Human Resources,Married,8,2,10119,12,2,3,3,3,No,Travel_Rarely,14,2,1,0,Male,No
+1196,33,Finance,Accountant,Life Sciences,Married,2,0,4168,18,4,3,3,3,Yes,Travel_Rarely,28,3,5,0,Male,No
+1197,30,R&D,Laboratory Technician,Business,Single,10,4,5597,16,4,2,1,3,Yes,Travel_Rarely,19,3,6,0,Female,Yes
+1198,27,Finance,Accountant,Medical,Divorced,9,0,3217,22,4,2,1,3,No,Travel_Rarely,28,2,6,1,Female,No
+1199,33,Finance,Accountant,Marketing,Married,6,2,3786,18,2,2,4,3,Yes,Non-Travel,25,7,2,0,Male,No
+1200,33,R&D,Laboratory Technician,Technical Degree,Married,2,1,5053,14,3,1,3,3,Yes,Travel_Rarely,27,2,1,3,Male,Yes
+1201,35,R&D,Laboratory Technician,Life Sciences,Married,0,0,11624,14,1,2,3,3,No,Non-Travel,1,0,6,1,Male,No
+1202,52,R&D,Research Scientist,Technical Degree,Divorced,6,0,9375,17,4,3,1,3,No,Travel_Rarely,30,3,5,1,Female,No
+1203,22,IT,IT Support,Marketing,Married,3,0,5769,14,1,4,3,3,Yes,Travel_Rarely,28,8,3,0,Female,No
+1204,48,R&D,Research Scientist,Marketing,Single,15,2,14796,18,4,2,1,3,No,Travel_Rarely,12,7,2,0,Female,No
+1205,21,IT,IT Support,Human Resources,Single,3,2,3493,18,3,3,4,3,No,Travel_Rarely,18,5,0,2,Female,No
+1206,43,IT,IT Support,Human Resources,Divorced,2,2,7899,19,2,3,3,3,No,Non-Travel,21,6,1,0,Female,No
+1207,34,R&D,Laboratory Technician,Technical Degree,Single,5,0,17336,25,4,1,2,3,Yes,Travel_Rarely,29,1,1,1,Male,No
+1208,32,R&D,Research Scientist,Human Resources,Married,7,7,12103,23,4,4,3,3,No,Travel_Frequently,4,5,6,0,Male,No
+1209,33,Sales,Sales Executive,Marketing,Single,10,0,4735,25,2,1,3,3,No,Travel_Rarely,25,6,0,1,Male,No
+1210,27,Finance,Accountant,Life Sciences,Divorced,0,0,1500,21,4,2,1,4,No,Travel_Rarely,21,3,2,0,Female,No
+1211,40,R&D,Research Scientist,Marketing,Single,4,0,4730,18,3,2,2,3,No,Non-Travel,1,1,5,1,Male,No
+1212,39,Sales,Sales Representative,Business,Divorced,1,1,10196,22,1,1,2,3,Yes,Travel_Rarely,22,8,3,3,Male,No
+1213,35,Finance,Financial Analyst,Technical Degree,Married,13,0,6150,24,1,3,1,4,No,Travel_Rarely,27,8,4,0,Male,No
+1214,33,Sales,Sales Manager,Business,Married,8,1,10583,21,3,1,1,3,Yes,Travel_Rarely,30,8,4,1,Male,No
+1215,26,R&D,Laboratory Technician,Medical,Married,4,1,1500,12,1,4,2,3,No,Travel_Frequently,14,4,1,0,Female,No
+1216,33,Finance,Financial Analyst,Business,Married,0,0,5684,25,1,4,1,3,No,Travel_Rarely,22,5,0,1,Female,Yes
+1217,38,Finance,Finance Manager,Business,Single,4,2,6637,16,2,4,1,4,No,Travel_Frequently,8,1,6,3,Male,No
+1218,38,R&D,Research Scientist,Life Sciences,Married,1,1,8974,22,1,3,4,3,No,Travel_Rarely,23,0,5,0,Male,No
+1219,46,HR,HR Manager,Human Resources,Single,3,3,3663,23,2,1,2,3,No,Non-Travel,4,7,4,1,Male,Yes
+1220,44,R&D,Research Scientist,Life Sciences,Married,0,0,11917,25,1,2,1,3,No,Travel_Rarely,24,3,2,0,Female,No
+1221,41,Finance,Finance Manager,Human Resources,Single,9,0,4293,23,4,3,4,3,No,Travel_Rarely,29,8,0,1,Male,No
+1222,32,Sales,Sales Representative,Marketing,Single,0,0,4694,24,4,3,2,3,No,Travel_Rarely,29,0,2,0,Female,No
+1223,35,R&D,Manufacturing Director,Medical,Divorced,0,0,4796,25,2,4,4,4,No,Non-Travel,7,7,3,2,Female,No
+1224,37,HR,HR Specialist,Life Sciences,Divorced,4,0,3306,18,1,4,3,3,No,Travel_Frequently,9,6,0,1,Female,No
+1225,45,HR,HR Specialist,Medical,Single,5,5,4237,20,4,1,1,3,Yes,Travel_Frequently,28,4,6,2,Female,No
+1226,25,Sales,Sales Manager,Marketing,Married,3,0,10983,11,1,1,1,3,No,Travel_Rarely,17,7,1,2,Male,No
+1227,42,Finance,Accountant,Business,Married,2,2,1834,23,2,1,4,3,No,Travel_Rarely,11,1,4,0,Female,No
+1228,47,R&D,Manufacturing Director,Life Sciences,Divorced,15,4,5516,12,1,1,2,3,No,Travel_Rarely,10,1,2,0,Male,No
+1229,42,Sales,Sales Representative,Medical,Divorced,3,2,6078,22,3,3,1,3,No,Non-Travel,5,8,6,1,Female,No
+1230,45,IT,IT Support,Marketing,Married,0,0,9227,19,2,4,1,4,Yes,Travel_Rarely,10,5,2,2,Male,Yes
+1231,38,Sales,Sales Representative,Life Sciences,Married,9,2,5334,17,3,3,3,4,No,Travel_Rarely,3,5,6,3,Female,No
+1232,44,IT,Data Analyst,Technical Degree,Married,13,1,8579,17,2,1,3,3,No,Travel_Rarely,29,5,5,1,Female,No
+1233,27,Sales,Sales Representative,Human Resources,Married,2,1,6352,22,4,2,2,4,No,Travel_Rarely,1,0,6,3,Female,No
+1234,35,IT,IT Support,Technical Degree,Married,5,0,1500,25,2,4,2,4,No,Travel_Frequently,3,5,1,0,Male,No
+1235,41,Sales,Sales Manager,Business,Single,5,3,10869,21,1,3,2,3,No,Travel_Frequently,24,7,0,0,Male,Yes
+1236,44,R&D,Manufacturing Director,Marketing,Married,2,2,7726,23,1,1,3,3,Yes,Non-Travel,11,5,4,1,Female,Yes
+1237,35,R&D,Manufacturing Director,Life Sciences,Single,3,3,10707,12,2,4,3,3,No,Non-Travel,16,1,3,0,Male,No
+1238,34,Sales,Sales Executive,Technical Degree,Married,0,0,9937,14,4,2,4,3,No,Travel_Rarely,3,3,4,0,Female,No
+1239,47,Sales,Sales Representative,Business,Divorced,1,1,5063,14,4,2,1,3,No,Travel_Rarely,29,0,6,1,Male,No
+1240,18,Sales,Sales Executive,Human Resources,Divorced,0,0,8383,21,4,3,1,3,No,Non-Travel,21,2,0,0,Male,Yes
+1241,32,Sales,Sales Manager,Medical,Married,14,4,8818,14,3,4,4,3,Yes,Travel_Frequently,24,0,5,2,Female,No
+1242,38,IT,IT Support,Life Sciences,Married,0,0,6824,24,2,4,3,3,No,Non-Travel,13,7,5,1,Female,Yes
+1243,47,R&D,Manufacturing Director,Business,Divorced,2,1,10426,24,1,4,4,3,No,Travel_Frequently,8,6,5,2,Female,No
+1244,52,Sales,Sales Executive,Human Resources,Divorced,5,1,6355,24,2,4,2,3,No,Travel_Rarely,1,7,3,0,Male,No
+1245,48,R&D,Laboratory Technician,Business,Divorced,5,3,6216,11,1,4,3,3,No,Travel_Rarely,6,1,5,2,Male,No
+1246,31,Sales,Sales Manager,Life Sciences,Single,2,1,7120,25,3,2,2,3,No,Travel_Rarely,7,8,2,1,Male,No
+1247,38,Sales,Sales Representative,Life Sciences,Married,6,1,12254,23,2,1,2,3,No,Non-Travel,29,1,2,1,Female,No
+1248,38,Sales,Sales Manager,Technical Degree,Married,0,0,13800,25,1,3,4,4,No,Travel_Rarely,20,4,0,1,Female,No
+1249,34,R&D,Manufacturing Director,Marketing,Divorced,1,1,18464,13,2,3,1,3,No,Travel_Rarely,23,8,0,1,Male,No
+1250,39,Sales,Sales Representative,Business,Divorced,0,0,1500,20,2,3,2,3,Yes,Non-Travel,4,5,0,0,Male,Yes
+1251,40,Sales,Sales Representative,Life Sciences,Single,1,1,5338,21,1,2,3,4,No,Travel_Rarely,30,5,5,0,Male,No
+1252,18,R&D,Research Scientist,Life Sciences,Married,0,0,1500,21,3,2,1,4,No,Travel_Frequently,19,5,2,2,Female,Yes
+1253,45,IT,Data Analyst,Technical Degree,Divorced,2,2,2235,15,2,3,3,3,Yes,Travel_Rarely,28,2,4,0,Male,No
+1254,51,Sales,Sales Manager,Human Resources,Married,0,0,6914,22,4,4,3,3,Yes,Travel_Frequently,15,1,1,3,Female,Yes
+1255,40,Sales,Sales Executive,Technical Degree,Single,13,1,9226,20,3,3,3,3,Yes,Travel_Rarely,25,6,0,1,Male,No
+1256,27,IT,Data Analyst,Life Sciences,Married,1,1,5643,13,2,4,2,3,Yes,Non-Travel,24,1,4,1,Male,No
+1257,48,IT,Data Analyst,Business,Single,1,0,9104,23,4,3,2,3,No,Travel_Rarely,27,1,2,2,Male,No
+1258,36,R&D,Laboratory Technician,Life Sciences,Divorced,0,0,3609,18,1,3,3,3,No,Non-Travel,8,5,2,0,Male,No
+1259,44,Sales,Sales Executive,Human Resources,Single,10,2,7214,18,1,2,3,3,No,Travel_Rarely,27,8,6,2,Female,No
+1260,18,Sales,Sales Manager,Technical Degree,Divorced,0,0,6676,25,2,4,2,3,Yes,Travel_Rarely,18,0,1,0,Female,No
+1261,41,Finance,Finance Manager,Technical Degree,Single,2,2,8627,22,2,1,1,4,Yes,Travel_Frequently,2,7,5,0,Male,No
+1262,27,HR,HR Manager,Technical Degree,Divorced,2,2,11399,14,3,2,3,3,No,Travel_Rarely,14,8,6,1,Male,No
+1263,47,R&D,Research Scientist,Marketing,Married,2,0,10031,18,4,4,2,3,Yes,Travel_Rarely,10,7,3,2,Male,No
+1264,40,R&D,Laboratory Technician,Business,Married,4,2,6247,17,3,4,1,3,No,Non-Travel,19,5,2,0,Male,Yes
+1265,45,Sales,Sales Executive,Business,Single,12,5,3894,15,3,2,2,3,No,Non-Travel,11,6,4,1,Male,No
+1266,25,Sales,Sales Representative,Medical,Married,4,2,4084,16,4,2,3,3,Yes,Travel_Rarely,29,0,0,0,Male,No
+1267,29,R&D,Manufacturing Director,Life Sciences,Single,3,1,5968,11,2,2,1,3,No,Travel_Rarely,2,1,3,1,Male,No
+1268,25,Sales,Sales Executive,Human Resources,Divorced,2,2,10106,15,4,4,2,3,No,Travel_Frequently,30,5,1,0,Female,No
+1269,29,Sales,Sales Representative,Medical,Married,2,2,9401,18,4,3,4,3,No,Travel_Rarely,22,5,1,2,Female,No
+1270,27,IT,Software Engineer,Business,Divorced,2,2,7899,19,1,3,1,3,No,Non-Travel,13,8,4,0,Male,Yes
+1271,29,HR,HR Specialist,Business,Single,0,0,11171,18,2,2,1,3,No,Travel_Rarely,3,8,3,0,Male,No
+1272,38,Sales,Sales Manager,Marketing,Married,7,0,3201,13,3,1,4,3,No,Travel_Frequently,2,7,2,1,Female,No
+1273,37,R&D,Laboratory Technician,Technical Degree,Married,4,4,8425,14,4,2,1,3,Yes,Travel_Frequently,29,7,1,0,Male,No
+1274,36,Finance,Financial Analyst,Technical Degree,Single,8,4,1500,20,2,1,1,4,No,Travel_Frequently,12,4,2,1,Male,Yes
+1275,38,Sales,Sales Manager,Medical,Divorced,14,0,6574,15,2,1,2,3,No,Travel_Frequently,14,0,3,0,Female,Yes
+1276,38,IT,Data Analyst,Marketing,Divorced,0,0,10324,20,4,4,3,3,Yes,Travel_Frequently,13,6,4,0,Male,No
+1277,45,R&D,Research Scientist,Technical Degree,Divorced,11,0,4974,14,2,1,4,3,No,Travel_Rarely,20,0,1,0,Male,No
+1278,34,Sales,Sales Executive,Business,Single,0,0,6206,11,4,4,1,3,Yes,Travel_Rarely,26,7,5,0,Male,No
+1279,26,Sales,Sales Representative,Human Resources,Married,5,1,11714,14,4,1,4,3,Yes,Travel_Frequently,10,1,0,1,Female,Yes
+1280,25,IT,Data Analyst,Marketing,Married,7,0,3623,18,2,4,1,3,No,Travel_Rarely,1,1,2,0,Female,No
+1281,38,Sales,Sales Executive,Marketing,Married,5,0,4620,18,1,1,1,3,No,Non-Travel,7,3,3,2,Female,No
+1282,37,HR,HR Manager,Medical,Divorced,0,0,8145,11,3,2,1,3,Yes,Travel_Rarely,29,4,1,0,Male,No
+1283,42,IT,Software Engineer,Medical,Divorced,4,4,7650,19,4,1,1,3,No,Travel_Rarely,3,3,1,3,Female,No
+1284,24,HR,HR Specialist,Marketing,Married,0,0,9544,18,4,2,3,3,Yes,Travel_Rarely,16,2,1,0,Female,No
+1285,18,R&D,Research Scientist,Medical,Divorced,0,0,3014,25,4,4,3,3,No,Travel_Rarely,10,6,1,1,Male,No
+1286,39,R&D,Laboratory Technician,Medical,Married,0,0,8870,23,3,2,2,3,No,Travel_Rarely,8,0,4,0,Female,No
+1287,40,HR,HR Manager,Technical Degree,Divorced,1,1,7931,17,4,3,1,3,Yes,Travel_Frequently,15,8,1,1,Male,Yes
+1288,25,IT,Data Analyst,Human Resources,Divorced,0,0,9666,19,1,2,2,3,No,Travel_Rarely,30,3,4,1,Female,No
+1289,34,Sales,Sales Representative,Life Sciences,Married,4,0,1500,20,2,3,4,3,No,Non-Travel,3,3,6,1,Female,No
+1290,42,R&D,Manufacturing Director,Human Resources,Married,0,0,8184,22,1,3,1,3,Yes,Travel_Rarely,29,2,0,1,Female,No
+1291,21,IT,Software Engineer,Business,Married,2,2,3960,22,3,4,2,3,Yes,Travel_Rarely,16,5,4,0,Female,Yes
+1292,44,R&D,Research Scientist,Business,Married,3,0,1500,14,4,1,1,3,Yes,Travel_Frequently,27,7,6,0,Male,No
+1293,29,R&D,Research Scientist,Human Resources,Single,3,0,5419,25,1,1,3,3,Yes,Travel_Rarely,19,7,6,1,Male,No
+1294,44,Sales,Sales Representative,Medical,Single,0,0,1500,23,3,3,1,3,No,Non-Travel,7,4,5,2,Female,No
+1295,41,Sales,Sales Representative,Medical,Single,2,1,7881,18,3,2,4,3,No,Non-Travel,4,3,0,0,Male,No
+1296,44,Sales,Sales Executive,Marketing,Married,0,0,1735,23,2,2,1,3,No,Travel_Rarely,24,8,1,1,Male,No
+1297,27,Finance,Financial Analyst,Life Sciences,Married,9,6,2886,12,1,2,4,3,No,Travel_Rarely,4,8,1,0,Female,No
+1298,30,R&D,Research Scientist,Medical,Divorced,1,1,7025,23,1,3,3,3,No,Non-Travel,22,4,6,0,Female,No
+1299,43,Sales,Sales Executive,Human Resources,Married,1,1,6933,12,4,4,2,3,No,Travel_Rarely,14,3,6,0,Male,No
+1300,37,Sales,Sales Executive,Medical,Divorced,17,2,6152,22,3,2,1,3,No,Travel_Frequently,21,3,2,0,Male,No
+1301,43,Finance,Financial Analyst,Technical Degree,Single,1,1,6899,25,1,1,1,3,No,Travel_Frequently,30,2,0,0,Male,No
+1302,35,Sales,Sales Representative,Technical Degree,Single,5,3,3806,18,4,4,4,4,No,Travel_Rarely,11,6,2,0,Female,Yes
+1303,48,Finance,Finance Manager,Human Resources,Married,4,1,4452,20,4,3,2,3,No,Travel_Frequently,26,1,3,0,Female,No
+1304,46,IT,Data Analyst,Life Sciences,Single,23,3,1500,16,2,3,1,3,No,Non-Travel,24,0,4,1,Male,Yes
+1305,43,Sales,Sales Representative,Human Resources,Single,14,0,7695,23,2,1,1,3,No,Travel_Rarely,25,1,4,0,Male,Yes
+1306,33,Sales,Sales Manager,Human Resources,Single,1,0,5205,19,3,4,3,3,No,Travel_Rarely,25,8,5,1,Female,No
+1307,29,R&D,Laboratory Technician,Marketing,Divorced,0,0,1656,19,4,1,4,3,Yes,Travel_Frequently,22,3,4,2,Male,Yes
+1308,42,R&D,Manufacturing Director,Technical Degree,Married,0,0,10437,18,3,3,2,3,Yes,Travel_Rarely,14,6,2,0,Male,No
+1309,42,IT,Software Engineer,Human Resources,Divorced,3,1,5832,19,3,2,1,3,No,Travel_Rarely,5,7,5,1,Female,No
+1310,18,Sales,Sales Representative,Medical,Divorced,0,0,1913,16,4,1,2,4,No,Travel_Frequently,26,1,5,1,Female,Yes
+1311,32,Sales,Sales Executive,Human Resources,Divorced,10,0,6387,23,3,4,1,4,No,Travel_Rarely,13,5,2,1,Female,No
+1312,54,R&D,Research Scientist,Marketing,Single,3,2,1500,14,1,4,1,4,Yes,Travel_Frequently,11,6,0,1,Female,No
+1313,33,Finance,Financial Analyst,Medical,Divorced,15,1,8330,21,1,3,3,3,No,Travel_Rarely,17,6,3,3,Female,No
+1314,40,IT,Software Engineer,Marketing,Single,5,0,9478,24,2,3,4,3,No,Travel_Frequently,7,4,2,0,Female,No
+1315,30,Finance,Finance Manager,Business,Married,1,1,5187,12,2,1,2,3,No,Non-Travel,10,7,5,0,Female,No
+1316,39,Sales,Sales Executive,Life Sciences,Single,0,0,7685,17,1,4,2,3,Yes,Travel_Rarely,22,7,5,0,Male,No
+1317,41,Sales,Sales Representative,Life Sciences,Married,3,2,7136,12,1,4,4,3,Yes,Travel_Rarely,17,6,2,0,Male,No
+1318,46,R&D,Manufacturing Director,Life Sciences,Single,10,7,4736,11,1,2,4,3,Yes,Travel_Rarely,26,7,6,0,Female,No
+1319,34,R&D,Laboratory Technician,Human Resources,Married,12,1,13280,11,2,4,2,3,No,Travel_Rarely,21,6,0,1,Male,No
+1320,38,Sales,Sales Manager,Marketing,Married,0,0,2833,11,2,1,2,3,Yes,Travel_Rarely,17,0,1,1,Male,No
+1321,34,Sales,Sales Representative,Business,Married,0,0,13922,22,3,4,4,3,No,Travel_Rarely,24,7,4,2,Female,No
+1322,41,Sales,Sales Manager,Technical Degree,Married,3,2,1500,18,1,2,4,3,No,Travel_Rarely,25,5,0,0,Male,No
+1323,45,IT,Data Analyst,Marketing,Married,5,0,12732,12,1,3,1,3,Yes,Travel_Frequently,10,0,5,1,Male,No
+1324,35,IT,IT Support,Marketing,Single,5,0,5084,24,4,1,3,3,No,Travel_Rarely,24,1,6,1,Male,Yes
+1325,47,R&D,Manufacturing Director,Life Sciences,Married,8,2,9607,15,4,2,1,3,No,Travel_Rarely,29,5,4,0,Male,No
+1326,18,R&D,Research Scientist,Life Sciences,Married,0,0,6656,17,2,4,4,3,No,Non-Travel,29,6,0,0,Male,Yes
+1327,49,R&D,Manufacturing Director,Life Sciences,Single,3,3,7213,17,1,2,1,3,No,Travel_Rarely,24,0,6,0,Male,No
+1328,43,Sales,Sales Executive,Marketing,Divorced,12,0,6968,12,2,4,4,3,No,Non-Travel,29,8,4,0,Male,Yes
+1329,42,R&D,Manufacturing Director,Business,Single,2,2,2966,13,2,2,2,3,Yes,Travel_Rarely,13,0,1,2,Male,Yes
+1330,38,Finance,Accountant,Life Sciences,Married,1,1,1500,18,3,3,3,4,Yes,Travel_Rarely,24,4,6,1,Female,No
+1331,44,Sales,Sales Executive,Technical Degree,Married,1,1,3430,24,3,3,1,3,No,Travel_Rarely,20,3,1,2,Male,No
+1332,33,R&D,Research Scientist,Medical,Married,15,10,5844,23,4,4,4,3,Yes,Travel_Rarely,6,0,2,1,Female,No
+1333,25,Finance,Accountant,Business,Married,2,0,6658,14,4,3,4,3,Yes,Travel_Rarely,30,2,1,0,Male,Yes
+1334,44,Sales,Sales Manager,Technical Degree,Divorced,3,3,11679,19,2,1,3,3,No,Travel_Rarely,1,4,6,1,Male,No
+1335,28,IT,Software Engineer,Life Sciences,Divorced,2,2,8491,18,4,1,3,3,Yes,Travel_Frequently,13,2,4,2,Female,No
+1336,49,IT,Data Analyst,Medical,Divorced,17,9,5994,18,3,3,3,3,Yes,Travel_Rarely,2,4,6,1,Female,No
+1337,18,Finance,Finance Manager,Human Resources,Married,0,0,6814,19,3,1,2,3,No,Non-Travel,11,4,4,1,Female,No
+1338,46,IT,Data Analyst,Marketing,Married,2,1,8145,22,3,3,1,3,Yes,Travel_Rarely,29,0,2,2,Female,No
+1339,27,R&D,Manufacturing Director,Technical Degree,Married,1,1,4995,12,2,2,2,3,Yes,Travel_Frequently,2,4,1,1,Male,No
+1340,27,Sales,Sales Executive,Medical,Single,6,2,3298,18,1,4,4,4,No,Travel_Rarely,28,5,1,1,Female,No
+1341,21,R&D,Laboratory Technician,Human Resources,Married,0,0,2256,12,4,1,2,3,Yes,Travel_Rarely,13,5,0,0,Female,No
+1342,36,HR,HR Specialist,Human Resources,Married,3,1,5713,21,2,1,1,3,Yes,Travel_Rarely,4,6,2,2,Male,No
+1343,43,R&D,Manufacturing Director,Medical,Married,3,0,7968,22,2,1,1,3,No,Travel_Rarely,29,8,3,0,Male,No
+1344,26,R&D,Laboratory Technician,Business,Married,4,4,8570,25,2,4,3,3,No,Non-Travel,16,6,4,1,Male,No
+1345,40,HR,HR Manager,Marketing,Single,2,1,4185,18,1,3,3,3,No,Non-Travel,27,7,0,1,Male,No
+1346,43,R&D,Research Scientist,Human Resources,Married,3,2,5777,23,2,1,3,3,No,Non-Travel,21,1,5,0,Male,No
+1347,18,Finance,Accountant,Life Sciences,Single,0,0,12674,22,4,1,1,3,No,Non-Travel,4,5,4,0,Male,No
+1348,36,Sales,Sales Executive,Medical,Single,3,2,11679,19,1,1,3,4,Yes,Travel_Rarely,8,7,6,1,Male,No
+1349,38,R&D,Manufacturing Director,Business,Single,1,0,7425,20,1,2,4,4,No,Travel_Rarely,21,1,5,1,Male,No
+1350,35,R&D,Laboratory Technician,Medical,Married,2,2,6268,17,3,3,4,4,No,Travel_Rarely,12,8,4,2,Female,No
+1351,41,Finance,Financial Analyst,Business,Married,10,6,8013,17,3,3,2,3,Yes,Travel_Rarely,26,1,4,0,Male,No
+1352,49,Sales,Sales Representative,Medical,Single,4,0,4952,22,3,3,4,3,Yes,Non-Travel,17,2,3,1,Male,No
+1353,31,Sales,Sales Executive,Medical,Married,1,0,4100,18,1,4,2,3,No,Travel_Rarely,13,3,0,0,Male,Yes
+1354,27,Sales,Sales Representative,Life Sciences,Married,1,0,4038,18,3,4,2,3,Yes,Non-Travel,9,4,0,0,Male,No
+1355,24,R&D,Laboratory Technician,Medical,Married,0,0,10274,13,1,1,3,3,No,Travel_Rarely,9,3,3,0,Female,No
+1356,39,HR,HR Specialist,Medical,Married,5,0,6249,18,3,4,3,3,No,Travel_Rarely,10,1,1,0,Male,No
+1357,34,R&D,Research Scientist,Human Resources,Married,5,0,6019,12,2,1,1,3,No,Travel_Rarely,29,5,5,1,Female,No
+1358,37,HR,HR Specialist,Medical,Single,1,1,5986,22,4,3,4,3,No,Non-Travel,11,8,3,0,Female,No
+1359,30,HR,HR Specialist,Human Resources,Married,12,0,7042,18,4,4,3,3,Yes,Travel_Rarely,1,6,0,0,Female,Yes
+1360,45,R&D,Laboratory Technician,Life Sciences,Married,2,2,11980,13,4,4,4,4,No,Travel_Frequently,29,8,6,2,Female,No
+1361,35,R&D,Manufacturing Director,Technical Degree,Married,12,0,4971,16,3,3,4,4,No,Travel_Rarely,7,2,2,1,Female,No
+1362,47,Sales,Sales Executive,Human Resources,Divorced,1,0,5553,23,3,3,1,3,Yes,Travel_Rarely,4,4,0,0,Male,No
+1363,43,IT,Data Analyst,Human Resources,Married,3,1,2979,19,1,1,2,3,No,Travel_Rarely,4,2,0,0,Male,No
+1364,39,HR,HR Specialist,Marketing,Divorced,0,0,9552,14,4,3,1,3,No,Travel_Frequently,22,7,2,1,Female,No
+1365,45,Sales,Sales Representative,Marketing,Divorced,4,4,8540,16,3,1,3,4,Yes,Non-Travel,25,6,1,0,Female,No
+1366,29,R&D,Manufacturing Director,Marketing,Married,3,0,1500,19,1,4,4,3,No,Travel_Rarely,18,3,0,1,Male,No
+1367,44,Sales,Sales Executive,Life Sciences,Divorced,6,0,6643,16,1,1,3,3,No,Travel_Rarely,7,2,6,1,Male,No
+1368,36,Sales,Sales Executive,Technical Degree,Divorced,0,0,6558,23,2,1,3,4,No,Non-Travel,12,3,2,1,Female,No
+1369,27,Finance,Accountant,Life Sciences,Married,4,2,8061,13,1,1,4,3,Yes,Non-Travel,27,3,6,0,Male,No
+1370,35,Sales,Sales Executive,Life Sciences,Married,14,0,8335,23,4,2,4,4,No,Travel_Rarely,15,7,5,1,Female,No
+1371,40,R&D,Laboratory Technician,Life Sciences,Single,5,1,10165,15,1,3,4,3,No,Travel_Frequently,23,8,6,0,Female,No
+1372,35,Sales,Sales Representative,Technical Degree,Single,3,2,2635,13,4,4,1,3,No,Travel_Rarely,26,1,3,0,Female,Yes
+1373,36,Sales,Sales Executive,Life Sciences,Married,10,4,3625,11,1,2,3,3,No,Travel_Rarely,30,4,2,1,Female,No
+1374,47,R&D,Manufacturing Director,Life Sciences,Married,10,10,1500,14,3,2,1,4,No,Travel_Frequently,7,8,6,2,Female,No
+1375,40,R&D,Manufacturing Director,Marketing,Married,4,2,1500,25,2,2,4,3,No,Travel_Rarely,21,4,1,3,Female,Yes
+1376,44,IT,Software Engineer,Business,Single,4,1,3439,22,1,2,3,3,No,Travel_Rarely,17,4,1,1,Male,No
+1377,39,HR,HR Manager,Life Sciences,Married,2,2,5067,14,2,4,1,3,No,Travel_Rarely,19,6,2,0,Male,No
+1378,34,R&D,Laboratory Technician,Medical,Married,9,1,6345,25,4,4,4,3,No,Travel_Rarely,7,2,2,2,Male,No
+1379,35,HR,HR Manager,Business,Married,1,1,2129,22,2,2,2,3,No,Travel_Rarely,20,7,4,2,Female,No
+1380,24,Sales,Sales Executive,Business,Single,6,2,5966,17,4,4,3,3,Yes,Travel_Rarely,18,8,2,1,Female,Yes
+1381,42,HR,HR Specialist,Technical Degree,Single,1,1,1500,18,1,4,1,4,No,Travel_Rarely,27,5,3,0,Female,No
+1382,48,Finance,Financial Analyst,Medical,Married,0,0,5331,18,2,2,3,3,Yes,Non-Travel,9,8,3,1,Male,No
+1383,45,Sales,Sales Manager,Life Sciences,Divorced,0,0,6112,20,1,1,1,3,No,Travel_Rarely,17,3,1,1,Female,No
+1384,60,R&D,Laboratory Technician,Marketing,Married,3,0,11229,15,4,1,3,3,No,Non-Travel,17,1,3,1,Male,No
+1385,46,IT,Data Analyst,Technical Degree,Married,5,5,9745,20,1,3,3,3,No,Travel_Rarely,17,8,4,0,Female,No
+1386,23,Sales,Sales Manager,Human Resources,Married,1,1,1500,24,1,2,3,3,No,Travel_Rarely,17,6,5,0,Female,No
+1387,37,Sales,Sales Representative,Marketing,Single,2,1,9137,22,3,2,3,4,No,Travel_Frequently,22,2,1,1,Male,No
+1388,41,R&D,Laboratory Technician,Marketing,Divorced,9,1,4237,24,3,3,1,3,No,Travel_Rarely,8,5,2,0,Female,No
+1389,34,R&D,Manufacturing Director,Medical,Married,1,1,6331,17,2,2,1,3,Yes,Travel_Frequently,3,3,4,1,Female,Yes
+1390,52,IT,Data Analyst,Medical,Single,8,1,8185,22,3,2,3,4,No,Travel_Rarely,25,3,4,1,Female,No
+1391,28,R&D,Laboratory Technician,Marketing,Married,2,0,3786,19,2,1,3,3,No,Travel_Rarely,9,4,1,0,Female,No
+1392,30,R&D,Laboratory Technician,Technical Degree,Married,5,0,7583,18,3,3,3,3,No,Travel_Frequently,14,6,5,0,Male,No
+1393,40,Finance,Financial Analyst,Marketing,Married,4,4,8090,24,3,4,1,4,Yes,Non-Travel,21,1,0,2,Male,No
+1394,29,Finance,Financial Analyst,Marketing,Married,1,1,1500,22,1,4,2,3,No,Travel_Rarely,3,6,4,1,Male,Yes
+1395,40,Sales,Sales Representative,Human Resources,Divorced,4,0,6307,22,1,1,3,3,Yes,Non-Travel,30,2,0,0,Female,No
+1396,42,IT,Data Analyst,Human Resources,Married,9,2,2610,15,4,1,1,3,No,Non-Travel,16,6,1,2,Male,No
+1397,44,Finance,Accountant,Technical Degree,Married,2,0,10920,25,4,2,4,3,No,Non-Travel,15,1,2,0,Male,No
+1398,53,Sales,Sales Manager,Technical Degree,Married,10,2,8520,24,3,3,1,3,Yes,Travel_Rarely,21,4,0,1,Female,Yes
+1399,29,IT,IT Support,Life Sciences,Married,2,2,5972,11,3,3,1,4,No,Travel_Rarely,5,0,1,1,Female,No
+1400,50,Finance,Finance Manager,Technical Degree,Married,13,0,8254,15,1,1,3,3,No,Travel_Rarely,13,2,5,0,Male,No
+1401,44,Sales,Sales Manager,Human Resources,Married,0,0,3209,13,4,3,4,3,No,Travel_Rarely,18,4,3,0,Female,Yes
+1402,41,R&D,Manufacturing Director,Medical,Married,1,0,8457,19,4,1,3,3,No,Travel_Rarely,29,8,6,0,Male,No
+1403,37,Sales,Sales Representative,Medical,Single,3,2,8829,23,2,4,1,4,No,Non-Travel,27,8,6,2,Male,No
+1404,31,Sales,Sales Executive,Technical Degree,Married,3,3,11338,15,4,1,3,3,No,Travel_Frequently,16,1,5,2,Female,No
+1405,45,Sales,Sales Executive,Technical Degree,Divorced,2,2,1500,24,4,2,4,3,No,Non-Travel,15,5,1,0,Male,Yes
+1406,56,HR,HR Manager,Marketing,Single,1,1,7464,14,4,1,3,3,No,Travel_Rarely,22,0,0,0,Female,Yes
+1407,53,Finance,Finance Manager,Business,Married,0,0,5819,19,4,1,4,3,No,Non-Travel,5,2,4,0,Male,Yes
+1408,26,HR,HR Specialist,Marketing,Married,2,2,4295,11,1,3,4,3,No,Travel_Rarely,24,5,3,0,Female,No
+1409,37,Sales,Sales Manager,Technical Degree,Married,11,3,11000,24,4,2,3,3,Yes,Non-Travel,27,6,2,0,Female,No
+1410,40,Sales,Sales Executive,Marketing,Single,14,0,8645,14,3,4,1,3,No,Travel_Rarely,1,3,5,0,Male,No
+1411,20,Sales,Sales Representative,Marketing,Married,0,0,12555,19,4,1,2,3,Yes,Travel_Rarely,17,1,6,1,Male,No
+1412,34,Sales,Sales Executive,Life Sciences,Married,0,0,6038,16,4,3,4,3,No,Travel_Rarely,5,4,4,0,Male,No
+1413,43,Sales,Sales Representative,Human Resources,Married,2,0,1907,18,4,2,1,4,Yes,Non-Travel,10,4,3,1,Female,No
+1414,25,Sales,Sales Manager,Business,Divorced,1,1,1500,15,4,3,3,3,No,Non-Travel,3,4,2,1,Female,No
+1415,38,Sales,Sales Representative,Medical,Single,0,0,2061,24,4,4,2,3,No,Travel_Rarely,7,8,4,0,Male,Yes
+1416,30,Sales,Sales Manager,Medical,Divorced,0,0,11099,12,3,2,1,4,No,Non-Travel,18,7,1,2,Female,No
+1417,58,Sales,Sales Representative,Marketing,Married,2,1,2893,23,1,4,3,3,Yes,Travel_Rarely,9,1,3,0,Female,No
+1418,51,R&D,Research Scientist,Marketing,Married,8,2,7457,18,4,4,3,3,No,Travel_Rarely,3,0,5,0,Male,No
+1419,38,HR,HR Manager,Business,Single,3,3,9529,14,4,1,1,3,No,Travel_Frequently,25,7,0,1,Female,No
+1420,44,Sales,Sales Manager,Technical Degree,Single,7,1,7510,12,1,3,3,4,Yes,Non-Travel,13,7,6,0,Female,No
+1421,42,Sales,Sales Manager,Human Resources,Married,2,1,7803,23,4,2,4,3,No,Travel_Rarely,17,7,0,0,Female,No
+1422,31,Sales,Sales Manager,Medical,Married,6,6,6630,15,1,3,2,3,No,Travel_Rarely,15,8,1,3,Female,No
+1423,36,Finance,Financial Analyst,Technical Degree,Divorced,9,2,8076,19,3,2,1,3,No,Non-Travel,2,8,2,1,Male,No
+1424,21,IT,Data Analyst,Human Resources,Married,3,3,10757,15,2,4,1,4,No,Travel_Frequently,29,7,0,0,Female,No
+1425,54,R&D,Manufacturing Director,Medical,Married,0,0,11236,22,3,4,2,3,No,Travel_Rarely,28,5,6,2,Male,No
+1426,36,HR,HR Manager,Human Resources,Divorced,1,1,12050,24,1,3,3,4,No,Travel_Rarely,1,4,3,0,Male,No
+1427,18,R&D,Research Scientist,Human Resources,Married,0,0,7491,13,3,2,3,3,No,Non-Travel,21,6,1,0,Male,No
+1428,31,IT,Data Analyst,Human Resources,Married,10,2,6708,19,1,4,4,3,No,Travel_Frequently,30,6,0,0,Female,No
+1429,22,IT,IT Support,Business,Divorced,4,0,7002,12,3,1,4,3,No,Non-Travel,16,5,5,0,Female,No
+1430,40,R&D,Manufacturing Director,Marketing,Divorced,1,0,10976,18,4,2,1,3,Yes,Travel_Rarely,21,7,4,0,Male,No
+1431,30,R&D,Manufacturing Director,Technical Degree,Divorced,1,1,4620,24,1,1,1,3,Yes,Travel_Frequently,12,2,6,2,Female,No
+1432,31,IT,Data Analyst,Marketing,Married,2,2,1500,18,4,1,1,3,No,Travel_Rarely,1,8,2,2,Male,No
+1433,25,IT,IT Support,Human Resources,Single,4,0,7131,12,3,3,2,3,No,Travel_Rarely,30,3,2,0,Male,No
+1434,33,Sales,Sales Executive,Marketing,Married,14,0,13326,21,3,2,2,3,No,Travel_Frequently,12,6,3,1,Female,No
+1435,41,R&D,Laboratory Technician,Business,Single,1,0,3308,19,1,2,3,3,Yes,Travel_Rarely,6,5,6,0,Female,No
+1436,44,R&D,Laboratory Technician,Business,Divorced,3,1,6913,17,3,2,3,4,No,Travel_Rarely,3,1,3,1,Female,No
+1437,32,Sales,Sales Executive,Technical Degree,Divorced,8,8,4617,21,4,2,2,3,No,Travel_Rarely,15,3,3,0,Female,Yes
+1438,48,Sales,Sales Manager,Technical Degree,Married,1,1,2091,14,1,3,1,3,Yes,Non-Travel,4,1,3,0,Male,Yes
+1439,24,R&D,Manufacturing Director,Human Resources,Single,0,0,4130,18,2,4,2,3,No,Travel_Rarely,15,6,5,0,Female,No
+1440,41,Sales,Sales Executive,Business,Single,13,6,5582,19,2,1,2,3,No,Travel_Rarely,5,3,1,1,Female,No
+1441,35,HR,HR Manager,Life Sciences,Divorced,17,2,6073,25,2,1,4,3,No,Travel_Rarely,28,2,3,1,Female,No
+1442,35,HR,HR Manager,Human Resources,Divorced,12,0,1500,15,2,4,2,3,No,Travel_Rarely,9,3,3,2,Male,No
+1443,34,R&D,Research Scientist,Business,Married,2,2,6708,18,3,4,1,3,Yes,Travel_Frequently,21,7,5,2,Male,Yes
+1444,50,R&D,Laboratory Technician,Life Sciences,Married,2,2,4188,25,4,2,2,3,No,Travel_Rarely,8,1,2,1,Female,No
+1445,34,Sales,Sales Representative,Marketing,Married,2,0,1500,20,3,2,1,3,No,Travel_Rarely,14,7,6,0,Male,No
+1446,40,R&D,Laboratory Technician,Human Resources,Divorced,1,0,3194,11,4,3,2,3,No,Travel_Rarely,28,1,4,1,Male,Yes
+1447,38,Sales,Sales Manager,Technical Degree,Single,2,2,3001,25,2,4,2,4,No,Non-Travel,21,0,2,2,Male,No
+1448,54,Sales,Sales Executive,Human Resources,Divorced,5,0,13478,24,2,3,4,3,Yes,Travel_Rarely,8,0,1,0,Male,No
+1449,32,HR,HR Specialist,Medical,Married,6,1,12139,16,4,4,2,3,No,Travel_Rarely,6,1,3,2,Female,No
+1450,34,Finance,Accountant,Life Sciences,Married,2,0,5107,13,1,1,2,3,No,Non-Travel,8,0,5,3,Female,No
+1451,29,R&D,Manufacturing Director,Business,Single,3,3,6814,17,3,1,4,3,No,Travel_Rarely,27,8,2,1,Female,No
+1452,39,Finance,Financial Analyst,Life Sciences,Married,0,0,9307,22,3,4,3,3,No,Travel_Frequently,28,5,6,2,Female,Yes
+1453,27,R&D,Research Scientist,Life Sciences,Married,9,1,4052,15,3,1,3,3,Yes,Travel_Rarely,9,8,0,0,Female,No
+1454,44,IT,IT Support,Human Resources,Single,0,0,3417,23,3,4,4,3,No,Travel_Rarely,17,7,5,2,Male,Yes
+1455,44,Finance,Finance Manager,Technical Degree,Single,2,2,1500,25,2,3,4,3,Yes,Travel_Rarely,9,7,3,1,Female,Yes
+1456,38,IT,Data Analyst,Marketing,Divorced,0,0,5918,21,2,4,4,3,No,Travel_Rarely,22,3,5,0,Female,No
+1457,27,IT,Data Analyst,Life Sciences,Married,9,1,6854,19,3,1,3,3,No,Travel_Rarely,8,4,1,0,Male,Yes
+1458,42,Finance,Finance Manager,Human Resources,Married,1,1,11286,21,1,2,4,3,Yes,Travel_Rarely,12,8,4,0,Male,No
+1459,43,Sales,Sales Manager,Marketing,Divorced,3,0,1582,20,3,2,4,4,No,Travel_Rarely,2,4,5,0,Female,No
+1460,29,IT,Software Engineer,Life Sciences,Married,1,1,4820,17,1,4,1,4,Yes,Travel_Rarely,20,6,3,0,Female,No
+1461,28,Sales,Sales Manager,Human Resources,Married,5,5,1500,17,4,3,2,4,No,Non-Travel,18,0,1,1,Male,Yes
+1462,60,HR,HR Manager,Technical Degree,Single,15,3,4612,17,1,3,2,3,No,Travel_Rarely,10,7,2,2,Male,No
+1463,46,Sales,Sales Executive,Human Resources,Single,2,0,4139,11,4,2,4,3,No,Travel_Frequently,16,0,3,1,Female,No
+1464,29,R&D,Research Scientist,Life Sciences,Married,3,0,1500,15,4,1,3,3,Yes,Travel_Frequently,3,6,5,1,Female,No
+1465,33,R&D,Laboratory Technician,Marketing,Married,14,6,11980,17,2,1,2,3,Yes,Travel_Rarely,11,8,6,0,Male,No
+1466,32,Sales,Sales Representative,Medical,Married,2,2,4992,13,3,3,3,3,No,Travel_Frequently,23,4,4,0,Female,No
+1467,43,IT,Data Analyst,Human Resources,Married,4,0,3121,22,2,4,2,3,No,Non-Travel,3,0,3,1,Female,No
+1468,37,R&D,Research Scientist,Life Sciences,Divorced,10,0,1889,21,3,3,4,3,Yes,Travel_Frequently,7,4,6,2,Male,No
+1469,39,Sales,Sales Executive,Human Resources,Single,15,3,12608,17,1,1,1,3,No,Travel_Rarely,1,6,0,1,Female,No
+1470,44,Sales,Sales Manager,Marketing,Married,2,0,6900,23,4,2,2,4,No,Travel_Rarely,28,7,4,1,Male,No
